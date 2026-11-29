@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T21:31:09.159315+00:00",
+ "updatedAt": "2026-11-29T22:45:47.104746+00:00",
  "bets": [
   {
    "id": "fe77401df2610da2136c5e1a837dc2ab_moneyline_montanastbobcats_ml",
@@ -65,6 +65,28 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-11-29T21:31:09.159315+00:00",
+   "result": null
+  },
+  {
+   "id": "b7e390fab133d61c3b77dc3d080068c1_spread_incarnatewordcardinals_30.5",
+   "gameId": "b7e390fab133d61c3b77dc3d080068c1",
+   "homeTeam": "Grand Canyon Antelopes",
+   "awayTeam": "Incarnate Word Cardinals",
+   "startTime": "2026-11-30T01:00:00Z",
+   "type": "spread",
+   "side": "Incarnate Word Cardinals",
+   "line": 30.5,
+   "label": "Incarnate Word Cardinals +30.5",
+   "entryPrice": 0.51,
+   "entryWorth": 0.498,
+   "edge": -0.012,
+   "books": 6,
+   "score": 48,
+   "scoreLabel": "No value",
+   "rank": 10,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-11-29T22:45:47.104746+00:00",
    "result": null
   },
   {
@@ -134,6 +156,28 @@
    "result": null
   },
   {
+   "id": "6806538a8cb9486a624500a9e35f4e43_moneyline_northtexasmeangreen_ml",
+   "gameId": "6806538a8cb9486a624500a9e35f4e43",
+   "homeTeam": "North Texas Mean Green",
+   "awayTeam": "Drake Bulldogs",
+   "startTime": "2026-11-29T23:30:00Z",
+   "type": "moneyline",
+   "side": "North Texas Mean Green",
+   "line": null,
+   "label": "North Texas Mean Green to win",
+   "entryPrice": 0.52,
+   "entryWorth": 0.522,
+   "edge": 0.002,
+   "books": 8,
+   "score": 51,
+   "scoreLabel": "Thin",
+   "rank": 6,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-11-29T22:45:47.104746+00:00",
+   "result": null
+  },
+  {
    "id": "bc36d47e7b1529ac7cad7834ff113dfc_spread_fresnostbulldogs_-2.5",
    "gameId": "bc36d47e7b1529ac7cad7834ff113dfc",
    "homeTeam": "Fresno St Bulldogs",
@@ -197,6 +241,28 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-11-29T21:31:09.159315+00:00",
+   "result": null
+  },
+  {
+   "id": "bc36d47e7b1529ac7cad7834ff113dfc_spread_fresnostbulldogs_-1.5",
+   "gameId": "bc36d47e7b1529ac7cad7834ff113dfc",
+   "homeTeam": "Fresno St Bulldogs",
+   "awayTeam": "South Dakota St Jackrabbits",
+   "startTime": "2026-11-29T23:00:00Z",
+   "type": "spread",
+   "side": "Fresno St Bulldogs",
+   "line": -1.5,
+   "label": "Fresno St Bulldogs -1.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.503,
+   "edge": 0.003,
+   "books": 8,
+   "score": 52,
+   "scoreLabel": "Thin",
+   "rank": 4,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-11-29T22:45:47.104746+00:00",
    "result": null
   },
   {
