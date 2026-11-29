@@ -1,6 +1,226 @@
 {
- "updatedAt": "2026-11-28T22:32:26.419130+00:00",
+ "updatedAt": "2026-11-29T02:54:52.371700+00:00",
  "bets": [
+  {
+   "id": "bc36d47e7b1529ac7cad7834ff113dfc_spread_fresnostbulldogs_-2.5",
+   "gameId": "bc36d47e7b1529ac7cad7834ff113dfc",
+   "homeTeam": "Fresno St Bulldogs",
+   "awayTeam": "South Dakota St Jackrabbits",
+   "startTime": "2026-11-29T23:00:00Z",
+   "type": "spread",
+   "side": "Fresno St Bulldogs",
+   "line": -2.5,
+   "label": "Fresno St Bulldogs -2.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.497,
+   "edge": 0.017,
+   "books": 7,
+   "score": 61,
+   "scoreLabel": "Good",
+   "rank": 8,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-11-29T02:54:52.371700+00:00",
+   "result": null
+  },
+  {
+   "id": "fa0b9a454f2baf6865f176eecdd13a69_total_under_153.5",
+   "gameId": "fa0b9a454f2baf6865f176eecdd13a69",
+   "homeTeam": "Boise State Broncos",
+   "awayTeam": "North Dakota St Bison",
+   "startTime": "2026-11-29T21:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 153.5,
+   "label": "Under 153.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.502,
+   "edge": 0.012,
+   "books": 6,
+   "score": 62,
+   "scoreLabel": "Good",
+   "rank": 5,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-11-29T02:54:52.371700+00:00",
+   "result": null
+  },
+  {
+   "id": "79785b951a34e5e93f120e1c08537943_spread_southfloridabulls_4.5",
+   "gameId": "79785b951a34e5e93f120e1c08537943",
+   "homeTeam": "Saint Louis Billikens",
+   "awayTeam": "South Florida Bulls",
+   "startTime": "2026-11-29T20:30:00Z",
+   "type": "spread",
+   "side": "South Florida Bulls",
+   "line": 4.5,
+   "label": "South Florida Bulls +4.5",
+   "entryPrice": 0.47,
+   "entryWorth": 0.49,
+   "edge": 0.02,
+   "books": 3,
+   "score": 61,
+   "scoreLabel": "Good",
+   "rank": 7,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-11-29T02:54:52.371700+00:00",
+   "result": null
+  },
+  {
+   "id": "79785b951a34e5e93f120e1c08537943_total_under_165.5",
+   "gameId": "79785b951a34e5e93f120e1c08537943",
+   "homeTeam": "Saint Louis Billikens",
+   "awayTeam": "South Florida Bulls",
+   "startTime": "2026-11-29T20:30:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 165.5,
+   "label": "Under 165.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.503,
+   "edge": 0.013,
+   "books": 2,
+   "score": 61,
+   "scoreLabel": "Good",
+   "rank": 9,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-11-29T02:54:52.371700+00:00",
+   "result": null
+  },
+  {
+   "id": "80408e77ca89916ab5ef55f35855750f_total_under_162.5",
+   "gameId": "80408e77ca89916ab5ef55f35855750f",
+   "homeTeam": "New Mexico Lobos",
+   "awayTeam": "Utah State Aggies",
+   "startTime": "2026-11-29T19:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 162.5,
+   "label": "Under 162.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.496,
+   "edge": 0.016,
+   "books": 3,
+   "score": 64,
+   "scoreLabel": "Good",
+   "rank": 3,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-11-29T02:54:52.371700+00:00",
+   "result": null
+  },
+  {
+   "id": "f4e648bfb8162b115001d455207c89c2_total_under_138.5",
+   "gameId": "f4e648bfb8162b115001d455207c89c2",
+   "homeTeam": "Holy Cross Crusaders",
+   "awayTeam": "New Hampshire Wildcats",
+   "startTime": "2026-11-29T19:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 138.5,
+   "label": "Under 138.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.495,
+   "edge": 0.015,
+   "books": 4,
+   "score": 64,
+   "scoreLabel": "Good",
+   "rank": 4,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-11-29T02:54:52.371700+00:00",
+   "result": null
+  },
+  {
+   "id": "80408e77ca89916ab5ef55f35855750f_spread_utahstaggies_-2.5",
+   "gameId": "80408e77ca89916ab5ef55f35855750f",
+   "homeTeam": "New Mexico Lobos",
+   "awayTeam": "Utah State Aggies",
+   "startTime": "2026-11-29T19:00:00Z",
+   "type": "spread",
+   "side": "Utah State Aggies",
+   "line": -2.5,
+   "label": "Utah State Aggies -2.5",
+   "entryPrice": 0.47,
+   "entryWorth": 0.492,
+   "edge": 0.022,
+   "books": 2,
+   "score": 60,
+   "scoreLabel": "Good",
+   "rank": 10,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-11-29T02:54:52.371700+00:00",
+   "result": null
+  },
+  {
+   "id": "4569596013a2a881d7eea9f7fc92783c_spread_canisiusgoldengriffins_22.5",
+   "gameId": "4569596013a2a881d7eea9f7fc92783c",
+   "homeTeam": "UIC Flames",
+   "awayTeam": "Canisius Golden Griffins",
+   "startTime": "2026-11-29T18:30:00Z",
+   "type": "spread",
+   "side": "Canisius Golden Griffins",
+   "line": 22.5,
+   "label": "Canisius Golden Griffins +22.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.496,
+   "edge": 0.016,
+   "books": 3,
+   "score": 64,
+   "scoreLabel": "Good",
+   "rank": 2,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-11-29T02:54:52.371700+00:00",
+   "result": null
+  },
+  {
+   "id": "5acf62e5e9eebcb6ac0156a08a866933_total_over_153.5",
+   "gameId": "5acf62e5e9eebcb6ac0156a08a866933",
+   "homeTeam": "Dayton Flyers",
+   "awayTeam": "Memphis Tigers",
+   "startTime": "2026-11-29T18:00:00Z",
+   "type": "total",
+   "side": "over",
+   "line": 153.5,
+   "label": "Over 153.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.5,
+   "edge": 0.02,
+   "books": 3,
+   "score": 61,
+   "scoreLabel": "Good",
+   "rank": 6,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-11-29T02:54:52.371700+00:00",
+   "result": null
+  },
+  {
+   "id": "60fe9691991c32d81c4d45707e723701_spread_maineblackbears_-2.5",
+   "gameId": "60fe9691991c32d81c4d45707e723701",
+   "homeTeam": "Niagara Purple Eagles",
+   "awayTeam": "Maine Black Bears",
+   "startTime": "2026-11-29T17:00:00Z",
+   "type": "spread",
+   "side": "Maine Black Bears",
+   "line": -2.5,
+   "label": "Maine Black Bears -2.5",
+   "entryPrice": 0.45,
+   "entryWorth": 0.49,
+   "edge": 0.04,
+   "books": 2,
+   "score": 64,
+   "scoreLabel": "Good",
+   "rank": 1,
+   "best": false,
+   "model": "disagrees",
+   "firstSeenAt": "2026-11-29T02:54:52.371700+00:00",
+   "result": null
+  },
   {
    "id": "c12532f69cb63c9a2e000c7d4d4575b6_spread_louisvillecardinals_-6.5",
    "gameId": "c12532f69cb63c9a2e000c7d4d4575b6",
@@ -373,7 +593,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-11-28T21:28:42.129589+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 82,
+   "finalAway": 70
   },
   {
    "id": "41ed115f33bc62692fd15c4a75208694_spread_southdakotastjackrabbits_-1.5",
@@ -395,7 +617,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-11-28T21:28:42.129589+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 72,
+   "finalAway": 82
   },
   {
    "id": "41ed115f33bc62692fd15c4a75208694_total_over_138.5",
@@ -417,7 +641,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-11-28T21:28:42.129589+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 72,
+   "finalAway": 82
   },
   {
    "id": "a7e275b0f34afb8919e072cfe61a7c2e_total_under_149.5",
@@ -483,7 +709,9 @@
    "best": false,
    "model": "disagrees",
    "firstSeenAt": "2026-11-28T03:48:40.996727+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 84,
+   "finalAway": 71
   },
   {
    "id": "cda8f19bc529344ee4859ebccc881ebc_moneyline_southernindianascreamingeagles_ml",
@@ -505,7 +733,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-11-28T03:48:40.996727+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 60,
+   "finalAway": 62
   },
   {
    "id": "69b3a66c6f994631d5c0bded42fe67ac_moneyline_chattanoogamocs_ml",
@@ -527,7 +757,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-11-28T03:48:40.996727+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 80,
+   "finalAway": 62
   },
   {
    "id": "d8d91df758dd1233efdc1abe92137305_moneyline_colgateraiders_ml",
@@ -549,7 +781,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-11-28T03:48:40.996727+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 63,
+   "finalAway": 58
   },
   {
    "id": "d83ca85d22c803601e6aab65bc254672_spread_sandiegostaztecs_8.5",
@@ -571,7 +805,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-11-28T03:48:40.996727+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 78,
+   "finalAway": 75
   },
   {
    "id": "d83ca85d22c803601e6aab65bc254672_total_over_142.5",
@@ -593,7 +829,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-11-28T03:48:40.996727+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 78,
+   "finalAway": 75
   },
   {
    "id": "fd6efd7dbe43547477817d434e740852_spread_creightonbluejays_5.5",
@@ -615,7 +853,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-11-28T03:48:40.996727+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 89,
+   "finalAway": 97
   },
   {
    "id": "018ae040de9fffa378fba5cfbb88c8f7_total_over_139.5",
@@ -637,7 +877,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-11-27T22:25:35.519925+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 78,
+   "finalAway": 69
   },
   {
    "id": "6be9c20350d10df66086b7ec8949ddc9_total_under_157.5",
@@ -659,7 +901,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-11-27T22:25:35.519925+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 71,
+   "finalAway": 73
   },
   {
    "id": "5740fd8d57f3a4f53ee913dacffe55c0_moneyline_oralrobertsgoldeneagles_ml",
@@ -681,7 +925,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-11-26T22:42:23.461263+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 72,
+   "finalAway": 66
   },
   {
    "id": "7597feb141f43dac0aadd1c931ec3fac_total_over_149.5",
@@ -703,7 +949,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-11-27T22:25:35.519925+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 69,
+   "finalAway": 61
   },
   {
    "id": "d41c0bb8557bb274bce7d03b0dd33d3a_spread_northdakotastbison_5.5",
@@ -725,7 +973,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-11-27T22:25:35.519925+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 73,
+   "finalAway": 75
   },
   {
    "id": "7597feb141f43dac0aadd1c931ec3fac_spread_idahovandals_11.5",
@@ -747,7 +997,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-11-27T22:25:35.519925+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 69,
+   "finalAway": 61
   },
   {
    "id": "9666ebe69d71e8c0cf9a8f7ed988130b_total_over_146.5",
@@ -769,7 +1021,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-11-27T04:01:15.730366+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 77,
+   "finalAway": 46
   },
   {
    "id": "ec62bd5e2e768c55151f12678f44714e_total_over_156.5",
@@ -791,7 +1045,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-11-27T22:25:35.519925+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 63,
+   "finalAway": 68
   },
   {
    "id": "a3b0558a4bc97d4aedb25c7e618304f4_spread_georgiabulldogs_-5.5",
