@@ -1,6 +1,138 @@
 {
- "updatedAt": "2026-11-29T02:54:52.371700+00:00",
+ "updatedAt": "2026-11-29T21:31:09.159315+00:00",
  "bets": [
+  {
+   "id": "fe77401df2610da2136c5e1a837dc2ab_moneyline_montanastbobcats_ml",
+   "gameId": "fe77401df2610da2136c5e1a837dc2ab",
+   "homeTeam": "South Dakota Coyotes",
+   "awayTeam": "Montana St Bobcats",
+   "startTime": "2026-12-01T01:00:00Z",
+   "type": "moneyline",
+   "side": "Montana St Bobcats",
+   "line": null,
+   "label": "Montana St Bobcats to win",
+   "entryPrice": 0.65,
+   "entryWorth": 0.65,
+   "edge": 0,
+   "books": 2,
+   "score": 50,
+   "scoreLabel": "Thin",
+   "rank": 9,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-11-29T21:31:09.159315+00:00",
+   "result": null
+  },
+  {
+   "id": "fe77401df2610da2136c5e1a837dc2ab_spread_montanastbobcats_-4.5",
+   "gameId": "fe77401df2610da2136c5e1a837dc2ab",
+   "homeTeam": "South Dakota Coyotes",
+   "awayTeam": "Montana St Bobcats",
+   "startTime": "2026-12-01T01:00:00Z",
+   "type": "spread",
+   "side": "Montana St Bobcats",
+   "line": -4.5,
+   "label": "Montana St Bobcats -4.5",
+   "entryPrice": 0.51,
+   "entryWorth": 0.51,
+   "edge": 0,
+   "books": 4,
+   "score": 50,
+   "scoreLabel": "Thin",
+   "rank": 10,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-11-29T21:31:09.159315+00:00",
+   "result": null
+  },
+  {
+   "id": "b7e390fab133d61c3b77dc3d080068c1_total_under_152.5",
+   "gameId": "b7e390fab133d61c3b77dc3d080068c1",
+   "homeTeam": "Grand Canyon Antelopes",
+   "awayTeam": "Incarnate Word Cardinals",
+   "startTime": "2026-11-30T01:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 152.5,
+   "label": "Under 152.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.497,
+   "edge": -0.003,
+   "books": 4,
+   "score": 53,
+   "scoreLabel": "Thin",
+   "rank": 4,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-11-29T21:31:09.159315+00:00",
+   "result": null
+  },
+  {
+   "id": "1980e98252fe236d7b6ba297643dc8de_total_over_144.5",
+   "gameId": "1980e98252fe236d7b6ba297643dc8de",
+   "homeTeam": "Washington Huskies",
+   "awayTeam": "Norfolk St Spartans",
+   "startTime": "2026-11-30T00:30:00Z",
+   "type": "total",
+   "side": "over",
+   "line": 144.5,
+   "label": "Over 144.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.5,
+   "edge": 0.01,
+   "books": 2,
+   "score": 59,
+   "scoreLabel": "Thin",
+   "rank": 1,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-11-29T21:31:09.159315+00:00",
+   "result": null
+  },
+  {
+   "id": "6806538a8cb9486a624500a9e35f4e43_total_over_141.5",
+   "gameId": "6806538a8cb9486a624500a9e35f4e43",
+   "homeTeam": "North Texas Mean Green",
+   "awayTeam": "Drake Bulldogs",
+   "startTime": "2026-11-29T23:30:00Z",
+   "type": "total",
+   "side": "over",
+   "line": 141.5,
+   "label": "Over 141.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.488,
+   "edge": -0.002,
+   "books": 2,
+   "score": 54,
+   "scoreLabel": "Thin",
+   "rank": 3,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-11-29T21:31:09.159315+00:00",
+   "result": null
+  },
+  {
+   "id": "6806538a8cb9486a624500a9e35f4e43_spread_northtexasmeangreen_-1.5",
+   "gameId": "6806538a8cb9486a624500a9e35f4e43",
+   "homeTeam": "North Texas Mean Green",
+   "awayTeam": "Drake Bulldogs",
+   "startTime": "2026-11-29T23:30:00Z",
+   "type": "spread",
+   "side": "North Texas Mean Green",
+   "line": -1.5,
+   "label": "North Texas Mean Green -1.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.493,
+   "edge": 0.003,
+   "books": 4,
+   "score": 52,
+   "scoreLabel": "Thin",
+   "rank": 6,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-11-29T21:31:09.159315+00:00",
+   "result": null
+  },
   {
    "id": "bc36d47e7b1529ac7cad7834ff113dfc_spread_fresnostbulldogs_-2.5",
    "gameId": "bc36d47e7b1529ac7cad7834ff113dfc",
@@ -21,6 +153,94 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-11-29T02:54:52.371700+00:00",
+   "result": null
+  },
+  {
+   "id": "bc36d47e7b1529ac7cad7834ff113dfc_moneyline_fresnostbulldogs_ml",
+   "gameId": "bc36d47e7b1529ac7cad7834ff113dfc",
+   "homeTeam": "Fresno St Bulldogs",
+   "awayTeam": "South Dakota St Jackrabbits",
+   "startTime": "2026-11-29T23:00:00Z",
+   "type": "moneyline",
+   "side": "Fresno St Bulldogs",
+   "line": null,
+   "label": "Fresno St Bulldogs to win",
+   "entryPrice": 0.54,
+   "entryWorth": 0.544,
+   "edge": 0.004,
+   "books": 8,
+   "score": 52,
+   "scoreLabel": "Thin",
+   "rank": 5,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-11-29T21:31:09.159315+00:00",
+   "result": null
+  },
+  {
+   "id": "bc36d47e7b1529ac7cad7834ff113dfc_total_under_150.5",
+   "gameId": "bc36d47e7b1529ac7cad7834ff113dfc",
+   "homeTeam": "Fresno St Bulldogs",
+   "awayTeam": "South Dakota St Jackrabbits",
+   "startTime": "2026-11-29T23:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 150.5,
+   "label": "Under 150.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.501,
+   "edge": 0.001,
+   "books": 8,
+   "score": 51,
+   "scoreLabel": "Thin",
+   "rank": 7,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-11-29T21:31:09.159315+00:00",
+   "result": null
+  },
+  {
+   "id": "33df35f47bd149098cd898b120c91ea5_spread_ohiostbuckeyes_-25.5",
+   "gameId": "33df35f47bd149098cd898b120c91ea5",
+   "homeTeam": "Ohio State Buckeyes",
+   "awayTeam": "Lipscomb Bisons",
+   "startTime": "2026-11-29T22:30:00Z",
+   "type": "spread",
+   "side": "Ohio State Buckeyes",
+   "line": -25.5,
+   "label": "Ohio State Buckeyes -25.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.489,
+   "edge": 0.009,
+   "books": 2,
+   "score": 54,
+   "scoreLabel": "Thin",
+   "rank": 2,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-11-29T21:31:09.159315+00:00",
+   "result": null
+  },
+  {
+   "id": "2fb6b63ff48e713929c3bf363a31faf1_spread_floridagulfcoasteagles_-3.5",
+   "gameId": "2fb6b63ff48e713929c3bf363a31faf1",
+   "homeTeam": "New Orleans Privateers",
+   "awayTeam": "Florida Gulf Coast Eagles",
+   "startTime": "2026-11-29T22:00:00Z",
+   "type": "spread",
+   "side": "Florida Gulf Coast Eagles",
+   "line": -3.5,
+   "label": "Florida Gulf Coast Eagles -3.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.49,
+   "edge": -0.0,
+   "books": 5,
+   "score": 50,
+   "scoreLabel": "Thin",
+   "rank": 8,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-11-29T21:31:09.159315+00:00",
    "result": null
   },
   {
@@ -351,7 +571,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-11-28T03:48:40.996727+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 68,
+   "finalAway": 79
   },
   {
    "id": "ac2865b89583a7cf6926af5af7862d83_total_over_165.5",
@@ -373,7 +595,9 @@
    "best": false,
    "model": "disagrees",
    "firstSeenAt": "2026-11-28T03:48:40.996727+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 79,
+   "finalAway": 52
   },
   {
    "id": "23fa84767409d0b0926e13fc1acf4c8d_total_under_146.5",
@@ -395,7 +619,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-11-28T21:28:42.129589+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 68,
+   "finalAway": 79
   },
   {
    "id": "0621e218a662075859e747c4fa500e6b_spread_moreheadsteagles_1.5",
@@ -417,7 +643,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-11-28T21:28:42.129589+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 86,
+   "finalAway": 88
   },
   {
    "id": "675af2e2acc87f1c2e6733db1fae1e4e_spread_portlandstvikings_6.5",
@@ -439,7 +667,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-11-28T21:28:42.129589+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 80,
+   "finalAway": 85
   },
   {
    "id": "72a6c6f2d7b437d489d489b8850db58a_spread_bethunecookmanwildcats_9.5",
@@ -461,7 +691,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-11-28T21:28:42.129589+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 75,
+   "finalAway": 74
   },
   {
    "id": "ac2865b89583a7cf6926af5af7862d83_spread_utahtechtrailblazers_16.5",
@@ -483,7 +715,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-11-28T21:28:42.129589+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 79,
+   "finalAway": 52
   },
   {
    "id": "0621e218a662075859e747c4fa500e6b_spread_moreheadsteagles_2.5",
@@ -505,7 +739,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-11-28T22:32:26.419130+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 86,
+   "finalAway": 88
   },
   {
    "id": "0621e218a662075859e747c4fa500e6b_total_under_150.5",
@@ -527,7 +763,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-11-28T22:32:26.419130+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 86,
+   "finalAway": 88
   },
   {
    "id": "675af2e2acc87f1c2e6733db1fae1e4e_total_under_154.5",
@@ -549,7 +787,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-11-28T22:32:26.419130+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 80,
+   "finalAway": 85
   },
   {
    "id": "0621e218a662075859e747c4fa500e6b_moneyline_moreheadsteagles_ml",
@@ -571,7 +811,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-11-28T22:32:26.419130+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 86,
+   "finalAway": 88
   },
   {
    "id": "154f6ed9e99356bd23a0acd542c26f5c_total_over_142.5",

@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-11-29T02:54:17.759401+00:00",
+ "updatedAt": "2026-11-29T21:30:08.961348+00:00",
  "minEdge": 0.02,
  "summary": {
   "flagged": 27,
-  "graded": 15,
-  "wins": 3,
-  "losses": 12,
-  "profitUnits": -8.57,
-  "roiPct": -57.1,
+  "graded": 17,
+  "wins": 4,
+  "losses": 13,
+  "profitUnits": -8.4,
+  "roiPct": -49.4,
   "avgEntryEdgePct": 2.49,
   "avgEdgeVsClosePct": 2.37,
   "beatClosePct": 100.0,
@@ -138,7 +138,10 @@
    "closeFair": 0.5,
    "closePrice": 0.48,
    "closeAt": "2026-11-28T21:27:59.224051+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 68,
+   "finalAway": 79,
+   "gradedAt": "2026-11-29T21:30:08.961348+00:00"
   },
   {
    "id": "0621e218a662075859e747c4fa500e6b_spread_moreheadsteagles_2.5",
@@ -159,7 +162,10 @@
    "closeFair": 0.484,
    "closePrice": 0.46,
    "closeAt": "2026-11-28T22:32:04.730902+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 86,
+   "finalAway": 88,
+   "gradedAt": "2026-11-29T21:30:08.961348+00:00"
   },
   {
    "id": "7597feb141f43dac0aadd1c931ec3fac_total_over_149.5",
