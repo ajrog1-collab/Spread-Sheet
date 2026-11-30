@@ -27332,6 +27332,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
             // Count best bets for the completion toast
             const finalBestBets = document.querySelectorAll('#bestBetsList .best-bets-grid-row, #bestBetsList .bb-pick-card').length;
 
+            if (!SNAPSHOT && (state.games || []).length) ssDataAt = new Date().toISOString();
             renderValueTab();
             renderToday();
             renderLongshots();
@@ -29273,7 +29274,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
             // Freshness of the saved prices
             {
                 const fr = document.getElementById('ssFresh');
-                const at = SNAPSHOT?.updatedAt ? new Date(SNAPSHOT.updatedAt) : (state.lastRefresh ? new Date(state.lastRefresh) : null);
+                const at = ssDataAt ? new Date(ssDataAt) : null;
                 if (fr && at && !isNaN(at)) {
                     const hrs = (Date.now() - at) / 36e5;
                     fr.textContent = `Prices as of ${at.toLocaleString('en-US', { weekday: hrs > 20 ? 'short' : undefined, hour: 'numeric', minute: '2-digit' })}`;
@@ -29488,9 +29489,13 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
             const res = await ssAdminCall('/api/admin/refresh', 'POST');
             if (res.status === 401) { localStorage.removeItem('ss_admin_token'); return ssAdminRefresh(); }
             ssSlip = []; updateTrackedBadge();
-            refreshAllData();   // live data in this browser right away
-            ssToast(res.body.started ? 'Refreshing now. Everyone will see the new data in about 5 minutes.'
-                                     : `Live data loaded here. ${res.body.error || 'Saved data for everyone was not updated.'}`, res.body.started ? 'ok' : 'warn');
+            const before = ssDataAt;
+            ssToast('Loading live prices… the server can take up to a minute to wake up.');
+            try { await refreshAllData(); } catch (e) { /* reported below */ }
+            const liveOk = ssDataAt && ssDataAt !== before && (Date.now() - new Date(ssDataAt)) < 120000;
+            const everyone = res.body.started ? 'Everyone will see new data in about 5 minutes.' : `Saved data for everyone was not updated: ${res.body.error || 'unknown error'}`;
+            ssToast(liveOk ? `Live prices loaded. ${everyone}` : `Live prices did not load (the server may still be waking up; try again in a minute). ${everyone}`,
+                    liveOk && res.body.started ? 'ok' : 'warn');
         }
         function ssAdminRefresh() {
             if (localStorage.getItem('ss_admin_token')) return ssRunRefresh();
@@ -29773,11 +29778,13 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
 
         // ===== Scheduled snapshot (written twice a day by GitHub Actions) =====
         let SNAPSHOT = null;
+        let ssDataAt = null;   // when the data on screen was fetched (saved snapshot or live refresh)
         async function loadSnapshotAndRender() {
             try {
                 const r = await fetch('data/snapshot.json', { cache: 'no-store' });
                 if (!r.ok) return false;
                 SNAPSHOT = await r.json();
+                ssDataAt = SNAPSHOT.updatedAt || null;
                 ssSlip = []; updateTrackedBadge();
                 if (SNAPSHOT.teams) loadTeamMeta(SNAPSHOT.teams);
                 await refreshAllData();
