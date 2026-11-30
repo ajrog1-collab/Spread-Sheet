@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-11-29T22:45:26.319943+00:00",
+ "updatedAt": "2026-11-30T03:14:18.421417+00:00",
  "minEdge": 0.02,
  "summary": {
   "flagged": 28,
-  "graded": 17,
-  "wins": 4,
-  "losses": 13,
-  "profitUnits": -8.4,
-  "roiPct": -49.4,
+  "graded": 22,
+  "wins": 6,
+  "losses": 16,
+  "profitUnits": -9.19,
+  "roiPct": -41.8,
   "avgEntryEdgePct": 2.5,
   "avgEdgeVsClosePct": 2.39,
   "beatClosePct": 100.0,
@@ -54,7 +54,10 @@
    "closeFair": 0.49,
    "closePrice": 0.47,
    "closeAt": "2026-11-29T02:54:17.759401+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 84,
+   "finalAway": 87,
+   "gradedAt": "2026-11-30T03:14:18.421417+00:00"
   },
   {
    "id": "80408e77ca89916ab5ef55f35855750f_spread_utahstaggies_-2.5",
@@ -75,7 +78,10 @@
    "closeFair": 0.492,
    "closePrice": 0.47,
    "closeAt": "2026-11-29T02:54:17.759401+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 77,
+   "finalAway": 71,
+   "gradedAt": "2026-11-30T03:14:18.421417+00:00"
   },
   {
    "id": "5acf62e5e9eebcb6ac0156a08a866933_total_over_153.5",
@@ -96,7 +102,10 @@
    "closeFair": 0.5,
    "closePrice": 0.48,
    "closeAt": "2026-11-29T02:54:17.759401+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 78,
+   "finalAway": 70,
+   "gradedAt": "2026-11-30T03:14:18.421417+00:00"
   },
   {
    "id": "60fe9691991c32d81c4d45707e723701_spread_maineblackbears_-2.5",
@@ -117,7 +126,10 @@
    "closeFair": 0.49,
    "closePrice": 0.45,
    "closeAt": "2026-11-29T02:54:17.759401+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 89,
+   "finalAway": 80,
+   "gradedAt": "2026-11-30T03:14:18.421417+00:00"
   },
   {
    "id": "c12532f69cb63c9a2e000c7d4d4575b6_spread_louisvillecardinals_-6.5",
@@ -138,7 +150,10 @@
    "closeFair": 0.498,
    "closePrice": 0.47,
    "closeAt": "2026-11-29T02:54:17.759401+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 96,
+   "finalAway": 69,
+   "gradedAt": "2026-11-30T03:14:18.421417+00:00"
   },
   {
    "id": "23fa84767409d0b0926e13fc1acf4c8d_total_under_146.5",
