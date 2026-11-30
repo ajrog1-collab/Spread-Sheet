@@ -1,12 +1,14 @@
 name: Refresh data
 
-# Times are UTC. During standard time (Nov-early Mar): 14:00 = 9am ET, 22:00 = 5pm ET, 16:30 = 11:30am ET.
+# Times are UTC. GitHub often starts scheduled runs late (sometimes by hours) when they are set on the
+# hour, because everyone schedules :00. Odd minutes and slightly earlier times make the data land on time.
+# Standard time (Nov-early Mar): 13:13 = 8:13am ET, 21:41 = 4:41pm ET, 15:23 = 10:23am ET.
 # After clocks change in March each run happens one hour later in ET.
 on:
   schedule:
-    - cron: "0 14 * * *"       # morning: every day
-    - cron: "0 22 * * *"       # evening: every day, before most tip-offs
-    - cron: "30 16 * * 0,6"    # weekends: before the noon-4pm games
+    - cron: "13 13 * * *"      # morning: every day
+    - cron: "41 21 * * *"      # evening: every day, before most tip-offs
+    - cron: "23 15 * * 0,6"    # weekends: before the noon-4pm games
   workflow_dispatch: {}        # "Run workflow" button for a manual refresh
 
 permissions:
