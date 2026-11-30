@@ -51,7 +51,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:wght@600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles/brand.css?v=20260122d">
     <style>
         :root { --transition-speed: 0.25s; }
 
@@ -10221,6 +10220,13 @@
         .ss-bar-count { font-size: 14px; color: var(--ss-muted); }
         .ss-bar-count b { color: var(--ss-orange-text); }
         .bb-track-btn.tracked, .ss-btn-outline.tracked { background: var(--ss-navy) !important; color: #FFFFFF !important; }
+        .ss-fresh { font-size: 12px; color: #B9C7DA; white-space: nowrap; }
+        .ss-stale { background: #FFF6DB; color: #6B4E00; border: 1px solid #E9CF7A; border-radius: 10px; padding: 10px 14px; font-size: 13px; font-weight: 600; }
+        :root[data-theme="dark"] .ss-stale { background: #3A3214; color: #F5DE8A; border-color: #6B5A20; }
+        .ss-rk-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+        .ss-rk-seg { width: auto; }
+        .ss-rk-seg button { flex: none; padding: 0 16px; }
+        .ss-tile-nobet .ss-hide-phone { font-weight: 600; }
         /* Polymarket off */
         body.ss-nopoly .ss-toolbar--sticky .ss-seg,
         body.ss-nopoly .ss-vcall, body.ss-nopoly .ss-why-s2, body.ss-nopoly .ss-why-t2, body.ss-nopoly .ss-ml,
@@ -11038,6 +11044,7 @@
                         <h1 class="ss-hero-title">Today's Top 10</h1>
                         <span class="ss-kicker" id="ssDate"></span>
                         <span class="ss-top-spacer"></span>
+                        <span class="ss-fresh" id="ssFresh"></span>
                         <span id="ssTopToggle"></span>
                     </div>
                     <p id="ssHeroSub" hidden></p>
@@ -11114,7 +11121,7 @@
                         <div class="ss-guide-col">
                             <h4>Callouts</h4>
                             <ul class="ss-guide-key">
-                                <li><span class="ss-tag-best">★ BEST BET</span> 4¢+ off, 3+ books agree</li>
+                                <li><span class="ss-tag-best">★ BEST BET</span> Value bet with a Bet Score of 65+</li>
                                 <li><span class="ss-vcall-tag">VALUE</span> 2¢+ off</li>
                                 <li><span class="ss-tag-ls">LONGSHOT</span> Underdog with value, 15–40% chance</li>
                                 <li><span class="ss-chip ss-chip--lean" style="font-size:11px;padding:2px 7px">Model likes</span> Model lean (unproven)</li>
@@ -11357,6 +11364,13 @@
                         <div class="ss-hero-stats" id="vtStats"></div>
                     </div>
                 </section>
+                <div class="ss-rk-bar">
+                    <div class="ss-fp-seg ss-rk-seg" role="group" aria-label="Which games">
+                        <button type="button" data-v="today" onclick="ssRkDay = 'today'; renderValueTab()">Today</button>
+                        <button type="button" data-v="all" class="active" onclick="ssRkDay = 'all'; renderValueTab()">All</button>
+                    </div>
+                    <span class="ss-bar-count" id="rkCount"></span>
+                </div>
                 <div class="ss-rk" id="vtRows"><div class="ss-empty">Loading…</div></div>
                 <div id="lsRows" hidden></div>
                 <p class="ss-foot">Spreads and totals only, one line per bet. Bets with no lean and no value are left out. Longshots (underdogs with value and a 15–40% chance) are listed at the end. Confirm prices before betting.</p>
@@ -28424,13 +28438,13 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
                           .map(b => scRecentRow(b.date, b.label, `${(b.entryEdge * 100).toFixed(1)}¢ off · pays ${(1 / b.entryPrice).toFixed(1)}×`, b.result)),
                 empty: 'No longshots logged yet. The scheduled refresh adds them twice a day.'
             });
-            const bb = vb.filter(b => ssStrength(b.entryEdge, b.books || 0).best);
+            const bb = vb.filter(b => ssStrength(b.entryEdge, b.books || 0, b).best);
             const bst = scSummarize(bb, vProfit, vClv);
             stats.best = bst;
             const bestEl = document.getElementById('scBest');
             if (bestEl) bestEl.innerHTML = scSection({
                 title: '★ Best Bets',
-                subtitle: 'Value bets that cleared the Best Bet bar: 4¢+ off with 3+ books agreeing. If these do not beat regular value bets over time, the label should go.',
+                subtitle: 'Value bets with a Bet Score of 65 or higher. If these do not beat regular value bets over time, the label should go.',
                 st: bst,
                 statsExtra: `<div class="sc-stat"><span class="sc-num">${bst.clvAvg != null ? (bst.clvAvg >= 0 ? '+' : '') + (bst.clvAvg * 100).toFixed(1) + '¢' : '--'}</span><span class="sc-lbl">Avg vs close</span><span class="sc-sm">value gained after bet</span></div>`,
                 recent: bb.filter(b => b.result).sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 10)
@@ -28499,7 +28513,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
             ['Model Score', 'Shown when Polymarket prices are turned off. 50 + the size of the model\'s disagreement with the line, plus a bonus when a sportsbook offers a better number than the main line. Unproven: model leans have not beaten the market in testing.'],
             ['Best line', 'The most favorable number for a bet across all the sportsbooks we track (for example Virginia −1.5 instead of −2.5). Shown when it beats the main line.'],
             ['Top 10', 'The ten highest Bet Scores today, one side per bet, longshots excluded. On slow days the bottom of the list can be under 50.'],
-            ['Best Bet', 'A value bet that is at least 4¢ off with 3 or more sportsbooks agreeing on what it is worth. Shown with ★ and an orange outline.'],
+            ['Best Bet', 'A value bet (2¢+ off) with a Bet Score of 65 or higher: a real discount, backed by enough sportsbooks, ideally with the model agreeing. Shown with ★ and orange.'],
             ['Value bet', 'A bet that costs less on Polymarket than the sportsbooks say it is worth, for the same line.'],
             ['Costs', 'The Polymarket price for one share. A share pays $1 if it wins, so 47¢ means you risk 47¢ to win 53¢.'],
             ['Worth', 'What the sportsbooks say the bet should cost: their average odds with their built-in fee (vig) removed, using only books that post the exact same line.'],
@@ -28572,7 +28586,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
                 <div class="glossary-section"><h3>Methodology</h3>
                 <p class="how-p"><strong>Worth.</strong> For each bet we take the sportsbooks' odds at the exact same line, remove their built-in fee (vig), and average them. That is the bet's fair chance, shown in cents.</p>
                 <p class="how-p"><strong>Cost.</strong> The live Polymarket buy price. Stale prices, or gaps over 15¢ (usually mismatched lines), are ignored.</p>
-                <p class="how-p"><strong>Value, Best Bets, Bet Score.</strong> 2¢+ off = value bet. 4¢+ off with 3+ books = Best Bet. The Bet Score turns the expected return (¢ off ÷ price) into 0–100, counts it more when more books agree, and moves 5 points if the model agrees or disagrees.</p>
+                <p class="how-p"><strong>Value, Best Bets, Bet Score.</strong> 2¢+ off = value bet. A value bet with a Bet Score of 65+ = Best Bet. The Bet Score turns the expected return (¢ off ÷ price) into 0–100, counts it more when more books agree, and moves 5 points if the model agrees or disagrees.</p>
                 <p class="how-p"><strong>The model.</strong> Rates teams from efficiency data and projects each spread and total. Tested on all of last season, its leans won 50.3% against closing spreads (52.4% is needed to profit), so it is shown for information and only nudges the Bet Score.</p>
                 <p class="how-p"><strong>Grading.</strong> Every Top 10 bet, value bet and lean is logged before the game and graded from the final score, so the Scorecard cannot be hand-picked.</p></div>
                 <p class="how-note">For information and entertainment only. Not betting advice.</p>`, true);
@@ -28583,7 +28597,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
             const today = new Date().toDateString();
             const L = [`🏀 THE SPREAD SHEET — ${dateStr}`, '━━━━━━━━━━━━━━━━━━━━━━━'];
             const vals = (ssV()?.opportunities || []).filter(o => new Date(o.startTime).toDateString() === today).sort((a, b) => b.edge - a.edge);
-            const bestV = vals.filter(o => ssStrength(o.edge, o.books).best), restV = vals.filter(o => !ssStrength(o.edge, o.books).best);
+            const bestV = vals.filter(o => ssStrength(o.edge, o.books, o).best), restV = vals.filter(o => !ssStrength(o.edge, o.books, o).best);
             const vLine = o => `  ${o.label} — costs ${Math.round(o.polyPrice * 100)}¢, worth ${(o.fairProb * 100).toFixed(1)}¢ (${(o.edge * 100).toFixed(1)}¢ off) [${fmtCardTime(new Date(o.startTime))}]`;
             const t10 = ssTop10();
             L.push(ssPolyOn ? "🔟 TODAY'S TOP 10 (Bet Score 0–100, 50 = fair price)" : "🔟 TODAY'S TOP 10 LEANS (Model Score, unproven)");
@@ -28592,7 +28606,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
                 : `  ${t.rank}. ${t.o.label} — model score ${t.score} (${t.label}) [${fmtCardTime(new Date(t.o.startTime))}]`));
             else L.push('  Nothing to rank yet');
             L.push('');
-            L.push('★ BEST BETS (4¢+ off, 3+ books agree)');
+            L.push('★ BEST BETS (Bet Score 65+)');
             if (bestV.length) bestV.slice(0, 5).forEach(o => L.push(vLine(o))); else L.push('  None today');
             L.push('');
             L.push('💲 OTHER VALUE BETS');
@@ -28699,11 +28713,23 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
             return `<span class="ss-badge" style="width:${size}px;height:${size}px;background:${t.color};color:${t.fg};font-size:${fs}px" aria-hidden="true">${ssEsc(t.abbr)}${t.logo ? `<img src="${ssEsc(t.logo)}" alt="" loading="lazy" onerror="this.remove()">` : ''}</span>`;
         }
 
-        // Strength: 1 bar = 2–4¢ off; 2 bars = 4–6¢ with 3+ books; 3 bars = 6¢+ with 3+ books. Best Bet = 2+ bars.
-        function ssStrength(edge, books) {
+        // Strength bars: 1 = 2–4¢ off; 2 = 4–6¢ with 3+ books; 3 = 6¢+ with 3+ books. Best Bet = value bet with Bet Score 65+.
+        const SS_BEST_SCORE = 65;
+        function ssStrength(edge, books, o) {
             const c = edge * 100;
             const bars = c >= 6 && books >= 3 ? 3 : c >= 4 && books >= 3 ? 2 : c >= 2 ? 1 : 0;
-            return { bars, best: bars >= 2 };
+            // Best Bet: a value bet (2¢+ off) whose Bet Score is 65 or higher
+            let best = false;
+            if (c >= 2 && o) {
+                const price = o.polyPrice ?? o.entryPrice;
+                const g = o.gameId && (state.games || []).find(x => x.id === o.gameId);
+                if (g && o.polyPrice != null) best = ssBetScore(o, g).score >= SS_BEST_SCORE;
+                else if (price) {
+                    const roi = (edge / price) * 100, rel = books >= 4 ? 1 : books === 3 ? 0.85 : 0.7;
+                    best = 50 + roi * 3 * rel >= SS_BEST_SCORE;
+                }
+            }
+            return { bars, best };
         }
         function ssMeter(bars, small) {
             const h = small ? [7, 10, 14] : [8, 12, 16], w = small ? 5 : 6;
@@ -28782,7 +28808,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
 
             let callout = '', best = false, cls = 'ss-mkt--lean';
             if (o) {
-                const st = ssStrength(o.edge, o.books);
+                const st = ssStrength(o.edge, o.books, o);
                 best = st.best;
                 cls = `ss-mkt--lean ss-mkt--hasv${best ? ' ss-mkt--vbest' : ' ss-mkt--vval'}`;
                 callout = `<div class="ss-vcall${best ? ' ss-vcall--best' : ''}"><span class="ss-vcall-tag">${best ? '★ BEST BET' : 'VALUE'}</span><span class="ss-vcall-pick">${ssEsc(ssPickText(g, o))}</span>${ssMeter(st.bars, true)}<b>${ssCents1(o.edge)} off</b></div>`;
@@ -28858,7 +28884,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
                 : off ? `<span class="ss-faint" title="Under 2¢ off: too small to count as value">${ssCents1(o.edge)} off</span>`
                 : `<span class="ss-faint">No Discount</span>`;
             const isVal = o.edge >= 0.02 && ssCategory(o) === 'value';
-            const isBest = isVal && ssStrength(o.edge, o.books).best;
+            const isBest = isVal && ssStrength(o.edge, o.books, o).best;
             const hl = isBest ? ' ss-box--best' : isVal ? ' ss-box--value' : '';
             const tag = isBest ? '<span class="ss-vcall-tag ss-tag-on-best">★ BEST BET</span>' : isVal ? '<span class="ss-vcall-tag ss-tag-on-value">VALUE</span>' : '';
             return `<div class="ss-panel ss-box${hl}">
@@ -29006,7 +29032,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
             const scHtml = sc ? `<span class="ss-bl-score sc-${sc.cls}">${sc.score}</span>` : '<span class="ss-bl-score sc-na">–</span>';
             let tag, pick, detail, cls;
             if (o) {
-                const st = ssStrength(o.edge, o.books);
+                const st = ssStrength(o.edge, o.books, o);
                 tag = st.best ? '★ BEST BET' : 'VALUE';
                 cls = st.best ? 'best' : 'value';
                 pick = ssPickText(g, o);
@@ -29060,7 +29086,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
                 ? (g.spread == null ? '—' : g.spread <= 0 ? `${ssShortName(g, 'home')} ${ssLineText(g.spread)}` : `${ssShortName(g, 'away')} ${ssLineText(-g.spread)}`)
                 : `O/U ${g.total ?? '—'}`;
             if (o) {
-                const st = ssStrength(o.edge, o.books);
+                const st = ssStrength(o.edge, o.books, o);
                 return { g, type, o, l, kind: st.best ? 'best' : 'value', bet: ssPickText(g, o), note: `${ssCents1(o.edge)} off`,
                          sc: ssPolyOn ? ssBetScore(o, g) : ssModelScore(g, type), side: o.type === 'total' ? o.side : (o.side === g.homeTeam ? 'home' : 'away') };
             }
@@ -29069,10 +29095,11 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
                 if (ssPolyOn && sc && sc.score < 50) return { g, type, o: null, l, kind: 'none', bet: l.label, note: '', sc: null, side: null };
                 return { g, type, o: null, l, kind: 'lean', bet: l.label, note: `Model +${l.edge.toFixed(1)} pts`, sc, side: l.side };
             }
-            return { g, type, o: null, l: null, kind: 'none', bet: favLine, note: '', sc: null, side: null };
+            const la = ssLean(g, type, true);
+            return { g, type, o: null, l: null, kind: 'none', bet: la ? la.label : favLine, note: '', sc: null, side: null };
         }
         function ssScoreBlock(x) {
-            if (x.kind === 'none') return '<span class="ss-tile-nobet">No Bet</span>';
+            if (x.kind === 'none') return '<span class="ss-tile-nobet">No Bet<span class="ss-hide-phone"> · model close to the line</span></span>';
             return x.sc ? `<span class="ss-tile-score sc-${x.sc.cls}">${x.sc.score}</span><span class="ss-tile-label">${x.sc.label}</span>`
                         : '<span class="ss-tile-score sc-na">–</span><span class="ss-tile-label">No price</span>';
         }
@@ -29221,7 +29248,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
                 return { n: g.length, w, l: g.length - w, units, beat: clv.length ? clv.filter(x => x > 0).length / clv.length : null };
             };
             const val = bets.filter(b => ssCategory(b) === 'value');
-            return { all: sumOf(val), best: sumOf(val.filter(b => ssStrength(b.entryEdge, b.books || 0).best)), longshot: sumOf(bets.filter(b => ssCategory(b) === 'longshot')) };
+            return { all: sumOf(val), best: sumOf(val.filter(b => ssStrength(b.entryEdge, b.books || 0, b).best)), longshot: sumOf(bets.filter(b => ssCategory(b) === 'longshot')) };
         }
         function ssStatTiles(s) {
             const verdict = s.all.n < 100 ? `Too early · ${s.all.n}/100` : 'See Scorecard';
@@ -29238,11 +29265,25 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
             const games = (state.games || []).slice().sort((a, b) => a.commenceTime - b.commenceTime);
             const by = ssOppsByGame();
             const opps = (ssV()?.opportunities || []).slice().sort((a, b) => b.edge - a.edge);
-            const bests = opps.filter(o => ssStrength(o.edge, o.books).best);
+            const bests = opps.filter(o => ssStrength(o.edge, o.books, o).best);
             const others = opps.length - bests.length;
             const dateEl = document.getElementById('ssDate');
             if (dateEl) dateEl.textContent = new Date().toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
 
+            // Freshness of the saved prices
+            {
+                const fr = document.getElementById('ssFresh');
+                const at = SNAPSHOT?.updatedAt ? new Date(SNAPSHOT.updatedAt) : (state.lastRefresh ? new Date(state.lastRefresh) : null);
+                if (fr && at && !isNaN(at)) {
+                    const hrs = (Date.now() - at) / 36e5;
+                    fr.textContent = `Prices as of ${at.toLocaleString('en-US', { weekday: hrs > 20 ? 'short' : undefined, hour: 'numeric', minute: '2-digit' })}`;
+                    let ban = document.getElementById('ssStale');
+                    if (hrs > 14) {
+                        if (!ban) { ban = document.createElement('div'); ban.id = 'ssStale'; ban.className = 'ss-stale'; ban.setAttribute('role', 'status'); document.getElementById('ssHero')?.before(ban); }
+                        ban.textContent = `Prices were last updated ${Math.round(hrs)} hours ago, so they may have moved. The next update runs around 9 AM or 5 PM ET.`;
+                    } else if (ban) ban.remove();
+                }
+            }
             // Hero: Today's Top 10 by Bet Score (compact: game, bet, score; tap to jump to the game)
             const top = ssTop10();
             const cards = document.getElementById('ssHeroCards');
@@ -29289,7 +29330,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
                 let mlo = o.filter(x => x.type === 'moneyline').sort((x, y) => y.edge - x.edge)[0];
                 let isLs = false;
                 if (!mlo) { mlo = (lsByGame[g.id] || []).sort((x, y) => y.edge - x.edge)[0]; isLs = !!mlo; }
-                const ml = mlo ? { o: mlo, ...(isLs ? { bars: 0, best: false } : ssStrength(mlo.edge, mlo.books)), longshot: isLs, pick: ssShortName(g, mlo.side === g.homeTeam ? 'home' : 'away') + ' to win' } : null;
+                const ml = mlo ? { o: mlo, ...(isLs ? { bars: 0, best: false } : ssStrength(mlo.edge, mlo.books, mlo)), longshot: isLs, pick: ssShortName(g, mlo.side === g.homeTeam ? 'home' : 'away') + ' to win' } : null;
                 const types = ssMarketView === 'all' ? ['spread', 'total'] : [ssMarketView];
                 const shown = types.map(t => t === 'spread' ? spread : total);
                 const scoreVals = types.map(t => ssPolyOn ? ssSideScore(g, t, null)?.score : ssModelScore(g, t)?.score).filter(v => v != null);
@@ -29315,14 +29356,14 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
                       bc.innerHTML = `${games.length} games${ssPolyOn && nb ? ` · <b>★ ${nb} Best Bet${nb === 1 ? '' : 's'}</b>` : ''}`; }
             const counts = document.getElementById('ssCounts');
             if (counts) counts.textContent = `${games.length} games · ${built.filter(r => r.hasLean).length} with leans · ${opps.length} value`;
-            if (!games.length) { wrap.innerHTML = '<div class="ss-empty">No games loaded yet. Data updates around 9 AM and 5 PM ET, or use Refresh Data in the menu.</div>'; return; }
+            if (!games.length) { wrap.innerHTML = '<div class="ss-empty">No upcoming games right now. New games and prices load around 9 AM and 5 PM ET (plus 11:30 AM on weekends).</div>'; return; }
             // Games with no edge sit behind one button
             const noEdge = built.filter(r => !r.worth);
             if (!built.length) {
-                wrap.innerHTML = `<div class="ss-empty">${ssFilter === 'best' ? 'No Best Bets right now. A Best Bet needs 4¢+ off with 3+ sportsbooks agreeing.' : ssFilter === 'value' ? 'No value bets right now.' : 'No games match these filters.'}</div>`;
+                wrap.innerHTML = `<div class="ss-empty">${ssFilter === 'best' ? 'No Best Bets right now. A Best Bet is a value bet with a Bet Score of 65+.' : ssFilter === 'value' ? 'No value bets right now.' : 'No games match these filters.'}</div>`;
                 return;
             }
-            const visible = ssShowNoEdge ? built : built.filter(r => r.worth);
+            const visible = ssShowNoEdge ? built.slice() : built.filter(r => r.worth);
             built.length = 0; visible.forEach(r => built.push(r));
             // Active-filter badge
             const nActive = (ssConf !== 'all') + (!!ssSearch) + ssTop25 + (ssMarketView !== 'all') + (ssSort !== 'time');
@@ -29348,6 +29389,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
 
         // ---- Bets Ranked: every spread and total bet, best score first; tap to expand ----
         const ssRkOpen = new Set();
+        let ssRkDay = 'all';
         function ssRkToggle(key) { ssRkOpen.has(key) ? ssRkOpen.delete(key) : ssRkOpen.add(key); renderValueTab(); }
         function ssRankedList() {
             const out = [];
@@ -29368,7 +29410,11 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
         }
         async function renderValueTab() {
             const rowsEl = document.getElementById('vtRows');
-            const list = ssRankedList();
+            const todayStr = new Date().toDateString();
+            const list = ssRankedList().filter(x => ssRkDay === 'all' || x.g.commenceTime.toDateString() === todayStr);
+            document.querySelectorAll('.ss-rk-seg button').forEach(b => b.classList.toggle('active', b.dataset.v === ssRkDay));
+            const rc = document.getElementById('rkCount');
+            if (rc) rc.textContent = `${list.length} bet${list.length === 1 ? '' : 's'}`;
             const badge = document.getElementById('tabValueCount');
             if (badge) badge.textContent = '';
             const sub = document.getElementById('rkSub');
@@ -29396,7 +29442,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
                         ${open ? ssRkDetail(x) : ''}
                     </div>`;
                 }).join('');
-                rowsEl.innerHTML = (rows || '<div class="ss-empty">No bets to rank yet. Data updates around 9 AM and 5 PM ET.</div>')
+                rowsEl.innerHTML = (rows || `<div class="ss-empty">${ssRkDay === 'today' ? 'No bets for games today. Tap “All” to see later games.' : 'No bets to rank yet. Data updates around 9 AM and 5 PM ET.'}</div>`)
                     + (ssPolyOn ? '<div id="vtLsRows"></div>' : '');
                 restoreTrackedButtonStates();
             }
@@ -29648,7 +29694,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
                 const sc = ssBetScore(o, gameById[o.gameId]);
                 const key = o.gameId + '|' + o.type;
                 if (!bestPer[key] || sc.score > bestPer[key].score || (sc.score === bestPer[key].score && o.edge > bestPer[key].o.edge)) {
-                    bestPer[key] = { o, ...sc, best: o.edge >= 0.02 && ssStrength(o.edge, o.books).best };
+                    bestPer[key] = { o, ...sc, best: o.edge >= 0.02 && ssStrength(o.edge, o.books, o).best };
                 }
             });
             return Object.values(bestPer).sort((a, b) => b.score - a.score || b.o.edge - a.o.edge).slice(0, 10).map((t, i) => ({ ...t, rank: i + 1 }));
