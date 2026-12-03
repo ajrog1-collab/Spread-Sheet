@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-03T15:51:46.823322+00:00",
+ "updatedAt": "2026-12-03T21:09:45.308149+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 55,
+  "flagged": 56,
   "graded": 39,
   "wins": 15,
   "losses": 24,
@@ -14,6 +14,27 @@
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
  "bets": [
+  {
+   "id": "3843d31106f0dc89164b1b0ab271a9ac_total_under_157.5",
+   "gameId": "3843d31106f0dc89164b1b0ab271a9ac",
+   "homeTeam": "Utah Tech Trailblazers",
+   "awayTeam": "Weber State Wildcats",
+   "startTime": "2026-12-04T02:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 157.5,
+   "label": "Under 157.5",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-webst-dxst-2026-12-03",
+   "firstSeenAt": "2026-12-03T21:09:45.308149+00:00",
+   "entryPrice": 0.48,
+   "entryFair": 0.501,
+   "entryEdge": 0.021,
+   "books": 3,
+   "closeFair": 0.501,
+   "closePrice": 0.48,
+   "closeAt": "2026-12-03T21:09:45.308149+00:00",
+   "result": null
+  },
   {
    "id": "9ca100f820a86c279af434d60235d4a4_spread_vcurams_-31.5",
    "gameId": "9ca100f820a86c279af434d60235d4a4",
@@ -51,9 +72,9 @@
    "entryFair": 0.5,
    "entryEdge": 0.02,
    "books": 2,
-   "closeFair": 0.5,
-   "closePrice": 0.48,
-   "closeAt": "2026-12-03T15:51:46.823322+00:00",
+   "closeFair": 0.501,
+   "closePrice": 0.5,
+   "closeAt": "2026-12-03T21:09:45.308149+00:00",
    "result": null
   },
   {
