@@ -1,19 +1,82 @@
 {
- "updatedAt": "2026-12-03T21:09:45.308149+00:00",
+ "updatedAt": "2026-12-04T10:48:02.449634+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 56,
-  "graded": 39,
+  "flagged": 59,
+  "graded": 43,
   "wins": 15,
-  "losses": 24,
-  "profitUnits": -5.79,
-  "roiPct": -14.8,
+  "losses": 28,
+  "profitUnits": -9.79,
+  "roiPct": -22.8,
   "avgEntryEdgePct": 2.52,
-  "avgEdgeVsClosePct": 2.38,
-  "beatClosePct": 98.2,
+  "avgEdgeVsClosePct": 2.39,
+  "beatClosePct": 98.3,
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
  "bets": [
+  {
+   "id": "3ee011384dafd8b9b6d86921276dd810_moneyline_purdueboilermakers_ml",
+   "gameId": "3ee011384dafd8b9b6d86921276dd810",
+   "homeTeam": "Iowa State Cyclones",
+   "awayTeam": "Purdue Boilermakers",
+   "startTime": "2026-12-06T01:00:00Z",
+   "type": "moneyline",
+   "side": "Purdue Boilermakers",
+   "line": null,
+   "label": "Purdue Boilermakers to win",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-pur-iowast-2026-12-05",
+   "firstSeenAt": "2026-12-04T10:48:02.449634+00:00",
+   "entryPrice": 0.25,
+   "entryFair": 0.273,
+   "entryEdge": 0.023,
+   "books": 2,
+   "closeFair": 0.273,
+   "closePrice": 0.25,
+   "closeAt": "2026-12-04T10:48:02.449634+00:00",
+   "result": null
+  },
+  {
+   "id": "7fa24002bf6357a0409a54840fbf19dd_spread_arizonawildcats_3.5",
+   "gameId": "7fa24002bf6357a0409a54840fbf19dd",
+   "homeTeam": "St. John's Red Storm",
+   "awayTeam": "Arizona Wildcats",
+   "startTime": "2026-12-05T17:00:00Z",
+   "type": "spread",
+   "side": "Arizona Wildcats",
+   "line": 3.5,
+   "label": "Arizona Wildcats +3.5",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-arz-stjohn-2026-12-05",
+   "firstSeenAt": "2026-12-04T10:48:02.449634+00:00",
+   "entryPrice": 0.46,
+   "entryFair": 0.495,
+   "entryEdge": 0.035,
+   "books": 3,
+   "closeFair": 0.495,
+   "closePrice": 0.46,
+   "closeAt": "2026-12-04T10:48:02.449634+00:00",
+   "result": null
+  },
+  {
+   "id": "d1c0ca9a5a1ccc50b9529a5b15c2c630_spread_loyolamarymountlions_-4.5",
+   "gameId": "d1c0ca9a5a1ccc50b9529a5b15c2c630",
+   "homeTeam": "Loyola Marymount Lions",
+   "awayTeam": "Hawai'i Rainbow Warriors",
+   "startTime": "2026-12-05T03:00:00Z",
+   "type": "spread",
+   "side": "Loyola Marymount Lions",
+   "line": -4.5,
+   "label": "Loyola Marymount Lions -4.5",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-hawaii-loymry-2026-12-04",
+   "firstSeenAt": "2026-12-04T10:48:02.449634+00:00",
+   "entryPrice": 0.47,
+   "entryFair": 0.49,
+   "entryEdge": 0.02,
+   "books": 4,
+   "closeFair": 0.49,
+   "closePrice": 0.47,
+   "closeAt": "2026-12-04T10:48:02.449634+00:00",
+   "result": null
+  },
   {
    "id": "3843d31106f0dc89164b1b0ab271a9ac_total_under_157.5",
    "gameId": "3843d31106f0dc89164b1b0ab271a9ac",
@@ -75,7 +138,10 @@
    "closeFair": 0.501,
    "closePrice": 0.5,
    "closeAt": "2026-12-03T21:09:45.308149+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 88,
+   "finalAway": 57,
+   "gradedAt": "2026-12-04T10:48:02.449634+00:00"
   },
   {
    "id": "313873fe11a1d53d5bd7012191be870b_total_over_170.5",
@@ -96,7 +162,10 @@
    "closeFair": 0.501,
    "closePrice": 0.48,
    "closeAt": "2026-12-02T11:47:56.259088+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 101,
+   "finalAway": 68,
+   "gradedAt": "2026-12-04T10:48:02.449634+00:00"
   },
   {
    "id": "df028bd806f6aa270febcfb5c4142d74_total_over_167.5",
@@ -117,7 +186,10 @@
    "closeFair": 0.497,
    "closePrice": 0.47,
    "closeAt": "2026-12-01T23:01:24.916000+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 77,
+   "finalAway": 58,
+   "gradedAt": "2026-12-04T10:48:02.449634+00:00"
   },
   {
    "id": "9ccc03026b48141f15323e992e49cd75_spread_arkansaspinebluffgoldenlions_42.5",
@@ -138,7 +210,10 @@
    "closeFair": 0.493,
    "closePrice": 0.48,
    "closeAt": "2026-12-02T17:00:27.865013+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 110,
+   "finalAway": 65,
+   "gradedAt": "2026-12-04T10:48:02.449634+00:00"
   },
   {
    "id": "8ec7138a8be130e3cbf0dc167bdceb75_spread_westernmichiganbroncos_-9.5",
