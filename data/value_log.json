@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-04T10:48:02.449634+00:00",
+ "updatedAt": "2026-12-04T21:28:37.337703+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 59,
+  "flagged": 60,
   "graded": 43,
   "wins": 15,
   "losses": 28,
   "profitUnits": -9.79,
   "roiPct": -22.8,
-  "avgEntryEdgePct": 2.52,
-  "avgEdgeVsClosePct": 2.39,
+  "avgEntryEdgePct": 2.51,
+  "avgEdgeVsClosePct": 2.4,
   "beatClosePct": 98.3,
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
@@ -30,9 +30,9 @@
    "entryFair": 0.273,
    "entryEdge": 0.023,
    "books": 2,
-   "closeFair": 0.273,
-   "closePrice": 0.25,
-   "closeAt": "2026-12-04T10:48:02.449634+00:00",
+   "closeFair": 0.27,
+   "closePrice": 0.28,
+   "closeAt": "2026-12-04T21:28:37.337703+00:00",
    "result": null
   },
   {
@@ -51,9 +51,9 @@
    "entryFair": 0.495,
    "entryEdge": 0.035,
    "books": 3,
-   "closeFair": 0.495,
-   "closePrice": 0.46,
-   "closeAt": "2026-12-04T10:48:02.449634+00:00",
+   "closeFair": 0.508,
+   "closePrice": 0.54,
+   "closeAt": "2026-12-04T21:28:37.337703+00:00",
    "result": null
   },
   {
@@ -75,6 +75,27 @@
    "closeFair": 0.49,
    "closePrice": 0.47,
    "closeAt": "2026-12-04T10:48:02.449634+00:00",
+   "result": null
+  },
+  {
+   "id": "b4169104373ed0ec542ef06fa6d89feb_total_over_137.5",
+   "gameId": "b4169104373ed0ec542ef06fa6d89feb",
+   "homeTeam": "High Point Panthers",
+   "awayTeam": "Wagner Seahawks",
+   "startTime": "2026-12-05T00:00:00Z",
+   "type": "total",
+   "side": "over",
+   "line": 137.5,
+   "label": "Over 137.5",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-wag-hpnt-2026-12-04",
+   "firstSeenAt": "2026-12-04T21:28:37.337703+00:00",
+   "entryPrice": 0.47,
+   "entryFair": 0.491,
+   "entryEdge": 0.021,
+   "books": 3,
+   "closeFair": 0.491,
+   "closePrice": 0.47,
+   "closeAt": "2026-12-04T21:28:37.337703+00:00",
    "result": null
   },
   {
