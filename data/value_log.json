@@ -1,19 +1,61 @@
 {
- "updatedAt": "2026-12-05T22:25:44.753689+00:00",
+ "updatedAt": "2026-12-06T02:41:38.897711+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 76,
-  "graded": 45,
-  "wins": 15,
-  "losses": 30,
-  "profitUnits": -11.79,
-  "roiPct": -26.2,
-  "avgEntryEdgePct": 2.48,
-  "avgEdgeVsClosePct": 2.3,
+  "flagged": 78,
+  "graded": 55,
+  "wins": 22,
+  "losses": 33,
+  "profitUnits": -3.88,
+  "roiPct": -7.1,
+  "avgEntryEdgePct": 2.49,
+  "avgEdgeVsClosePct": 2.32,
   "beatClosePct": 97.4,
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
  "bets": [
+  {
+   "id": "9143ed0ed24c2e0267b660cffb46333c_spread_lemoynedolphins_25.5",
+   "gameId": "9143ed0ed24c2e0267b660cffb46333c",
+   "homeTeam": "Clemson Tigers",
+   "awayTeam": "Le Moyne Dolphins",
+   "startTime": "2026-12-06T18:00:00Z",
+   "type": "spread",
+   "side": "Le Moyne Dolphins",
+   "line": 25.5,
+   "label": "Le Moyne Dolphins +25.5",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-lemyn-clmsn-2026-12-06",
+   "firstSeenAt": "2026-12-06T02:41:38.897711+00:00",
+   "entryPrice": 0.46,
+   "entryFair": 0.496,
+   "entryEdge": 0.036,
+   "books": 3,
+   "closeFair": 0.496,
+   "closePrice": 0.46,
+   "closeAt": "2026-12-06T02:41:38.897711+00:00",
+   "result": null
+  },
+  {
+   "id": "edc532db4ca75d818e678db72499f3d0_moneyline_americaneagles_ml",
+   "gameId": "edc532db4ca75d818e678db72499f3d0",
+   "homeTeam": "UCF Knights",
+   "awayTeam": "American Eagles",
+   "startTime": "2026-12-06T18:00:00Z",
+   "type": "moneyline",
+   "side": "American Eagles",
+   "line": null,
+   "label": "American Eagles to win",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-amercn-ucf-2026-12-06",
+   "firstSeenAt": "2026-12-06T02:41:38.897711+00:00",
+   "entryPrice": 0.08,
+   "entryFair": 0.103,
+   "entryEdge": 0.023,
+   "books": 3,
+   "closeFair": 0.103,
+   "closePrice": 0.08,
+   "closeAt": "2026-12-06T02:41:38.897711+00:00",
+   "result": null
+  },
   {
    "id": "2241f69f352f0070714092d4dba1a475_spread_coloradobuffaloes_-4.5",
    "gameId": "2241f69f352f0070714092d4dba1a475",
@@ -180,7 +222,10 @@
    "closeFair": 0.045,
    "closePrice": 0.025,
    "closeAt": "2026-12-05T03:01:37.921558+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 97,
+   "finalAway": 47,
+   "gradedAt": "2026-12-06T02:41:38.897711+00:00"
   },
   {
    "id": "934f8b7ae6495d2479676502925c362b_spread_tennesseesttigers_-19.5",
@@ -201,7 +246,10 @@
    "closeFair": 0.482,
    "closePrice": 0.45,
    "closeAt": "2026-12-05T22:25:44.753689+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 56,
+   "finalAway": 93,
+   "gradedAt": "2026-12-06T02:41:38.897711+00:00"
   },
   {
    "id": "6567f69cb88b9cc807ff405c9d8a080a_total_over_145.5",
@@ -243,7 +291,10 @@
    "closeFair": 0.491,
    "closePrice": 0.47,
    "closeAt": "2026-12-05T22:25:44.753689+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 66,
+   "finalAway": 84,
+   "gradedAt": "2026-12-06T02:41:38.897711+00:00"
   },
   {
    "id": "ad58b3027c6099682c7fccf1f7057672_spread_samfordbulldogs_7.5",
@@ -264,7 +315,10 @@
    "closeFair": 0.491,
    "closePrice": 0.47,
    "closeAt": "2026-12-05T03:01:37.921558+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 108,
+   "finalAway": 101,
+   "gradedAt": "2026-12-06T02:41:38.897711+00:00"
   },
   {
    "id": "bb9ea7822daa3a7d3a9da6ac17ba83bd_total_over_154.5",
@@ -285,7 +339,10 @@
    "closeFair": 0.49,
    "closePrice": 0.46,
    "closeAt": "2026-12-05T03:01:37.921558+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 86,
+   "finalAway": 59,
+   "gradedAt": "2026-12-06T02:41:38.897711+00:00"
   },
   {
    "id": "5fd98adc0ca13650d81729d3eb8882cc_total_over_145.5",
@@ -306,7 +363,10 @@
    "closeFair": 0.502,
    "closePrice": 0.48,
    "closeAt": "2026-12-05T03:01:37.921558+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 84,
+   "finalAway": 66,
+   "gradedAt": "2026-12-06T02:41:38.897711+00:00"
   },
   {
    "id": "2bb5286277366982ef76ec54077c91e7_moneyline_evansvillepurpleaces_ml",
@@ -327,7 +387,10 @@
    "closeFair": 0.222,
    "closePrice": 0.2,
    "closeAt": "2026-12-05T03:01:37.921558+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 79,
+   "finalAway": 65,
+   "gradedAt": "2026-12-06T02:41:38.897711+00:00"
   },
   {
    "id": "fe8c88ca0257cd8a55ec8187fdf1f79c_spread_holycrosscrusaders_6.5",
@@ -348,7 +411,10 @@
    "closeFair": 0.487,
    "closePrice": 0.46,
    "closeAt": "2026-12-05T03:01:37.921558+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 70,
+   "finalAway": 68,
+   "gradedAt": "2026-12-06T02:41:38.897711+00:00"
   },
   {
    "id": "b2080ebe23e2e1954d8d2abfb49c2c5b_total_over_144.5",
@@ -390,7 +456,10 @@
    "closeFair": 0.496,
    "closePrice": 0.52,
    "closeAt": "2026-12-05T03:01:37.921558+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 64,
+   "finalAway": 62,
+   "gradedAt": "2026-12-06T02:41:38.897711+00:00"
   },
   {
    "id": "d1c0ca9a5a1ccc50b9529a5b15c2c630_spread_loyolamarymountlions_-4.5",
@@ -411,7 +480,10 @@
    "closeFair": 0.49,
    "closePrice": 0.47,
    "closeAt": "2026-12-04T10:48:02.449634+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 56,
+   "finalAway": 61,
+   "gradedAt": "2026-12-06T02:41:38.897711+00:00"
   },
   {
    "id": "b4169104373ed0ec542ef06fa6d89feb_total_over_137.5",
