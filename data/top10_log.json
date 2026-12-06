@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T21:16:33.881156+00:00",
+ "updatedAt": "2026-12-06T22:25:57.144770+00:00",
  "bets": [
   {
    "id": "193bbfbe065a4824565bc1c1bcce5450_moneyline_iowahawkeyes_ml",
@@ -21,6 +21,50 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-06T21:16:33.881156+00:00",
+   "result": null
+  },
+  {
+   "id": "193bbfbe065a4824565bc1c1bcce5450_total_under_139.5",
+   "gameId": "193bbfbe065a4824565bc1c1bcce5450",
+   "homeTeam": "Iowa Hawkeyes",
+   "awayTeam": "Indiana Hoosiers",
+   "startTime": "2026-12-08T00:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 139.5,
+   "label": "Under 139.5",
+   "entryPrice": 0.52,
+   "entryWorth": 0.492,
+   "edge": -0.028,
+   "books": 3,
+   "score": 36,
+   "scoreLabel": "No value",
+   "rank": 8,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-12-06T22:25:57.144770+00:00",
+   "result": null
+  },
+  {
+   "id": "193bbfbe065a4824565bc1c1bcce5450_spread_iowahawkeyes_-3.5",
+   "gameId": "193bbfbe065a4824565bc1c1bcce5450",
+   "homeTeam": "Iowa Hawkeyes",
+   "awayTeam": "Indiana Hoosiers",
+   "startTime": "2026-12-08T00:00:00Z",
+   "type": "spread",
+   "side": "Iowa Hawkeyes",
+   "line": -3.5,
+   "label": "Iowa Hawkeyes -3.5",
+   "entryPrice": 0.53,
+   "entryWorth": 0.495,
+   "edge": -0.035,
+   "books": 3,
+   "score": 33,
+   "scoreLabel": "No value",
+   "rank": 9,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-12-06T22:25:57.144770+00:00",
    "result": null
   },
   {
