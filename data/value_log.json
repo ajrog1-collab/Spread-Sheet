@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-06T02:41:38.897711+00:00",
+ "updatedAt": "2026-12-06T21:16:00.288547+00:00",
  "minEdge": 0.02,
  "summary": {
   "flagged": 78,
-  "graded": 55,
-  "wins": 22,
+  "graded": 57,
+  "wins": 24,
   "losses": 33,
-  "profitUnits": -3.88,
-  "roiPct": -7.1,
+  "profitUnits": -1.62,
+  "roiPct": -2.8,
   "avgEntryEdgePct": 2.49,
   "avgEdgeVsClosePct": 2.32,
   "beatClosePct": 97.4,
@@ -180,7 +180,10 @@
    "closeFair": 0.48,
    "closePrice": 0.46,
    "closeAt": "2026-12-05T22:25:44.753689+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 59,
+   "finalAway": 54,
+   "gradedAt": "2026-12-06T21:16:00.288547+00:00"
   },
   {
    "id": "642621e985622dd4f02ef507ccfc34d3_total_over_152.5",
@@ -201,7 +204,10 @@
    "closeFair": 0.501,
    "closePrice": 0.48,
    "closeAt": "2026-12-05T22:25:44.753689+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 86,
+   "finalAway": 74,
+   "gradedAt": "2026-12-06T21:16:00.288547+00:00"
   },
   {
    "id": "e1991b0e68036a8e3658efe9cc1f38ef_moneyline_montanagrizzlies_ml",
