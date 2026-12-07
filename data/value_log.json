@@ -1,19 +1,40 @@
 {
- "updatedAt": "2026-12-06T22:25:25.147676+00:00",
+ "updatedAt": "2026-12-07T02:51:10.660855+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 78,
-  "graded": 57,
-  "wins": 24,
-  "losses": 33,
-  "profitUnits": -1.62,
-  "roiPct": -2.8,
+  "flagged": 79,
+  "graded": 63,
+  "wins": 26,
+  "losses": 37,
+  "profitUnits": -3.32,
+  "roiPct": -5.3,
   "avgEntryEdgePct": 2.49,
   "avgEdgeVsClosePct": 2.32,
-  "beatClosePct": 97.4,
+  "beatClosePct": 97.5,
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
  "bets": [
+  {
+   "id": "de9ed11fb8698d10e806fb10858a5b7e_moneyline_fairleighdickinsonknights_ml",
+   "gameId": "de9ed11fb8698d10e806fb10858a5b7e",
+   "homeTeam": "Fordham Rams",
+   "awayTeam": "Fairleigh Dickinson Knights",
+   "startTime": "2026-12-08T00:00:00Z",
+   "type": "moneyline",
+   "side": "Fairleigh Dickinson Knights",
+   "line": null,
+   "label": "Fairleigh Dickinson Knights to win",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-fairdk-fordm-2026-12-07",
+   "firstSeenAt": "2026-12-07T02:51:10.660855+00:00",
+   "entryPrice": 0.08,
+   "entryFair": 0.106,
+   "entryEdge": 0.026,
+   "books": 3,
+   "closeFair": 0.106,
+   "closePrice": 0.08,
+   "closeAt": "2026-12-07T02:51:10.660855+00:00",
+   "result": null
+  },
   {
    "id": "9143ed0ed24c2e0267b660cffb46333c_spread_lemoynedolphins_25.5",
    "gameId": "9143ed0ed24c2e0267b660cffb46333c",
@@ -33,7 +54,10 @@
    "closeFair": 0.496,
    "closePrice": 0.46,
    "closeAt": "2026-12-06T02:41:38.897711+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 64,
+   "finalAway": 40,
+   "gradedAt": "2026-12-07T02:51:10.660855+00:00"
   },
   {
    "id": "edc532db4ca75d818e678db72499f3d0_moneyline_americaneagles_ml",
@@ -75,7 +99,10 @@
    "closeFair": 0.491,
    "closePrice": 0.47,
    "closeAt": "2026-12-05T21:16:30.997822+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 75,
+   "finalAway": 60,
+   "gradedAt": "2026-12-07T02:51:10.660855+00:00"
   },
   {
    "id": "4c09ecd973007e30c223e6c4a68a7f85_moneyline_calpolymustangs_ml",
@@ -96,7 +123,10 @@
    "closeFair": 0.161,
    "closePrice": 0.15,
    "closeAt": "2026-12-05T22:25:44.753689+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 72,
+   "finalAway": 56,
+   "gradedAt": "2026-12-07T02:51:10.660855+00:00"
   },
   {
    "id": "a5eb64327d16ec16ee9440a0bac80ab9_moneyline_hamptonpirates_ml",
@@ -117,7 +147,10 @@
    "closeFair": 0.257,
    "closePrice": 0.23,
    "closeAt": "2026-12-05T22:25:44.753689+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 64,
+   "finalAway": 60,
+   "gradedAt": "2026-12-07T02:51:10.660855+00:00"
   },
   {
    "id": "3ee011384dafd8b9b6d86921276dd810_moneyline_purdueboilermakers_ml",
@@ -138,7 +171,10 @@
    "closeFair": 0.217,
    "closePrice": 0.21,
    "closeAt": "2026-12-05T22:25:44.753689+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 69,
+   "finalAway": 43,
+   "gradedAt": "2026-12-07T02:51:10.660855+00:00"
   },
   {
    "id": "744a4fa9ca90a6c5bd668d6b507fef5e_moneyline_floridagulfcoasteagles_ml",
@@ -159,7 +195,10 @@
    "closeFair": 0.213,
    "closePrice": 0.19,
    "closeAt": "2026-12-05T22:25:44.753689+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 75,
+   "finalAway": 67,
+   "gradedAt": "2026-12-07T02:51:10.660855+00:00"
   },
   {
    "id": "798c6eacec7e1fb39d5ecaf270c4a686_moneyline_southcarolinastbulldogs_ml",

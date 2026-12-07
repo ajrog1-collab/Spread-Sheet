@@ -1,6 +1,72 @@
 {
- "updatedAt": "2026-12-06T22:25:57.144770+00:00",
+ "updatedAt": "2026-12-07T02:51:51.195362+00:00",
  "bets": [
+  {
+   "id": "f7ec0efcf5d69952991e0e2c88c604d5_total_under_157.5",
+   "gameId": "f7ec0efcf5d69952991e0e2c88c604d5",
+   "homeTeam": "Ole Miss Rebels",
+   "awayTeam": "William & Mary Tribe",
+   "startTime": "2026-12-08T01:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 157.5,
+   "label": "Under 157.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.496,
+   "edge": -0.004,
+   "books": 5,
+   "score": 53,
+   "scoreLabel": "Thin",
+   "rank": 3,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-07T02:51:51.195362+00:00",
+   "result": null
+  },
+  {
+   "id": "f7ec0efcf5d69952991e0e2c88c604d5_spread_olemissrebels_-21.5",
+   "gameId": "f7ec0efcf5d69952991e0e2c88c604d5",
+   "homeTeam": "Ole Miss Rebels",
+   "awayTeam": "William & Mary Tribe",
+   "startTime": "2026-12-08T01:00:00Z",
+   "type": "spread",
+   "side": "Ole Miss Rebels",
+   "line": -21.5,
+   "label": "Ole Miss Rebels -21.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.507,
+   "edge": 0.007,
+   "books": 3,
+   "score": 49,
+   "scoreLabel": "No value",
+   "rank": 4,
+   "best": false,
+   "model": "disagrees",
+   "firstSeenAt": "2026-12-07T02:51:51.195362+00:00",
+   "result": null
+  },
+  {
+   "id": "5b32725c4fde9ebceda358187694085e_moneyline_loyolamarymountlions_ml",
+   "gameId": "5b32725c4fde9ebceda358187694085e",
+   "homeTeam": "Loyola Marymount Lions",
+   "awayTeam": "Florida Gulf Coast Eagles",
+   "startTime": "2026-12-08T00:30:00Z",
+   "type": "moneyline",
+   "side": "Loyola Marymount Lions",
+   "line": null,
+   "label": "Loyola Marymount Lions to win",
+   "entryPrice": 0.78,
+   "entryWorth": 0.767,
+   "edge": -0.013,
+   "books": 4,
+   "score": 40,
+   "scoreLabel": "No value",
+   "rank": 10,
+   "best": false,
+   "model": "disagrees",
+   "firstSeenAt": "2026-12-07T02:51:51.195362+00:00",
+   "result": null
+  },
   {
    "id": "193bbfbe065a4824565bc1c1bcce5450_moneyline_iowahawkeyes_ml",
    "gameId": "193bbfbe065a4824565bc1c1bcce5450",
@@ -65,6 +131,138 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-06T22:25:57.144770+00:00",
+   "result": null
+  },
+  {
+   "id": "193bbfbe065a4824565bc1c1bcce5450_moneyline_indianahoosiers_ml",
+   "gameId": "193bbfbe065a4824565bc1c1bcce5450",
+   "homeTeam": "Iowa Hawkeyes",
+   "awayTeam": "Indiana Hoosiers",
+   "startTime": "2026-12-08T00:00:00Z",
+   "type": "moneyline",
+   "side": "Indiana Hoosiers",
+   "line": null,
+   "label": "Indiana Hoosiers to win",
+   "entryPrice": 0.41,
+   "entryWorth": 0.418,
+   "edge": 0.008,
+   "books": 7,
+   "score": 56,
+   "scoreLabel": "Thin",
+   "rank": 2,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-12-07T02:51:51.195362+00:00",
+   "result": null
+  },
+  {
+   "id": "193bbfbe065a4824565bc1c1bcce5450_total_over_139.5",
+   "gameId": "193bbfbe065a4824565bc1c1bcce5450",
+   "homeTeam": "Iowa Hawkeyes",
+   "awayTeam": "Indiana Hoosiers",
+   "startTime": "2026-12-08T00:00:00Z",
+   "type": "total",
+   "side": "over",
+   "line": 139.5,
+   "label": "Over 139.5",
+   "entryPrice": 0.51,
+   "entryWorth": 0.508,
+   "edge": -0.002,
+   "books": 3,
+   "score": 49,
+   "scoreLabel": "No value",
+   "rank": 5,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-12-07T02:51:51.195362+00:00",
+   "result": null
+  },
+  {
+   "id": "cef70db873bd2fe3dfc718fde3063e2c_moneyline_mercyhurstlakers_ml",
+   "gameId": "cef70db873bd2fe3dfc718fde3063e2c",
+   "homeTeam": "Coppin St Eagles",
+   "awayTeam": "Mercyhurst Lakers",
+   "startTime": "2026-12-08T00:00:00Z",
+   "type": "moneyline",
+   "side": "Mercyhurst Lakers",
+   "line": null,
+   "label": "Mercyhurst Lakers to win",
+   "entryPrice": 0.6,
+   "entryWorth": 0.602,
+   "edge": 0.002,
+   "books": 4,
+   "score": 46,
+   "scoreLabel": "No value",
+   "rank": 6,
+   "best": false,
+   "model": "disagrees",
+   "firstSeenAt": "2026-12-07T02:51:51.195362+00:00",
+   "result": null
+  },
+  {
+   "id": "de448c5be050e1d5b535f85ec5e00c58_total_over_141.5",
+   "gameId": "de448c5be050e1d5b535f85ec5e00c58",
+   "homeTeam": "VCU Rams",
+   "awayTeam": "North Carolina Central Eagles",
+   "startTime": "2026-12-08T00:00:00Z",
+   "type": "total",
+   "side": "over",
+   "line": 141.5,
+   "label": "Over 141.5",
+   "entryPrice": 0.52,
+   "entryWorth": 0.5,
+   "edge": -0.02,
+   "books": 3,
+   "score": 45,
+   "scoreLabel": "No value",
+   "rank": 7,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-07T02:51:51.195362+00:00",
+   "result": null
+  },
+  {
+   "id": "876318ad8ea8796a9008b8d2da635c7d_spread_lamarcardinals_-12.5",
+   "gameId": "876318ad8ea8796a9008b8d2da635c7d",
+   "homeTeam": "Lamar Cardinals",
+   "awayTeam": "East Texas A&M Lions",
+   "startTime": "2026-12-08T00:00:00Z",
+   "type": "spread",
+   "side": "Lamar Cardinals",
+   "line": -12.5,
+   "label": "Lamar Cardinals -12.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.499,
+   "edge": -0.001,
+   "books": 3,
+   "score": 44,
+   "scoreLabel": "No value",
+   "rank": 8,
+   "best": false,
+   "model": "disagrees",
+   "firstSeenAt": "2026-12-07T02:51:51.195362+00:00",
+   "result": null
+  },
+  {
+   "id": "876318ad8ea8796a9008b8d2da635c7d_moneyline_lamarcardinals_ml",
+   "gameId": "876318ad8ea8796a9008b8d2da635c7d",
+   "homeTeam": "Lamar Cardinals",
+   "awayTeam": "East Texas A&M Lions",
+   "startTime": "2026-12-08T00:00:00Z",
+   "type": "moneyline",
+   "side": "Lamar Cardinals",
+   "line": null,
+   "label": "Lamar Cardinals to win",
+   "entryPrice": 0.86,
+   "entryWorth": 0.855,
+   "edge": -0.005,
+   "books": 3,
+   "score": 44,
+   "scoreLabel": "No value",
+   "rank": 9,
+   "best": false,
+   "model": "disagrees",
+   "firstSeenAt": "2026-12-07T02:51:51.195362+00:00",
    "result": null
   },
   {
@@ -219,7 +417,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-06T02:42:14.425501+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 64,
+   "finalAway": 97
   },
   {
    "id": "dfc6e3be06b93704ddcf56bec61818f2_total_over_151.5",
@@ -241,7 +441,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-06T21:16:33.881156+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 64,
+   "finalAway": 97
   },
   {
    "id": "dfc6e3be06b93704ddcf56bec61818f2_spread_missouritigers_5.5",
@@ -263,7 +465,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-06T21:16:33.881156+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 64,
+   "finalAway": 97
   },
   {
    "id": "dfc6e3be06b93704ddcf56bec61818f2_moneyline_kansasjayhawks_ml",
@@ -285,7 +489,9 @@
    "best": false,
    "model": "disagrees",
    "firstSeenAt": "2026-12-06T21:16:33.881156+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 64,
+   "finalAway": 97
   },
   {
    "id": "c3e5dd0cd57f3fd07478a16f1115cc45_spread_georgiatechyellowjackets_8.5",
@@ -307,7 +513,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-06T02:42:14.425501+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 77,
+   "finalAway": 88
   },
   {
    "id": "2e8375cf2c85b7f2efdc2ff607e47875_spread_butlerbulldogs_6.5",
@@ -329,7 +537,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-06T02:42:14.425501+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 84,
+   "finalAway": 80
   },
   {
    "id": "9198417dd7472b014f6fce53360329da_moneyline_quinnipiacbobcats_ml",
@@ -351,7 +561,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-06T02:42:14.425501+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 78,
+   "finalAway": 99
   },
   {
    "id": "ac16ffa6bff52bd529f9d5792a27fd14_spread_sacredheartpioneers_-1.5",
@@ -373,7 +585,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-06T02:42:14.425501+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 79,
+   "finalAway": 64
   },
   {
    "id": "9143ed0ed24c2e0267b660cffb46333c_spread_lemoynedolphins_25.5",
@@ -395,7 +609,9 @@
    "best": true,
    "model": "agrees",
    "firstSeenAt": "2026-12-06T02:42:14.425501+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 64,
+   "finalAway": 40
   },
   {
    "id": "86f27f64af6e6943d671d312735b90ee_moneyline_uclabruins_ml",
@@ -417,7 +633,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-04T10:48:45.596942+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 89,
+   "finalAway": 81
   },
   {
    "id": "86f27f64af6e6943d671d312735b90ee_total_over_151.5",
@@ -439,7 +657,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-06T02:42:14.425501+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 89,
+   "finalAway": 81
   },
   {
    "id": "2241f69f352f0070714092d4dba1a475_spread_coloradobuffaloes_-4.5",
@@ -461,7 +681,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-05T21:17:33.534023+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 75,
+   "finalAway": 60
   },
   {
    "id": "2241f69f352f0070714092d4dba1a475_total_under_150.5",
@@ -483,7 +705,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-06T02:42:14.425501+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 75,
+   "finalAway": 60
   },
   {
    "id": "2241f69f352f0070714092d4dba1a475_spread_coloradobuffaloes_-3.5",
@@ -505,7 +729,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-06T02:42:14.425501+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 75,
+   "finalAway": 60
   },
   {
    "id": "a2f86177bb5183149db9e8fdaaac31ed_moneyline_idahostbengals_ml",
@@ -527,7 +753,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-05T03:02:39.715164+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 84,
+   "finalAway": 74
   },
   {
    "id": "a2f86177bb5183149db9e8fdaaac31ed_spread_idahostbengals_2.5",
@@ -549,7 +777,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-05T21:17:33.534023+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 84,
+   "finalAway": 74
   },
   {
    "id": "a5eb64327d16ec16ee9440a0bac80ab9_total_over_136.5",
@@ -571,7 +801,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-05T21:17:33.534023+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 64,
+   "finalAway": 60
   },
   {
    "id": "3ee011384dafd8b9b6d86921276dd810_spread_purdueboilermakers_6.5",
@@ -593,7 +825,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-04T21:29:13.633391+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 69,
+   "finalAway": 43
   },
   {
    "id": "e2bcfc72a5e47157804b77b301bd4efe_total_over_143.5",
@@ -615,7 +849,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-05T03:02:39.715164+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 80,
+   "finalAway": 61
   },
   {
    "id": "3ee011384dafd8b9b6d86921276dd810_spread_purdueboilermakers_8.5",
@@ -637,7 +873,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-05T21:17:33.534023+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 69,
+   "finalAway": 43
   },
   {
    "id": "489077286b9f15a33141accee7767d69_spread_middletennesseeblueraiders_5.5",
@@ -659,7 +897,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-05T22:26:11.757301+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 71,
+   "finalAway": 65
   },
   {
    "id": "744a4fa9ca90a6c5bd668d6b507fef5e_total_over_149.5",
@@ -681,7 +921,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-05T22:26:11.757301+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 75,
+   "finalAway": 67
   },
   {
    "id": "813e48fc34b87f668e501ea6eb857d71_spread_saintjosephshawks_9.5",
@@ -703,7 +945,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-05T22:26:11.757301+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 68,
+   "finalAway": 74
   },
   {
    "id": "798c6eacec7e1fb39d5ecaf270c4a686_moneyline_southcarolinastbulldogs_ml",
