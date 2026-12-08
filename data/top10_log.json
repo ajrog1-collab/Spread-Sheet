@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T02:58:54.550502+00:00",
+ "updatedAt": "2026-12-08T07:17:01.893906+00:00",
  "bets": [
   {
    "id": "e36862dc21daf33214d594450bf9892f_spread_wisconsinbadgers_-2.5",
@@ -65,6 +65,72 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-08T02:58:54.550502+00:00",
+   "result": null
+  },
+  {
+   "id": "4a93af598c64d556089452d6ffeb3752_total_over_144.5",
+   "gameId": "4a93af598c64d556089452d6ffeb3752",
+   "homeTeam": "Montana Grizzlies",
+   "awayTeam": "South Dakota Coyotes",
+   "startTime": "2026-12-09T02:00:00Z",
+   "type": "total",
+   "side": "over",
+   "line": 144.5,
+   "label": "Over 144.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.502,
+   "edge": 0.012,
+   "books": 5,
+   "score": 62,
+   "scoreLabel": "Good",
+   "rank": 3,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-08T07:17:01.893906+00:00",
+   "result": null
+  },
+  {
+   "id": "e36862dc21daf33214d594450bf9892f_total_over_140.5",
+   "gameId": "e36862dc21daf33214d594450bf9892f",
+   "homeTeam": "Wisconsin Badgers",
+   "awayTeam": "Purdue Boilermakers",
+   "startTime": "2026-12-09T02:00:00Z",
+   "type": "total",
+   "side": "over",
+   "line": 140.5,
+   "label": "Over 140.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.499,
+   "edge": 0.009,
+   "books": 4,
+   "score": 61,
+   "scoreLabel": "Good",
+   "rank": 8,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-08T07:17:01.893906+00:00",
+   "result": null
+  },
+  {
+   "id": "6bbde29b6237d6087ba580226cd86a52_spread_dukebluedevils_-11.5",
+   "gameId": "6bbde29b6237d6087ba580226cd86a52",
+   "homeTeam": "Duke Blue Devils",
+   "awayTeam": "Georgia Bulldogs",
+   "startTime": "2026-12-09T02:00:00Z",
+   "type": "spread",
+   "side": "Duke Blue Devils",
+   "line": -11.5,
+   "label": "Duke Blue Devils -11.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.502,
+   "edge": 0.012,
+   "books": 7,
+   "score": 57,
+   "scoreLabel": "Thin",
+   "rank": 10,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-12-08T07:17:01.893906+00:00",
    "result": null
   },
   {
@@ -134,6 +200,28 @@
    "result": null
   },
   {
+   "id": "a483a7201810ca0e957934ef0225ac12_spread_pennstnittanylions_7.5",
+   "gameId": "a483a7201810ca0e957934ef0225ac12",
+   "homeTeam": "Penn State Nittany Lions",
+   "awayTeam": "Nebraska Cornhuskers",
+   "startTime": "2026-12-09T01:00:00Z",
+   "type": "spread",
+   "side": "Penn State Nittany Lions",
+   "line": 7.5,
+   "label": "Penn State Nittany Lions +7.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.492,
+   "edge": 0.012,
+   "books": 3,
+   "score": 61,
+   "scoreLabel": "Good",
+   "rank": 5,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-08T07:17:01.893906+00:00",
+   "result": null
+  },
+  {
    "id": "cfa43aa397127a81a6b30dccecf604f9_total_under_142.5",
    "gameId": "cfa43aa397127a81a6b30dccecf604f9",
    "homeTeam": "Texas Tech Red Raiders",
@@ -200,6 +288,116 @@
    "result": null
   },
   {
+   "id": "ccff338277b780f655e21df475c466bc_total_over_136.5",
+   "gameId": "ccff338277b780f655e21df475c466bc",
+   "homeTeam": "Columbia Lions",
+   "awayTeam": "Hofstra Pride",
+   "startTime": "2026-12-09T00:00:00Z",
+   "type": "total",
+   "side": "over",
+   "line": 136.5,
+   "label": "Over 136.5",
+   "entryPrice": 0.47,
+   "entryWorth": 0.489,
+   "edge": 0.019,
+   "books": 3,
+   "score": 65,
+   "scoreLabel": "Good",
+   "rank": 2,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-08T07:17:01.893906+00:00",
+   "result": null
+  },
+  {
+   "id": "c8d7aa9b5e1377d860ceb54b77d41291_total_over_141.5",
+   "gameId": "c8d7aa9b5e1377d860ceb54b77d41291",
+   "homeTeam": "George Mason Patriots",
+   "awayTeam": "Morgan St Bears",
+   "startTime": "2026-12-09T00:00:00Z",
+   "type": "total",
+   "side": "over",
+   "line": 141.5,
+   "label": "Over 141.5",
+   "entryPrice": 0.47,
+   "entryWorth": 0.491,
+   "edge": 0.021,
+   "books": 3,
+   "score": 61,
+   "scoreLabel": "Good",
+   "rank": 4,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-12-08T07:17:01.893906+00:00",
+   "result": null
+  },
+  {
+   "id": "ccff338277b780f655e21df475c466bc_spread_columbialions_-5.5",
+   "gameId": "ccff338277b780f655e21df475c466bc",
+   "homeTeam": "Columbia Lions",
+   "awayTeam": "Hofstra Pride",
+   "startTime": "2026-12-09T00:00:00Z",
+   "type": "spread",
+   "side": "Columbia Lions",
+   "line": -5.5,
+   "label": "Columbia Lions -5.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.49,
+   "edge": 0.01,
+   "books": 4,
+   "score": 61,
+   "scoreLabel": "Good",
+   "rank": 6,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-08T07:17:01.893906+00:00",
+   "result": null
+  },
+  {
+   "id": "b75badf6d9629ba4cca5359777adca6a_total_under_159.5",
+   "gameId": "b75badf6d9629ba4cca5359777adca6a",
+   "homeTeam": "Minnesota Golden Gophers",
+   "awayTeam": "Illinois Fighting Illini",
+   "startTime": "2026-12-09T00:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 159.5,
+   "label": "Under 159.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.5,
+   "edge": 0.01,
+   "books": 7,
+   "score": 61,
+   "scoreLabel": "Good",
+   "rank": 7,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-08T07:17:01.893906+00:00",
+   "result": null
+  },
+  {
+   "id": "b75badf6d9629ba4cca5359777adca6a_spread_minnesotagoldengophers_10.5",
+   "gameId": "b75badf6d9629ba4cca5359777adca6a",
+   "homeTeam": "Minnesota Golden Gophers",
+   "awayTeam": "Illinois Fighting Illini",
+   "startTime": "2026-12-09T00:00:00Z",
+   "type": "spread",
+   "side": "Minnesota Golden Gophers",
+   "line": 10.5,
+   "label": "Minnesota Golden Gophers +10.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.487,
+   "edge": 0.007,
+   "books": 2,
+   "score": 58,
+   "scoreLabel": "Thin",
+   "rank": 9,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-08T07:17:01.893906+00:00",
+   "result": null
+  },
+  {
    "id": "6974607789fcebcbfe22cf64f4a714c4_spread_houstoncougars_-10.5",
    "gameId": "6974607789fcebcbfe22cf64f4a714c4",
    "homeTeam": "Houston Cougars",
@@ -219,6 +417,28 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-08T02:58:54.550502+00:00",
+   "result": null
+  },
+  {
+   "id": "38813e5056a9d0970a7efbe9b5cc31c6_spread_stjohnsredstorm_-40.5",
+   "gameId": "38813e5056a9d0970a7efbe9b5cc31c6",
+   "homeTeam": "St. John's Red Storm",
+   "awayTeam": "Wagner Seahawks",
+   "startTime": "2026-12-08T23:30:00Z",
+   "type": "spread",
+   "side": "St. John's Red Storm",
+   "line": -40.5,
+   "label": "St. John's Red Storm -40.5",
+   "entryPrice": 0.46,
+   "entryWorth": 0.498,
+   "edge": 0.038,
+   "books": 4,
+   "score": 75,
+   "scoreLabel": "Good",
+   "rank": 1,
+   "best": true,
+   "model": "none",
+   "firstSeenAt": "2026-12-08T07:17:01.893906+00:00",
    "result": null
   },
   {
@@ -307,7 +527,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-06T21:16:33.881156+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 71,
+   "finalAway": 91
   },
   {
    "id": "193bbfbe065a4824565bc1c1bcce5450_total_under_139.5",
@@ -329,7 +551,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-06T22:25:57.144770+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 71,
+   "finalAway": 91
   },
   {
    "id": "193bbfbe065a4824565bc1c1bcce5450_spread_iowahawkeyes_-3.5",
@@ -351,7 +575,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-06T22:25:57.144770+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 71,
+   "finalAway": 91
   },
   {
    "id": "193bbfbe065a4824565bc1c1bcce5450_moneyline_indianahoosiers_ml",
@@ -373,7 +599,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-07T02:51:51.195362+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 71,
+   "finalAway": 91
   },
   {
    "id": "193bbfbe065a4824565bc1c1bcce5450_total_over_139.5",
@@ -395,7 +623,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-07T02:51:51.195362+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 71,
+   "finalAway": 91
   },
   {
    "id": "cef70db873bd2fe3dfc718fde3063e2c_moneyline_mercyhurstlakers_ml",
@@ -417,7 +647,9 @@
    "best": false,
    "model": "disagrees",
    "firstSeenAt": "2026-12-07T02:51:51.195362+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 87,
+   "finalAway": 89
   },
   {
    "id": "de448c5be050e1d5b535f85ec5e00c58_total_over_141.5",
@@ -461,7 +693,9 @@
    "best": false,
    "model": "disagrees",
    "firstSeenAt": "2026-12-07T02:51:51.195362+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 90,
+   "finalAway": 74
   },
   {
    "id": "876318ad8ea8796a9008b8d2da635c7d_moneyline_lamarcardinals_ml",
@@ -483,7 +717,9 @@
    "best": false,
    "model": "disagrees",
    "firstSeenAt": "2026-12-07T02:51:51.195362+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 90,
+   "finalAway": 74
   },
   {
    "id": "4b623e9b4f63cef0f5a8d05d8656e5ef_total_over_151.5",
