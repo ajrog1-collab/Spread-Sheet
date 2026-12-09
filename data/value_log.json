@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-08T07:16:25.727006+00:00",
+ "updatedAt": "2026-12-09T00:04:33.516034+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 87,
+  "flagged": 88,
   "graded": 64,
   "wins": 26,
   "losses": 38,
@@ -14,6 +14,27 @@
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
  "bets": [
+  {
+   "id": "7bd87c399a6e5fbb7c356783ea526ca0_spread_utahstaggies_5.5",
+   "gameId": "7bd87c399a6e5fbb7c356783ea526ca0",
+   "homeTeam": "BYU Cougars",
+   "awayTeam": "Utah State Aggies",
+   "startTime": "2026-12-10T03:00:00Z",
+   "type": "spread",
+   "side": "Utah State Aggies",
+   "line": 5.5,
+   "label": "Utah State Aggies +5.5",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-utahst-byu-2026-12-09",
+   "firstSeenAt": "2026-12-09T00:04:33.516034+00:00",
+   "entryPrice": 0.48,
+   "entryFair": 0.501,
+   "entryEdge": 0.021,
+   "books": 3,
+   "closeFair": 0.501,
+   "closePrice": 0.48,
+   "closeAt": "2026-12-09T00:04:33.516034+00:00",
+   "result": null
+  },
   {
    "id": "6bbde29b6237d6087ba580226cd86a52_spread_dukebluedevils_-12.5",
    "gameId": "6bbde29b6237d6087ba580226cd86a52",
@@ -30,9 +51,9 @@
    "entryFair": 0.492,
    "entryEdge": 0.022,
    "books": 2,
-   "closeFair": 0.492,
-   "closePrice": 0.47,
-   "closeAt": "2026-12-08T02:58:01.764215+00:00",
+   "closeFair": 0.495,
+   "closePrice": 0.5,
+   "closeAt": "2026-12-09T00:04:33.516034+00:00",
    "result": null
   },
   {
@@ -51,9 +72,9 @@
    "entryFair": 0.07,
    "entryEdge": 0.024,
    "books": 6,
-   "closeFair": 0.071,
-   "closePrice": 0.043,
-   "closeAt": "2026-12-08T07:16:25.727006+00:00",
+   "closeFair": 0.072,
+   "closePrice": 0.048,
+   "closeAt": "2026-12-09T00:04:33.516034+00:00",
    "result": null
   },
   {
