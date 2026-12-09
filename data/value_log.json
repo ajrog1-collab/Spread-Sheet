@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-09T00:04:33.516034+00:00",
+ "updatedAt": "2026-12-09T06:05:03.106772+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 88,
-  "graded": 64,
-  "wins": 26,
-  "losses": 38,
-  "profitUnits": -4.32,
-  "roiPct": -6.8,
-  "avgEntryEdgePct": 2.48,
+  "flagged": 90,
+  "graded": 70,
+  "wins": 28,
+  "losses": 42,
+  "profitUnits": -5.34,
+  "roiPct": -7.6,
+  "avgEntryEdgePct": 2.49,
   "avgEdgeVsClosePct": 2.33,
-  "beatClosePct": 97.7,
+  "beatClosePct": 97.8,
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
  "bets": [
@@ -30,9 +30,51 @@
    "entryFair": 0.501,
    "entryEdge": 0.021,
    "books": 3,
-   "closeFair": 0.501,
+   "closeFair": 0.488,
    "closePrice": 0.48,
-   "closeAt": "2026-12-09T00:04:33.516034+00:00",
+   "closeAt": "2026-12-09T06:05:03.106772+00:00",
+   "result": null
+  },
+  {
+   "id": "c4ebb2782202add7687eefa0e6a3effb_moneyline_newmexicostaggies_ml",
+   "gameId": "c4ebb2782202add7687eefa0e6a3effb",
+   "homeTeam": "Saint Mary's Gaels",
+   "awayTeam": "New Mexico St Aggies",
+   "startTime": "2026-12-10T03:00:00Z",
+   "type": "moneyline",
+   "side": "New Mexico St Aggies",
+   "line": null,
+   "label": "New Mexico St Aggies to win",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-nmxst-stmry-2026-12-09",
+   "firstSeenAt": "2026-12-09T06:05:03.106772+00:00",
+   "entryPrice": 0.058,
+   "entryFair": 0.078,
+   "entryEdge": 0.02,
+   "books": 5,
+   "closeFair": 0.078,
+   "closePrice": 0.058,
+   "closeAt": "2026-12-09T06:05:03.106772+00:00",
+   "result": null
+  },
+  {
+   "id": "74cd421b4c91910e7af1f819e0aa445c_moneyline_jacksonvilledolphins_ml",
+   "gameId": "74cd421b4c91910e7af1f819e0aa445c",
+   "homeTeam": "South Florida Bulls",
+   "awayTeam": "Jacksonville Dolphins",
+   "startTime": "2026-12-10T00:00:00Z",
+   "type": "moneyline",
+   "side": "Jacksonville Dolphins",
+   "line": null,
+   "label": "Jacksonville Dolphins to win",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-jax-sfl-2026-12-09",
+   "firstSeenAt": "2026-12-09T06:05:03.106772+00:00",
+   "entryPrice": 0.029,
+   "entryFair": 0.066,
+   "entryEdge": 0.037,
+   "books": 5,
+   "closeFair": 0.066,
+   "closePrice": 0.029,
+   "closeAt": "2026-12-09T06:05:03.106772+00:00",
    "result": null
   },
   {
@@ -96,7 +138,10 @@
    "closeFair": 0.491,
    "closePrice": 0.47,
    "closeAt": "2026-12-08T02:58:01.764215+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 59,
+   "finalAway": 69,
+   "gradedAt": "2026-12-09T06:05:03.106772+00:00"
   },
   {
    "id": "cb136717769cf6fb40534320062e2c96_moneyline_presbyterianbluehose_ml",
@@ -117,7 +162,10 @@
    "closeFair": 0.313,
    "closePrice": 0.29,
    "closeAt": "2026-12-08T07:16:25.727006+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 88,
+   "finalAway": 82,
+   "gradedAt": "2026-12-09T06:05:03.106772+00:00"
   },
   {
    "id": "4e475e12e1a95b7aed5efff65df03cb7_moneyline_hamptonpirates_ml",
@@ -138,7 +186,10 @@
    "closeFair": 0.051,
    "closePrice": 0.028,
    "closeAt": "2026-12-08T07:16:25.727006+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 106,
+   "finalAway": 64,
+   "gradedAt": "2026-12-09T06:05:03.106772+00:00"
   },
   {
    "id": "c8d7aa9b5e1377d860ceb54b77d41291_total_over_141.5",
@@ -159,7 +210,10 @@
    "closeFair": 0.491,
    "closePrice": 0.47,
    "closeAt": "2026-12-08T07:16:25.727006+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 93,
+   "finalAway": 64,
+   "gradedAt": "2026-12-09T06:05:03.106772+00:00"
   },
   {
    "id": "38813e5056a9d0970a7efbe9b5cc31c6_spread_stjohnsredstorm_-40.5",
@@ -180,7 +234,10 @@
    "closeFair": 0.498,
    "closePrice": 0.46,
    "closeAt": "2026-12-08T07:16:25.727006+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 85,
+   "finalAway": 55,
+   "gradedAt": "2026-12-09T06:05:03.106772+00:00"
   },
   {
    "id": "57abd0a5798d605b1221c7193a5d7953_moneyline_bucknellbison_ml",
@@ -201,7 +258,10 @@
    "closeFair": 0.371,
    "closePrice": 0.35,
    "closeAt": "2026-12-08T07:16:25.727006+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 49,
+   "finalAway": 51,
+   "gradedAt": "2026-12-09T06:05:03.106772+00:00"
   },
   {
    "id": "de9ed11fb8698d10e806fb10858a5b7e_moneyline_fairleighdickinsonknights_ml",
