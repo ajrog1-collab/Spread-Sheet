@@ -1,19 +1,40 @@
 {
- "updatedAt": "2026-12-10T04:08:04.873547+00:00",
+ "updatedAt": "2026-12-10T09:56:26.421319+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 90,
+  "flagged": 91,
   "graded": 72,
   "wins": 28,
   "losses": 44,
   "profitUnits": -7.34,
   "roiPct": -10.2,
   "avgEntryEdgePct": 2.49,
-  "avgEdgeVsClosePct": 2.33,
+  "avgEdgeVsClosePct": 2.34,
   "beatClosePct": 97.8,
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
  "bets": [
+  {
+   "id": "16b1acc06d3c7493818831bfb6267448_total_under_165.5",
+   "gameId": "16b1acc06d3c7493818831bfb6267448",
+   "homeTeam": "Austin Peay Governors",
+   "awayTeam": "Air Force Falcons",
+   "startTime": "2026-12-11T01:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 165.5,
+   "label": "Under 165.5",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-airf-ausp-2026-12-10",
+   "firstSeenAt": "2026-12-10T09:56:26.421319+00:00",
+   "entryPrice": 0.47,
+   "entryFair": 0.502,
+   "entryEdge": 0.032,
+   "books": 2,
+   "closeFair": 0.502,
+   "closePrice": 0.47,
+   "closeAt": "2026-12-10T09:56:26.421319+00:00",
+   "result": null
+  },
   {
    "id": "7bd87c399a6e5fbb7c356783ea526ca0_spread_utahstaggies_5.5",
    "gameId": "7bd87c399a6e5fbb7c356783ea526ca0",
