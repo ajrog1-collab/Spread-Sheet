@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-09T06:05:03.106772+00:00",
+ "updatedAt": "2026-12-10T04:08:04.873547+00:00",
  "minEdge": 0.02,
  "summary": {
   "flagged": 90,
-  "graded": 70,
+  "graded": 72,
   "wins": 28,
-  "losses": 42,
-  "profitUnits": -5.34,
-  "roiPct": -7.6,
+  "losses": 44,
+  "profitUnits": -7.34,
+  "roiPct": -10.2,
   "avgEntryEdgePct": 2.49,
   "avgEdgeVsClosePct": 2.33,
   "beatClosePct": 97.8,
@@ -75,7 +75,10 @@
    "closeFair": 0.066,
    "closePrice": 0.029,
    "closeAt": "2026-12-09T06:05:03.106772+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 85,
+   "finalAway": 82,
+   "gradedAt": "2026-12-10T04:08:04.873547+00:00"
   },
   {
    "id": "6bbde29b6237d6087ba580226cd86a52_spread_dukebluedevils_-12.5",
@@ -96,7 +99,10 @@
    "closeFair": 0.495,
    "closePrice": 0.5,
    "closeAt": "2026-12-09T00:04:33.516034+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 74,
+   "finalAway": 63,
+   "gradedAt": "2026-12-10T04:08:04.873547+00:00"
   },
   {
    "id": "7fcd8aff11e3000fb28c948e020126a6_moneyline_utsaroadrunners_ml",
