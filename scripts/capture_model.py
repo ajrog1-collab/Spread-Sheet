@@ -240,10 +240,19 @@ def main():
     t_path = os.path.join(DATA_DIR, "top10_log.json")
     tlog = load_json(t_path, {"bets": []})
     tb = {b["id"]: b for b in tlog.get("bets", [])}
-    for b in top10_now:
+
+    # One side bet (spread or moneyline, either team) and one total per game, so a game
+    # is never counted twice for the same result (e.g. Iowa +1.5 and Iowa to win).
+    def group_key(b):
+        game = b.get("gameId") or f'{b.get("homeTeam")}|{b.get("awayTeam")}|{str(b.get("startTime", ""))[:10]}'
+        return game + "|" + ("total" if b.get("type") == "total" else "side")
+    taken = {group_key(b) for b in tb.values()}
+    for b in sorted(top10_now, key=lambda x: -(x.get("score") or 0)):
         st = parse_dt(b.get("startTime"))
-        if b["id"] not in tb and st and st > t:
-            tb[b["id"]] = {**b, "firstSeenAt": t.isoformat(), "result": None}
+        if b["id"] in tb or not st or st <= t or group_key(b) in taken:
+            continue
+        tb[b["id"]] = {**b, "firstSeenAt": t.isoformat(), "result": None}
+        taken.add(group_key(b))
     t_graded = 0
     for b in tb.values():
         st = parse_dt(b.get("startTime"))
