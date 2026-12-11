@@ -28407,14 +28407,14 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
             // Top 10 log: every bet that made the daily Top 10, with its Bet Score
             try {
                 const tr = await fetch('data/top10_log.json', { cache: 'no-store' });
-                const t10 = tr.ok ? ((await tr.json()).bets || []).map(b => ({ ...b, date: b.startTime })) : [];
+                const t10 = ssOnePerGame(tr.ok ? ((await tr.json()).bets || []).filter(b => ssCategory(b) !== 'longshot').map(b => ({ ...b, date: b.startTime })) : []);
                 const tProfit = b => b.result === 'win' ? (1 / b.entryPrice - 1) : -1;
                 const tst = scSummarize(t10, tProfit, () => null);
                 stats.top10 = tst;
                 const tEl = document.getElementById('scTop10');
                 if (tEl) tEl.innerHTML = scSection({
                     title: '🔟 Top 10',
-                    subtitle: 'Every bet that made Today\'s Top 10, at the price shown then. If the Bet Score means anything, higher scores should win more often and return more.',
+                    subtitle: 'Every bet that made Today\'s Top 10, at the price shown then. Each game counts once for its side (spread or moneyline) and once for its total. If the Bet Score means anything, higher scores should win more often and return more.',
                     st: tst,
                     buckets: tst.n ? scBuckets(t10, b => b.score, [0, 50, 60, 70, 80], (lo, hi) => hi ? (lo === 0 ? 'Under 50' : `${lo}–${hi - 1}`) : `${lo}+`, tProfit) : '',
                     recent: t10.filter(b => b.result).sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 10)
@@ -28422,7 +28422,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
                     empty: 'No Top 10 bets logged yet. The scheduled refresh records them twice a day.'
                 });
             } catch (e) { /* no log yet */ }
-            const vb = allLogged.filter(b => ssCategory(b) === 'value');
+            const vb = ssOnePerGame(allLogged.filter(b => ssCategory(b) === 'value'));
             const lsb = allLogged.filter(b => ssCategory(b) === 'longshot');
             const vProfit = b => b.result === 'win' ? (1 / b.entryPrice - 1) : -1;
             const vClv = b => b.closeFair != null ? b.closeFair - b.entryPrice : null;
@@ -29238,6 +29238,22 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
         }
         function ssToggle(id) { ssOpen.has(id) ? ssOpen.delete(id) : ssOpen.add(id); renderToday(); restoreTrackedButtonStates(); }
 
+        // Count each game at most twice: one side bet (spread OR moneyline, either team) and one total.
+        // If a game was logged more than once for the same group, keep the first one logged
+        // (ties: the higher score / bigger discount). Stops Iowa +1.5 and Iowa to win both counting.
+        function ssOnePerGame(bets) {
+            const keep = {};
+            bets.forEach(b => {
+                const game = b.gameId || `${b.homeTeam}|${b.awayTeam}|${String(b.startTime || '').slice(0, 10)}`;
+                const key = game + '|' + (b.type === 'total' ? 'total' : 'side');
+                const cur = keep[key];
+                const t = new Date(b.firstSeenAt || b.startTime || 0).getTime();
+                const tc = cur ? new Date(cur.firstSeenAt || cur.startTime || 0).getTime() : 0;
+                const rank = x => (x.score ?? 0) * 1000 + (x.entryEdge ?? x.edge ?? 0);
+                if (!cur || t < tc || (t === tc && rank(b) > rank(cur))) keep[key] = b;
+            });
+            return Object.values(keep);
+        }
         async function ssValueLogSummary() {
             const log = await loadValueLog();
             const bets = log?.bets || [];
@@ -29248,7 +29264,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
                 const clv = list.filter(b => b.closeFair != null).map(b => b.closeFair - b.entryPrice).filter(x => x !== 0);
                 return { n: g.length, w, l: g.length - w, units, beat: clv.length ? clv.filter(x => x > 0).length / clv.length : null };
             };
-            const val = bets.filter(b => ssCategory(b) === 'value');
+            const val = ssOnePerGame(bets.filter(b => ssCategory(b) === 'value'));
             return { all: sumOf(val), best: sumOf(val.filter(b => ssStrength(b.entryEdge, b.books || 0, b).best)), longshot: sumOf(bets.filter(b => ssCategory(b) === 'longshot')) };
         }
         function ssStatTiles(s) {
@@ -29697,7 +29713,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
             const bestPer = {};
             pool.forEach(o => {
                 const sc = ssBetScore(o, gameById[o.gameId]);
-                const key = o.gameId + '|' + o.type;
+                const key = o.gameId + '|' + (o.type === 'total' ? 'total' : 'side');
                 if (!bestPer[key] || sc.score > bestPer[key].score || (sc.score === bestPer[key].score && o.edge > bestPer[key].o.edge)) {
                     bestPer[key] = { o, ...sc, best: o.edge >= 0.02 && ssStrength(o.edge, o.books, o).best };
                 }
@@ -29708,7 +29724,7 @@ Residual: ${d.residual > 0 ? '+' : ''}${(d.residual * 100).toFixed(1)}%</title>
         // ===== Longshots: moneyline underdogs with value and a real chance (15–40%) =====
         const LS_MIN = 0.15, LS_MAX = 0.40;
         function ssCategory(o) {
-            const type = o.type, worth = o.fairProb ?? o.entryFair, books = o.books || 0;
+            const type = o.type, worth = o.fairProb ?? o.entryFair ?? o.entryWorth, books = o.books || 0;
             if (type !== 'moneyline' || worth == null) return 'value';
             if (worth >= LS_MAX) return 'value';
             if (worth >= LS_MIN && books >= 3) return 'longshot';
