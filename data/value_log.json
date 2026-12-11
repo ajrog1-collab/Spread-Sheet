@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-11T06:35:38.497906+00:00",
+ "updatedAt": "2026-12-11T11:07:00.899190+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 93,
+  "flagged": 94,
   "graded": 73,
   "wins": 28,
   "losses": 45,
   "profitUnits": -8.34,
   "roiPct": -11.4,
-  "avgEntryEdgePct": 2.49,
+  "avgEntryEdgePct": 2.48,
   "avgEdgeVsClosePct": 2.34,
-  "beatClosePct": 97.8,
+  "beatClosePct": 97.9,
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
  "bets": [
@@ -30,9 +30,9 @@
    "entryFair": 0.503,
    "entryEdge": 0.023,
    "books": 3,
-   "closeFair": 0.503,
+   "closeFair": 0.505,
    "closePrice": 0.48,
-   "closeAt": "2026-12-11T06:35:38.497906+00:00",
+   "closeAt": "2026-12-11T11:07:00.899190+00:00",
    "result": null
   },
   {
@@ -53,7 +53,28 @@
    "books": 5,
    "closeFair": 0.5,
    "closePrice": 0.48,
-   "closeAt": "2026-12-11T06:35:38.497906+00:00",
+   "closeAt": "2026-12-11T11:07:00.899190+00:00",
+   "result": null
+  },
+  {
+   "id": "e3e934e2463106124ce7782a613b0c3c_moneyline_northcarolinacentraleagles_ml",
+   "gameId": "e3e934e2463106124ce7782a613b0c3c",
+   "homeTeam": "Drake Bulldogs",
+   "awayTeam": "North Carolina Central Eagles",
+   "startTime": "2026-12-12T00:30:00Z",
+   "type": "moneyline",
+   "side": "North Carolina Central Eagles",
+   "line": null,
+   "label": "North Carolina Central Eagles to win",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-ncc-drake-2026-12-11",
+   "firstSeenAt": "2026-12-11T11:07:00.899190+00:00",
+   "entryPrice": 0.06,
+   "entryFair": 0.081,
+   "entryEdge": 0.021,
+   "books": 4,
+   "closeFair": 0.081,
+   "closePrice": 0.06,
+   "closeAt": "2026-12-11T11:07:00.899190+00:00",
    "result": null
   },
   {
