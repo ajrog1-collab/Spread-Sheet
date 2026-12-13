@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-13T05:12:46.521442+00:00",
+ "updatedAt": "2026-12-13T06:00:38.058275+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 113,
+  "flagged": 114,
   "graded": 90,
   "wins": 35,
   "losses": 55,
@@ -14,6 +14,27 @@
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
  "bets": [
+  {
+   "id": "63764874b246f2d7c0df673107e793da_moneyline_washingtonhuskies_ml",
+   "gameId": "63764874b246f2d7c0df673107e793da",
+   "homeTeam": "Washington Huskies",
+   "awayTeam": "UCLA Bruins",
+   "startTime": "2026-12-14T01:00:00Z",
+   "type": "moneyline",
+   "side": "Washington Huskies",
+   "line": null,
+   "label": "Washington Huskies to win",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-ucla-wash-2026-12-13",
+   "firstSeenAt": "2026-12-13T06:00:38.058275+00:00",
+   "entryPrice": 0.19,
+   "entryFair": 0.214,
+   "entryEdge": 0.024,
+   "books": 8,
+   "closeFair": 0.214,
+   "closePrice": 0.19,
+   "closeAt": "2026-12-13T06:00:38.058275+00:00",
+   "result": null
+  },
   {
    "id": "2be79ffe9ff5299a05fbf1a768403fa3_spread_iowahawkeyes_-33.5",
    "gameId": "2be79ffe9ff5299a05fbf1a768403fa3",
@@ -32,7 +53,7 @@
    "books": 2,
    "closeFair": 0.488,
    "closePrice": 0.46,
-   "closeAt": "2026-12-13T05:12:46.521442+00:00",
+   "closeAt": "2026-12-13T06:00:38.058275+00:00",
    "result": null
   },
   {
@@ -53,7 +74,7 @@
    "books": 5,
    "closeFair": 0.062,
    "closePrice": 0.04,
-   "closeAt": "2026-12-13T05:12:46.521442+00:00",
+   "closeAt": "2026-12-13T06:00:38.058275+00:00",
    "result": null
   },
   {
