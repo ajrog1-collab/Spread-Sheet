@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T04:23:29.340201+00:00",
+ "updatedAt": "2026-12-14T05:47:45.365409+00:00",
  "minEdge": 0.02,
  "summary": {
   "flagged": 119,
@@ -31,8 +31,8 @@
    "entryEdge": 0.023,
    "books": 6,
    "closeFair": 0.061,
-   "closePrice": 0.038,
-   "closeAt": "2026-12-14T04:23:29.340201+00:00",
+   "closePrice": 0.039,
+   "closeAt": "2026-12-14T05:47:45.365409+00:00",
    "result": null
   },
   {
