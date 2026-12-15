@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-15T10:48:13.621375+00:00",
+ "updatedAt": "2026-12-15T15:40:02.601938+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 125,
+  "flagged": 126,
   "graded": 98,
   "wins": 37,
   "losses": 61,
   "profitUnits": -13.62,
   "roiPct": -13.9,
   "avgEntryEdgePct": 2.47,
-  "avgEdgeVsClosePct": 2.35,
+  "avgEdgeVsClosePct": 2.31,
   "beatClosePct": 98.4,
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
@@ -30,9 +30,9 @@
    "entryFair": 0.052,
    "entryEdge": 0.023,
    "books": 5,
-   "closeFair": 0.052,
-   "closePrice": 0.029,
-   "closeAt": "2026-12-15T10:48:13.621375+00:00",
+   "closeFair": 0.054,
+   "closePrice": 0.034,
+   "closeAt": "2026-12-15T15:40:02.601938+00:00",
    "result": null
   },
   {
@@ -72,9 +72,9 @@
    "entryFair": 0.276,
    "entryEdge": 0.026,
    "books": 9,
-   "closeFair": 0.276,
+   "closeFair": 0.255,
    "closePrice": 0.25,
-   "closeAt": "2026-12-15T10:48:13.621375+00:00",
+   "closeAt": "2026-12-15T15:40:02.601938+00:00",
    "result": null
   },
   {
@@ -93,9 +93,30 @@
    "entryFair": 0.495,
    "entryEdge": 0.025,
    "books": 4,
-   "closeFair": 0.495,
-   "closePrice": 0.47,
-   "closeAt": "2026-12-15T10:48:13.621375+00:00",
+   "closeFair": 0.487,
+   "closePrice": 0.48,
+   "closeAt": "2026-12-15T15:40:02.601938+00:00",
+   "result": null
+  },
+  {
+   "id": "21eb32d28c8d9e6bbad3e98111e823dc_moneyline_drexeldragons_ml",
+   "gameId": "21eb32d28c8d9e6bbad3e98111e823dc",
+   "homeTeam": "Pittsburgh Panthers",
+   "awayTeam": "Drexel Dragons",
+   "startTime": "2026-12-16T00:00:00Z",
+   "type": "moneyline",
+   "side": "Drexel Dragons",
+   "line": null,
+   "label": "Drexel Dragons to win",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-drexel-pitt-2026-12-15",
+   "firstSeenAt": "2026-12-15T15:40:02.601938+00:00",
+   "entryPrice": 0.037,
+   "entryFair": 0.058,
+   "entryEdge": 0.021,
+   "books": 5,
+   "closeFair": 0.058,
+   "closePrice": 0.037,
+   "closeAt": "2026-12-15T15:40:02.601938+00:00",
    "result": null
   },
   {
@@ -114,9 +135,9 @@
    "entryFair": 0.303,
    "entryEdge": 0.023,
    "books": 9,
-   "closeFair": 0.303,
+   "closeFair": 0.282,
    "closePrice": 0.28,
-   "closeAt": "2026-12-15T10:48:13.621375+00:00",
+   "closeAt": "2026-12-15T15:40:02.601938+00:00",
    "result": null
   },
   {
