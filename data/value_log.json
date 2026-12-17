@@ -1,19 +1,82 @@
 {
- "updatedAt": "2026-12-17T01:54:31.007531+00:00",
+ "updatedAt": "2026-12-17T18:25:05.761966+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 144,
-  "graded": 106,
-  "wins": 38,
-  "losses": 68,
-  "profitUnits": -19.54,
-  "roiPct": -18.4,
+  "flagged": 147,
+  "graded": 115,
+  "wins": 40,
+  "losses": 75,
+  "profitUnits": -24.29,
+  "roiPct": -21.1,
   "avgEntryEdgePct": 2.46,
-  "avgEdgeVsClosePct": 2.28,
-  "beatClosePct": 97.9,
+  "avgEdgeVsClosePct": 2.29,
+  "beatClosePct": 98.0,
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
  "bets": [
+  {
+   "id": "2e39a0488f2eebbb3af4e406e50660a6_moneyline_clevelandstvikings_ml",
+   "gameId": "2e39a0488f2eebbb3af4e406e50660a6",
+   "homeTeam": "Oregon St Beavers",
+   "awayTeam": "Cleveland St Vikings",
+   "startTime": "2026-12-18T02:30:00Z",
+   "type": "moneyline",
+   "side": "Cleveland St Vikings",
+   "line": null,
+   "label": "Cleveland St Vikings to win",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-clvst-oregst-2026-12-17",
+   "firstSeenAt": "2026-12-17T18:25:05.761966+00:00",
+   "entryPrice": 0.024,
+   "entryFair": 0.05,
+   "entryEdge": 0.026,
+   "books": 5,
+   "closeFair": 0.05,
+   "closePrice": 0.024,
+   "closeAt": "2026-12-17T18:25:05.761966+00:00",
+   "result": null
+  },
+  {
+   "id": "b073759c046ab523e4ab20bf76781c0d_moneyline_manhattanjaspers_ml",
+   "gameId": "b073759c046ab523e4ab20bf76781c0d",
+   "homeTeam": "Wagner Seahawks",
+   "awayTeam": "Manhattan Jaspers",
+   "startTime": "2026-12-18T00:00:00Z",
+   "type": "moneyline",
+   "side": "Manhattan Jaspers",
+   "line": null,
+   "label": "Manhattan Jaspers to win",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-manh-wag-2026-12-17",
+   "firstSeenAt": "2026-12-17T18:25:05.761966+00:00",
+   "entryPrice": 0.42,
+   "entryFair": 0.451,
+   "entryEdge": 0.031,
+   "books": 7,
+   "closeFair": 0.451,
+   "closePrice": 0.42,
+   "closeAt": "2026-12-17T18:25:05.761966+00:00",
+   "result": null
+  },
+  {
+   "id": "a38859c528be1864b2403aa665353cda_moneyline_coppinsteagles_ml",
+   "gameId": "a38859c528be1864b2403aa665353cda",
+   "homeTeam": "Liberty Flames",
+   "awayTeam": "Coppin St Eagles",
+   "startTime": "2026-12-18T00:00:00Z",
+   "type": "moneyline",
+   "side": "Coppin St Eagles",
+   "line": null,
+   "label": "Coppin St Eagles to win",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-coppst-librty-2026-12-17",
+   "firstSeenAt": "2026-12-17T18:25:05.761966+00:00",
+   "entryPrice": 0.033,
+   "entryFair": 0.054,
+   "entryEdge": 0.021,
+   "books": 3,
+   "closeFair": 0.054,
+   "closePrice": 0.033,
+   "closeAt": "2026-12-17T18:25:05.761966+00:00",
+   "result": null
+  },
   {
    "id": "c8dd4830445257c753e0753651dfd444_total_under_160.5",
    "gameId": "c8dd4830445257c753e0753651dfd444",
@@ -180,7 +243,10 @@
    "closeFair": 0.498,
    "closePrice": 0.51,
    "closeAt": "2026-12-16T09:37:00.436747+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 82,
+   "finalAway": 65,
+   "gradedAt": "2026-12-17T18:25:05.761966+00:00"
   },
   {
    "id": "bc3eb4f753c3d43df80a268df5eb8a9a_spread_canisiusgoldengriffins_31.5",
@@ -201,7 +267,10 @@
    "closeFair": 0.488,
    "closePrice": 0.48,
    "closeAt": "2026-12-16T09:37:00.436747+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 104,
+   "finalAway": 47,
+   "gradedAt": "2026-12-17T18:25:05.761966+00:00"
   },
   {
    "id": "35a2be91cee6b1e46f81cdca993942da_total_under_142.5",
@@ -243,7 +312,10 @@
    "closeFair": 0.491,
    "closePrice": 0.47,
    "closeAt": "2026-12-16T09:37:00.436747+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 91,
+   "finalAway": 102,
+   "gradedAt": "2026-12-17T18:25:05.761966+00:00"
   },
   {
    "id": "e074e494a79b2ffc3d17ab13956c7fdb_moneyline_stetsonhatters_ml",
@@ -264,7 +336,10 @@
    "closeFair": 0.081,
    "closePrice": 0.057,
    "closeAt": "2026-12-16T21:41:58.431072+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 94,
+   "finalAway": 79,
+   "gradedAt": "2026-12-17T18:25:05.761966+00:00"
   },
   {
    "id": "92a9e1a9a2851cf60ef9a2ecf9206182_total_over_160.5",
@@ -285,7 +360,10 @@
    "closeFair": 0.492,
    "closePrice": 0.47,
    "closeAt": "2026-12-16T21:41:58.431072+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 119,
+   "finalAway": 56,
+   "gradedAt": "2026-12-17T18:25:05.761966+00:00"
   },
   {
    "id": "e074e494a79b2ffc3d17ab13956c7fdb_total_under_150.5",
@@ -306,7 +384,10 @@
    "closeFair": 0.502,
    "closePrice": 0.48,
    "closeAt": "2026-12-16T21:41:58.431072+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 94,
+   "finalAway": 79,
+   "gradedAt": "2026-12-17T18:25:05.761966+00:00"
   },
   {
    "id": "35a2be91cee6b1e46f81cdca993942da_moneyline_albanygreatdanes_ml",
@@ -348,7 +429,10 @@
    "closeFair": 0.053,
    "closePrice": 0.029,
    "closeAt": "2026-12-16T21:41:58.431072+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 97,
+   "finalAway": 79,
+   "gradedAt": "2026-12-17T18:25:05.761966+00:00"
   },
   {
    "id": "99243c7f9e1dbc05fadd5f9eeef9bbca_moneyline_dartmouthbiggreen_ml",
@@ -369,7 +453,10 @@
    "closeFair": 0.178,
    "closePrice": 0.17,
    "closeAt": "2026-12-16T21:41:58.431072+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 81,
+   "finalAway": 66,
+   "gradedAt": "2026-12-17T18:25:05.761966+00:00"
   },
   {
    "id": "a0650968feefaf4b43f6c466c7a44050_moneyline_saintpeterspeacocks_ml",
@@ -390,7 +477,10 @@
    "closeFair": 0.049,
    "closePrice": 0.026,
    "closeAt": "2026-12-16T21:41:58.431072+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 85,
+   "finalAway": 67,
+   "gradedAt": "2026-12-17T18:25:05.761966+00:00"
   },
   {
    "id": "9ef939efe3d8e3a1a3737a40f4c353de_moneyline_mercerbears_ml",

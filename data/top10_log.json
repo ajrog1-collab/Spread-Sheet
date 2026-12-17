@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-17T01:55:13.607807+00:00",
+ "updatedAt": "2026-12-17T18:25:59.243530+00:00",
  "bets": [
+  {
+   "id": "2e39a0488f2eebbb3af4e406e50660a6_spread_clevelandstvikings_22.5",
+   "gameId": "2e39a0488f2eebbb3af4e406e50660a6",
+   "homeTeam": "Oregon St Beavers",
+   "awayTeam": "Cleveland St Vikings",
+   "startTime": "2026-12-18T02:30:00Z",
+   "type": "spread",
+   "side": "Cleveland St Vikings",
+   "line": 22.5,
+   "label": "Cleveland St Vikings +22.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.497,
+   "edge": -0.003,
+   "books": 8,
+   "score": 53,
+   "scoreLabel": "Thin",
+   "rank": 9,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-17T18:25:59.243530+00:00",
+   "result": null
+  },
+  {
+   "id": "c937745da5a3c509c6d75c6ce89e129f_spread_bethunecookmanwildcats_24.5",
+   "gameId": "c937745da5a3c509c6d75c6ce89e129f",
+   "homeTeam": "Iowa Hawkeyes",
+   "awayTeam": "Bethune-Cookman Wildcats",
+   "startTime": "2026-12-18T02:00:00Z",
+   "type": "spread",
+   "side": "Bethune-Cookman Wildcats",
+   "line": 24.5,
+   "label": "Bethune-Cookman Wildcats +24.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.496,
+   "edge": -0.004,
+   "books": 3,
+   "score": 53,
+   "scoreLabel": "Thin",
+   "rank": 10,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-17T18:25:59.243530+00:00",
+   "result": null
+  },
   {
    "id": "5dc483657b85ab36080abe90f40b9672_moneyline_northdakotafightinghawks_ml",
    "gameId": "5dc483657b85ab36080abe90f40b9672",
@@ -65,6 +109,50 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-17T01:55:13.607807+00:00",
+   "result": null
+  },
+  {
+   "id": "5dc483657b85ab36080abe90f40b9672_total_under_149.5",
+   "gameId": "5dc483657b85ab36080abe90f40b9672",
+   "homeTeam": "North Dakota Fighting Hawks",
+   "awayTeam": "Green Bay Phoenix",
+   "startTime": "2026-12-18T01:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 149.5,
+   "label": "Under 149.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.503,
+   "edge": 0.003,
+   "books": 6,
+   "score": 57,
+   "scoreLabel": "Thin",
+   "rank": 2,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-17T18:25:59.243530+00:00",
+   "result": null
+  },
+  {
+   "id": "c52ccafedcf0cd491e822e00775c5f08_spread_northcarolinaataggies_6.5",
+   "gameId": "c52ccafedcf0cd491e822e00775c5f08",
+   "homeTeam": "Howard Bison",
+   "awayTeam": "North Carolina A&T Aggies",
+   "startTime": "2026-12-18T01:00:00Z",
+   "type": "spread",
+   "side": "North Carolina A&T Aggies",
+   "line": 6.5,
+   "label": "North Carolina A&T Aggies +6.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.488,
+   "edge": -0.002,
+   "books": 5,
+   "score": 54,
+   "scoreLabel": "Thin",
+   "rank": 8,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-17T18:25:59.243530+00:00",
    "result": null
   },
   {
@@ -153,6 +241,50 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-17T01:55:13.607807+00:00",
+   "result": null
+  },
+  {
+   "id": "6c152f6e11106982e42f4eb900bb70cf_total_under_163.5",
+   "gameId": "6c152f6e11106982e42f4eb900bb70cf",
+   "homeTeam": "Texas A&M Aggies",
+   "awayTeam": "Holy Cross Crusaders",
+   "startTime": "2026-12-18T00:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 163.5,
+   "label": "Under 163.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.49,
+   "edge": 0,
+   "books": 4,
+   "score": 55,
+   "scoreLabel": "Thin",
+   "rank": 5,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-17T18:25:59.243530+00:00",
+   "result": null
+  },
+  {
+   "id": "a38859c528be1864b2403aa665353cda_spread_coppinsteagles_20.5",
+   "gameId": "a38859c528be1864b2403aa665353cda",
+   "homeTeam": "Liberty Flames",
+   "awayTeam": "Coppin St Eagles",
+   "startTime": "2026-12-18T00:00:00Z",
+   "type": "spread",
+   "side": "Coppin St Eagles",
+   "line": 20.5,
+   "label": "Coppin St Eagles +20.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.498,
+   "edge": -0.002,
+   "books": 5,
+   "score": 54,
+   "scoreLabel": "Thin",
+   "rank": 7,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-17T18:25:59.243530+00:00",
    "result": null
   },
   {
@@ -417,7 +549,9 @@
    "best": true,
    "model": "agrees",
    "firstSeenAt": "2026-12-16T06:33:21.528801+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 82,
+   "finalAway": 65
   },
   {
    "id": "bc3eb4f753c3d43df80a268df5eb8a9a_spread_canisiusgoldengriffins_31.5",
@@ -439,7 +573,9 @@
    "best": true,
    "model": "agrees",
    "firstSeenAt": "2026-12-16T06:33:21.528801+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 104,
+   "finalAway": 47
   },
   {
    "id": "78863275b7ecddfe7a953429adbabf83_total_over_140.5",
@@ -461,7 +597,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-16T06:33:21.528801+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 88,
+   "finalAway": 75
   },
   {
    "id": "35a2be91cee6b1e46f81cdca993942da_total_under_142.5",
@@ -505,7 +643,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-16T09:37:39.234492+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 91,
+   "finalAway": 102
   },
   {
    "id": "5ed4a21cc3de82f1403baa11bb6973d3_spread_ballstcardinals_4.5",
@@ -527,7 +667,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-16T09:37:39.234492+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 78,
+   "finalAway": 83
   },
   {
    "id": "e074e494a79b2ffc3d17ab13956c7fdb_total_under_150.5",
@@ -549,7 +691,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-16T21:42:49.574538+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 94,
+   "finalAway": 79
   },
   {
    "id": "2d4dc7d7f7caafd393fee14da5cf4cf5_total_under_155.5",
@@ -571,7 +715,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-16T21:42:49.574538+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 90,
+   "finalAway": 85
   },
   {
    "id": "5a6fcf2e596c7207f2c877abed1fabdc_moneyline_charlestonsouthernbuccaneers_ml",
@@ -593,7 +739,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-16T21:42:49.574538+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 91,
+   "finalAway": 86
   },
   {
    "id": "99243c7f9e1dbc05fadd5f9eeef9bbca_spread_dartmouthbiggreen_9.5",
@@ -615,7 +763,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-16T06:33:21.528801+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 81,
+   "finalAway": 66
   },
   {
    "id": "db1820c0f174726bfde96826d1856799_total_over_162.5",
@@ -637,7 +787,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-16T06:33:21.528801+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 97,
+   "finalAway": 79
   },
   {
    "id": "99243c7f9e1dbc05fadd5f9eeef9bbca_total_over_151.5",
@@ -659,7 +811,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-16T09:37:39.234492+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 81,
+   "finalAway": 66
   },
   {
    "id": "a0650968feefaf4b43f6c466c7a44050_total_over_136.5",
@@ -681,7 +835,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-16T21:42:49.574538+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 85,
+   "finalAway": 67
   },
   {
    "id": "0b210170c11ad79abd878cc29b80a54c_total_under_160.5",
@@ -703,7 +859,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-16T06:33:21.528801+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 90,
+   "finalAway": 71
   },
   {
    "id": "93772b9ef8e11718afa06c8ebe601e92_total_over_135.5",
