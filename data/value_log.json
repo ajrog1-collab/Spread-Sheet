@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-16T21:41:58.431072+00:00",
+ "updatedAt": "2026-12-17T01:54:31.007531+00:00",
  "minEdge": 0.02,
  "summary": {
   "flagged": 144,
-  "graded": 105,
+  "graded": 106,
   "wins": 38,
-  "losses": 67,
-  "profitUnits": -18.54,
-  "roiPct": -17.7,
+  "losses": 68,
+  "profitUnits": -19.54,
+  "roiPct": -18.4,
   "avgEntryEdgePct": 2.46,
   "avgEdgeVsClosePct": 2.28,
   "beatClosePct": 97.9,
@@ -72,9 +72,9 @@
    "entryFair": 0.092,
    "entryEdge": 0.022,
    "books": 8,
-   "closeFair": 0.092,
+   "closeFair": 0.09,
    "closePrice": 0.07,
-   "closeAt": "2026-12-16T21:41:58.431072+00:00",
+   "closeAt": "2026-12-17T01:54:31.007531+00:00",
    "result": null
   },
   {
@@ -411,7 +411,10 @@
    "closeFair": 0.054,
    "closePrice": 0.034,
    "closeAt": "2026-12-15T15:40:02.601938+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 92,
+   "finalAway": 77,
+   "gradedAt": "2026-12-17T01:54:31.007531+00:00"
   },
   {
    "id": "bfe30f8add3223d633f69e4ac6a5b318_spread_northernkentuckynorse_6.5",
