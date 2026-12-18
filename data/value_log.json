@@ -1,19 +1,40 @@
 {
- "updatedAt": "2026-12-17T18:25:05.761966+00:00",
+ "updatedAt": "2026-12-18T00:57:47.132118+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 147,
-  "graded": 115,
-  "wins": 40,
-  "losses": 75,
-  "profitUnits": -24.29,
-  "roiPct": -21.1,
+  "flagged": 148,
+  "graded": 122,
+  "wins": 44,
+  "losses": 78,
+  "profitUnits": -20.18,
+  "roiPct": -16.5,
   "avgEntryEdgePct": 2.46,
-  "avgEdgeVsClosePct": 2.29,
+  "avgEdgeVsClosePct": 2.3,
   "beatClosePct": 98.0,
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
  "bets": [
+  {
+   "id": "c57627f6c207ae35a4470736529aa733_moneyline_easternkentuckycolonels_ml",
+   "gameId": "c57627f6c207ae35a4470736529aa733",
+   "homeTeam": "Eastern Kentucky Colonels",
+   "awayTeam": "South Dakota St Jackrabbits",
+   "startTime": "2026-12-19T00:00:00Z",
+   "type": "moneyline",
+   "side": "Eastern Kentucky Colonels",
+   "line": null,
+   "label": "Eastern Kentucky Colonels to win",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-sdkst-ekent-2026-12-18",
+   "firstSeenAt": "2026-12-18T00:57:47.132118+00:00",
+   "entryPrice": 0.39,
+   "entryFair": 0.421,
+   "entryEdge": 0.031,
+   "books": 5,
+   "closeFair": 0.421,
+   "closePrice": 0.39,
+   "closeAt": "2026-12-18T00:57:47.132118+00:00",
+   "result": null
+  },
   {
    "id": "2e39a0488f2eebbb3af4e406e50660a6_moneyline_clevelandstvikings_ml",
    "gameId": "2e39a0488f2eebbb3af4e406e50660a6",
@@ -31,8 +52,8 @@
    "entryEdge": 0.026,
    "books": 5,
    "closeFair": 0.05,
-   "closePrice": 0.024,
-   "closeAt": "2026-12-17T18:25:05.761966+00:00",
+   "closePrice": 0.029,
+   "closeAt": "2026-12-18T00:57:47.132118+00:00",
    "result": null
   },
   {
@@ -96,7 +117,10 @@
    "closeFair": 0.497,
    "closePrice": 0.48,
    "closeAt": "2026-12-16T09:37:00.436747+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 87,
+   "finalAway": 53,
+   "gradedAt": "2026-12-18T00:57:47.132118+00:00"
   },
   {
    "id": "37890d5f774a31f9941a2c4a66062aa6_total_over_161.5",
@@ -117,7 +141,10 @@
    "closeFair": 0.504,
    "closePrice": 0.48,
    "closeAt": "2026-12-16T21:41:58.431072+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 88,
+   "finalAway": 76,
+   "gradedAt": "2026-12-18T00:57:47.132118+00:00"
   },
   {
    "id": "c8dd4830445257c753e0753651dfd444_moneyline_utahvalleywolverines_ml",
@@ -138,7 +165,10 @@
    "closeFair": 0.09,
    "closePrice": 0.07,
    "closeAt": "2026-12-17T01:54:31.007531+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 87,
+   "finalAway": 53,
+   "gradedAt": "2026-12-18T00:57:47.132118+00:00"
   },
   {
    "id": "f35c65fab6966da6e008ef09d7b72f6f_moneyline_sanfranciscodons_ml",
@@ -159,7 +189,10 @@
    "closeFair": 0.22,
    "closePrice": 0.22,
    "closeAt": "2026-12-16T21:41:58.431072+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 52,
+   "finalAway": 64,
+   "gradedAt": "2026-12-18T00:57:47.132118+00:00"
   },
   {
    "id": "8a16eaa7faff2b27d17e82645b5de153_spread_southernindianascreamingeagles_2.5",
@@ -180,7 +213,10 @@
    "closeFair": 0.515,
    "closePrice": 0.54,
    "closeAt": "2026-12-16T21:41:58.431072+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 74,
+   "finalAway": 67,
+   "gradedAt": "2026-12-18T00:57:47.132118+00:00"
   },
   {
    "id": "96ecf1a356a006fb09e516bfdb228990_moneyline_mercyhurstlakers_ml",
@@ -201,7 +237,10 @@
    "closeFair": 0.097,
    "closePrice": 0.08,
    "closeAt": "2026-12-16T21:41:58.431072+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 75,
+   "finalAway": 67,
+   "gradedAt": "2026-12-18T00:57:47.132118+00:00"
   },
   {
    "id": "6d2aee0f02711c56dbf46092ea388a29_moneyline_southalabamajaguars_ml",
@@ -222,7 +261,10 @@
    "closeFair": 0.261,
    "closePrice": 0.26,
    "closeAt": "2026-12-16T21:41:58.431072+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 83,
+   "finalAway": 53,
+   "gradedAt": "2026-12-18T00:57:47.132118+00:00"
   },
   {
    "id": "c9ca44e4c67dfa6c6b3fb19778b06c7e_total_over_136.5",
