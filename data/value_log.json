@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-19T19:12:05.139162+00:00",
+ "updatedAt": "2026-12-19T23:58:42.369479+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 163,
+  "flagged": 164,
   "graded": 129,
   "wins": 47,
   "losses": 82,
   "profitUnits": -20.59,
   "roiPct": -16.0,
   "avgEntryEdgePct": 2.46,
-  "avgEdgeVsClosePct": 2.28,
-  "beatClosePct": 97.5,
+  "avgEdgeVsClosePct": 2.29,
+  "beatClosePct": 98.2,
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
  "bets": [
@@ -30,9 +30,9 @@
    "entryFair": 0.494,
    "entryEdge": 0.024,
    "books": 2,
-   "closeFair": 0.494,
-   "closePrice": 0.47,
-   "closeAt": "2026-12-19T19:12:05.139162+00:00",
+   "closeFair": 0.504,
+   "closePrice": 0.51,
+   "closeAt": "2026-12-19T23:58:42.369479+00:00",
    "result": null
   },
   {
@@ -51,9 +51,30 @@
    "entryFair": 0.231,
    "entryEdge": 0.041,
    "books": 2,
-   "closeFair": 0.184,
+   "closeFair": 0.198,
    "closePrice": 0.19,
-   "closeAt": "2026-12-19T19:12:05.139162+00:00",
+   "closeAt": "2026-12-19T23:58:42.369479+00:00",
+   "result": null
+  },
+  {
+   "id": "2f07b7208d77f22614baef264f513077_total_under_141.5",
+   "gameId": "2f07b7208d77f22614baef264f513077",
+   "homeTeam": "Washington St Cougars",
+   "awayTeam": "Seattle Redhawks",
+   "startTime": "2026-12-20T00:30:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 141.5,
+   "label": "Under 141.5",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-washst-sea-2026-12-19",
+   "firstSeenAt": "2026-12-19T23:58:42.369479+00:00",
+   "entryPrice": 0.47,
+   "entryFair": 0.492,
+   "entryEdge": 0.022,
+   "books": 2,
+   "closeFair": 0.492,
+   "closePrice": 0.47,
+   "closeAt": "2026-12-19T23:58:42.369479+00:00",
    "result": null
   },
   {
