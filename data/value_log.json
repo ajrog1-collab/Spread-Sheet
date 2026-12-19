@@ -1,19 +1,40 @@
 {
- "updatedAt": "2026-12-18T18:05:55.912041+00:00",
+ "updatedAt": "2026-12-19T00:52:35.880030+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 154,
-  "graded": 124,
+  "flagged": 155,
+  "graded": 125,
   "wins": 45,
-  "losses": 79,
-  "profitUnits": -19.8,
-  "roiPct": -16.0,
-  "avgEntryEdgePct": 2.45,
-  "avgEdgeVsClosePct": 2.29,
+  "losses": 80,
+  "profitUnits": -20.8,
+  "roiPct": -16.6,
+  "avgEntryEdgePct": 2.46,
+  "avgEdgeVsClosePct": 2.3,
   "beatClosePct": 98.1,
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
  "bets": [
+  {
+   "id": "a88feb1fb8e4fc39980da10d59015011_moneyline_portlandpilots_ml",
+   "gameId": "a88feb1fb8e4fc39980da10d59015011",
+   "homeTeam": "Portland Pilots",
+   "awayTeam": "Wyoming Cowboys",
+   "startTime": "2026-12-20T01:00:00Z",
+   "type": "moneyline",
+   "side": "Portland Pilots",
+   "line": null,
+   "label": "Portland Pilots to win",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-wyom-port-2026-12-19",
+   "firstSeenAt": "2026-12-19T00:52:35.880030+00:00",
+   "entryPrice": 0.19,
+   "entryFair": 0.231,
+   "entryEdge": 0.041,
+   "books": 2,
+   "closeFair": 0.231,
+   "closePrice": 0.19,
+   "closeAt": "2026-12-19T00:52:35.880030+00:00",
+   "result": null
+  },
   {
    "id": "46febb90233375d1508b22fbc8ef2996_moneyline_ionagaels_ml",
    "gameId": "46febb90233375d1508b22fbc8ef2996",
@@ -30,9 +51,9 @@
    "entryFair": 0.05,
    "entryEdge": 0.022,
    "books": 5,
-   "closeFair": 0.05,
-   "closePrice": 0.028,
-   "closeAt": "2026-12-18T18:05:55.912041+00:00",
+   "closeFair": 0.053,
+   "closePrice": 0.025,
+   "closeAt": "2026-12-19T00:52:35.880030+00:00",
    "result": null
   },
   {
@@ -52,8 +73,8 @@
    "entryEdge": 0.024,
    "books": 8,
    "closeFair": 0.064,
-   "closePrice": 0.04,
-   "closeAt": "2026-12-18T18:05:55.912041+00:00",
+   "closePrice": 0.042,
+   "closeAt": "2026-12-19T00:52:35.880030+00:00",
    "result": null
   },
   {
@@ -72,9 +93,9 @@
    "entryFair": 0.501,
    "entryEdge": 0.021,
    "books": 5,
-   "closeFair": 0.501,
-   "closePrice": 0.48,
-   "closeAt": "2026-12-18T18:05:55.912041+00:00",
+   "closeFair": 0.499,
+   "closePrice": 0.51,
+   "closeAt": "2026-12-19T00:52:35.880030+00:00",
    "result": null
   },
   {
@@ -180,7 +201,10 @@
    "closeFair": 0.05,
    "closePrice": 0.029,
    "closeAt": "2026-12-18T00:57:47.132118+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 107,
+   "finalAway": 76,
+   "gradedAt": "2026-12-19T00:52:35.880030+00:00"
   },
   {
    "id": "b073759c046ab523e4ab20bf76781c0d_moneyline_manhattanjaspers_ml",
