@@ -1,19 +1,61 @@
 {
- "updatedAt": "2026-12-19T23:58:42.369479+00:00",
+ "updatedAt": "2026-12-20T17:44:45.916356+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 164,
-  "graded": 129,
-  "wins": 47,
-  "losses": 82,
-  "profitUnits": -20.59,
-  "roiPct": -16.0,
-  "avgEntryEdgePct": 2.46,
-  "avgEdgeVsClosePct": 2.29,
+  "flagged": 166,
+  "graded": 139,
+  "wins": 52,
+  "losses": 87,
+  "profitUnits": -19.95,
+  "roiPct": -14.4,
+  "avgEntryEdgePct": 2.47,
+  "avgEdgeVsClosePct": 2.3,
   "beatClosePct": 98.2,
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
  "bets": [
+  {
+   "id": "24552395aea48129184bccf0620fdb28_spread_illinoisfightingillini_-20.5",
+   "gameId": "24552395aea48129184bccf0620fdb28",
+   "homeTeam": "Missouri Tigers",
+   "awayTeam": "Illinois Fighting Illini",
+   "startTime": "2026-12-21T00:30:00Z",
+   "type": "spread",
+   "side": "Illinois Fighting Illini",
+   "line": -20.5,
+   "label": "Illinois Fighting Illini -20.5",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-ill-missr-2026-12-20",
+   "firstSeenAt": "2026-12-20T17:44:45.916356+00:00",
+   "entryPrice": 0.46,
+   "entryFair": 0.489,
+   "entryEdge": 0.029,
+   "books": 2,
+   "closeFair": 0.489,
+   "closePrice": 0.46,
+   "closeAt": "2026-12-20T17:44:45.916356+00:00",
+   "result": null
+  },
+  {
+   "id": "817a583abd074a8eaf2cc85d54539bed_spread_minnesotagoldengophers_-36.5",
+   "gameId": "817a583abd074a8eaf2cc85d54539bed",
+   "homeTeam": "Minnesota Golden Gophers",
+   "awayTeam": "Alcorn St Braves",
+   "startTime": "2026-12-20T19:00:00Z",
+   "type": "spread",
+   "side": "Minnesota Golden Gophers",
+   "line": -36.5,
+   "label": "Minnesota Golden Gophers -36.5",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-alcst-minnst-2026-12-20",
+   "firstSeenAt": "2026-12-20T17:44:45.916356+00:00",
+   "entryPrice": 0.46,
+   "entryFair": 0.489,
+   "entryEdge": 0.029,
+   "books": 3,
+   "closeFair": 0.489,
+   "closePrice": 0.46,
+   "closeAt": "2026-12-20T17:44:45.916356+00:00",
+   "result": null
+  },
   {
    "id": "39fe4c8836cc7668408387bf7569f3e0_total_over_154.5",
    "gameId": "39fe4c8836cc7668408387bf7569f3e0",
@@ -96,7 +138,10 @@
    "closeFair": 0.477,
    "closePrice": 0.45,
    "closeAt": "2026-12-19T19:12:05.139162+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 76,
+   "finalAway": 74,
+   "gradedAt": "2026-12-20T17:44:45.916356+00:00"
   },
   {
    "id": "19c0e93965b86b10a0ff1256101e74df_total_under_129.5",
@@ -117,7 +162,10 @@
    "closeFair": 0.491,
    "closePrice": 0.47,
    "closeAt": "2026-12-19T19:12:05.139162+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 66,
+   "finalAway": 56,
+   "gradedAt": "2026-12-20T17:44:45.916356+00:00"
   },
   {
    "id": "fc6a93725531dd929e59c83d3fd91aaf_spread_jamesmadisondukes_-3.5",
@@ -138,7 +186,10 @@
    "closeFair": 0.503,
    "closePrice": 0.47,
    "closeAt": "2026-12-19T19:12:05.139162+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 55,
+   "finalAway": 83,
+   "gradedAt": "2026-12-20T17:44:45.916356+00:00"
   },
   {
    "id": "fc5c5990657c670289d92787c3cab266_moneyline_texassoutherntigers_ml",
@@ -159,7 +210,10 @@
    "closeFair": 0.056,
    "closePrice": 0.029,
    "closeAt": "2026-12-19T19:12:05.139162+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 102,
+   "finalAway": 55,
+   "gradedAt": "2026-12-20T17:44:45.916356+00:00"
   },
   {
    "id": "fca830eba87c2a47efc590b5c3eb47cd_total_under_126.5",
@@ -180,7 +234,10 @@
    "closeFair": 0.5,
    "closePrice": 0.48,
    "closeAt": "2026-12-19T17:36:56.697984+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 58,
+   "finalAway": 49,
+   "gradedAt": "2026-12-20T17:44:45.916356+00:00"
   },
   {
    "id": "aa37ee00eed37ca7cd89810031746a79_moneyline_easternmichiganeagles_ml",
@@ -201,7 +258,10 @@
    "closeFair": 0.045,
    "closePrice": 0.024,
    "closeAt": "2026-12-19T17:36:56.697984+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 61,
+   "finalAway": 55,
+   "gradedAt": "2026-12-20T17:44:45.916356+00:00"
   },
   {
    "id": "80c63d1c5bf4994d5150749bb0b92885_spread_indianastsycamores_16.5",
@@ -222,7 +282,10 @@
    "closeFair": 0.5,
    "closePrice": 0.48,
    "closeAt": "2026-12-19T17:36:56.697984+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 72,
+   "finalAway": 99,
+   "gradedAt": "2026-12-20T17:44:45.916356+00:00"
   },
   {
    "id": "46febb90233375d1508b22fbc8ef2996_moneyline_ionagaels_ml",
@@ -243,7 +306,10 @@
    "closeFair": 0.053,
    "closePrice": 0.025,
    "closeAt": "2026-12-19T00:52:35.880030+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 83,
+   "finalAway": 75,
+   "gradedAt": "2026-12-20T17:44:45.916356+00:00"
   },
   {
    "id": "238b57beee0bf01dbdb5f084320d68df_moneyline_weberstwildcats_ml",
@@ -264,7 +330,10 @@
    "closeFair": 0.064,
    "closePrice": 0.042,
    "closeAt": "2026-12-19T00:52:35.880030+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 103,
+   "finalAway": 79,
+   "gradedAt": "2026-12-20T17:44:45.916356+00:00"
   },
   {
    "id": "f0b8fb65277e65b9cb927e32cf35f623_total_under_155.5",
@@ -285,7 +354,10 @@
    "closeFair": 0.499,
    "closePrice": 0.51,
    "closeAt": "2026-12-19T00:52:35.880030+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 66,
+   "finalAway": 63,
+   "gradedAt": "2026-12-20T17:44:45.916356+00:00"
   },
   {
    "id": "c57627f6c207ae35a4470736529aa733_moneyline_easternkentuckycolonels_ml",
