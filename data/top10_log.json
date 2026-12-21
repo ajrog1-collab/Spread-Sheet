@@ -1,6 +1,204 @@
 {
- "updatedAt": "2026-12-20T19:26:13.445618+00:00",
+ "updatedAt": "2026-12-21T00:45:58.455473+00:00",
  "bets": [
+  {
+   "id": "0470c3ebf82eda785761a3d43ebc6fc3_moneyline_oregonstbeavers_ml",
+   "gameId": "0470c3ebf82eda785761a3d43ebc6fc3",
+   "homeTeam": "Oregon St Beavers",
+   "awayTeam": "New Mexico Lobos",
+   "startTime": "2026-12-22T01:00:00Z",
+   "type": "moneyline",
+   "side": "Oregon St Beavers",
+   "line": null,
+   "label": "Oregon St Beavers to win",
+   "entryPrice": 0.47,
+   "entryWorth": 0.482,
+   "edge": 0.012,
+   "books": 3,
+   "score": 62,
+   "scoreLabel": "Good",
+   "rank": 1,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-21T00:45:58.455473+00:00",
+   "result": null
+  },
+  {
+   "id": "8a2e0d350244f7edb9fe1c082392d5df_total_over_132.5",
+   "gameId": "8a2e0d350244f7edb9fe1c082392d5df",
+   "homeTeam": "Hofstra Pride",
+   "awayTeam": "Bucknell Bison",
+   "startTime": "2026-12-22T00:00:00Z",
+   "type": "total",
+   "side": "over",
+   "line": 132.5,
+   "label": "Over 132.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.501,
+   "edge": 0.001,
+   "books": 4,
+   "score": 56,
+   "scoreLabel": "Thin",
+   "rank": 3,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-21T00:45:58.455473+00:00",
+   "result": null
+  },
+  {
+   "id": "f19ec0de03432a43792dce9340cf33cf_spread_pittsburghpanthers_-25.5",
+   "gameId": "f19ec0de03432a43792dce9340cf33cf",
+   "homeTeam": "Pittsburgh Panthers",
+   "awayTeam": "Cleveland St Vikings",
+   "startTime": "2026-12-22T00:00:00Z",
+   "type": "spread",
+   "side": "Pittsburgh Panthers",
+   "line": -25.5,
+   "label": "Pittsburgh Panthers -25.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.506,
+   "edge": 0.006,
+   "books": 3,
+   "score": 48,
+   "scoreLabel": "No value",
+   "rank": 10,
+   "best": false,
+   "model": "disagrees",
+   "firstSeenAt": "2026-12-21T00:45:58.455473+00:00",
+   "result": null
+  },
+  {
+   "id": "42d00afd08ec89349126d5dd99ab4f1c_spread_milwaukeepanthers_32.5",
+   "gameId": "42d00afd08ec89349126d5dd99ab4f1c",
+   "homeTeam": "Vanderbilt Commodores",
+   "awayTeam": "Milwaukee Panthers",
+   "startTime": "2026-12-21T22:00:00Z",
+   "type": "spread",
+   "side": "Milwaukee Panthers",
+   "line": 32.5,
+   "label": "Milwaukee Panthers +32.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.495,
+   "edge": -0.005,
+   "books": 6,
+   "score": 52,
+   "scoreLabel": "Thin",
+   "rank": 9,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-21T00:45:58.455473+00:00",
+   "result": null
+  },
+  {
+   "id": "d0b5a707047e2ef7bcce00dced8fc3cc_moneyline_sanfranciscodons_ml",
+   "gameId": "d0b5a707047e2ef7bcce00dced8fc3cc",
+   "homeTeam": "San Francisco Dons",
+   "awayTeam": "Tulsa Golden Hurricane",
+   "startTime": "2026-12-21T21:00:00Z",
+   "type": "moneyline",
+   "side": "San Francisco Dons",
+   "line": null,
+   "label": "San Francisco Dons to win",
+   "entryPrice": 0.4,
+   "entryWorth": 0.4,
+   "edge": 0,
+   "books": 4,
+   "score": 55,
+   "scoreLabel": "Thin",
+   "rank": 4,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-21T00:45:58.455473+00:00",
+   "result": null
+  },
+  {
+   "id": "d0b5a707047e2ef7bcce00dced8fc3cc_total_under_136.5",
+   "gameId": "d0b5a707047e2ef7bcce00dced8fc3cc",
+   "homeTeam": "San Francisco Dons",
+   "awayTeam": "Tulsa Golden Hurricane",
+   "startTime": "2026-12-21T21:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 136.5,
+   "label": "Under 136.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.503,
+   "edge": 0.003,
+   "books": 7,
+   "score": 52,
+   "scoreLabel": "Thin",
+   "rank": 8,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-12-21T00:45:58.455473+00:00",
+   "result": null
+  },
+  {
+   "id": "40df4735baf00831af34766c8073631c_total_under_147.5",
+   "gameId": "40df4735baf00831af34766c8073631c",
+   "homeTeam": "Notre Dame Fighting Irish",
+   "awayTeam": "Le Moyne Dolphins",
+   "startTime": "2026-12-21T19:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 147.5,
+   "label": "Under 147.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.504,
+   "edge": 0.004,
+   "books": 4,
+   "score": 52,
+   "scoreLabel": "Thin",
+   "rank": 7,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-12-21T00:45:58.455473+00:00",
+   "result": null
+  },
+  {
+   "id": "f4d3c049ee6ec2cd96ad8c9a1cc35968_total_over_140.5",
+   "gameId": "f4d3c049ee6ec2cd96ad8c9a1cc35968",
+   "homeTeam": "Hawai'i Rainbow Warriors",
+   "awayTeam": "UC Irvine Anteaters",
+   "startTime": "2026-12-21T03:00:00Z",
+   "type": "total",
+   "side": "over",
+   "line": 140.5,
+   "label": "Over 140.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.506,
+   "edge": 0.016,
+   "books": 4,
+   "score": 60,
+   "scoreLabel": "Good",
+   "rank": 2,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-12-21T00:45:58.455473+00:00",
+   "result": null
+  },
+  {
+   "id": "f4d3c049ee6ec2cd96ad8c9a1cc35968_spread_ucirvineanteaters_1.5",
+   "gameId": "f4d3c049ee6ec2cd96ad8c9a1cc35968",
+   "homeTeam": "Hawai'i Rainbow Warriors",
+   "awayTeam": "UC Irvine Anteaters",
+   "startTime": "2026-12-21T03:00:00Z",
+   "type": "spread",
+   "side": "UC Irvine Anteaters",
+   "line": 1.5,
+   "label": "UC Irvine Anteaters +1.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.494,
+   "edge": 0.004,
+   "books": 6,
+   "score": 52,
+   "scoreLabel": "Thin",
+   "rank": 6,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-12-21T00:45:58.455473+00:00",
+   "result": null
+  },
   {
    "id": "77152d8909d4bee1078ac7de7b6a8c31_spread_howardbison_6.5",
    "gameId": "77152d8909d4bee1078ac7de7b6a8c31",
@@ -153,7 +351,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-20T17:45:53.411252+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 86,
+   "finalAway": 76
   },
   {
    "id": "0b3ea0ae5313a1bd2e9fff2fda89f98e_total_over_140.5",
@@ -175,7 +375,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-20T19:26:13.445618+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 58,
+   "finalAway": 66
   },
   {
    "id": "53c90fb3fc4c3ff7b3698df446f10cc4_spread_bethunecookmanwildcats_9.5",
@@ -197,7 +399,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-20T19:26:13.445618+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 62,
+   "finalAway": 66
   },
   {
    "id": "1f9bfe35c8caabcd656cd49771e73e47_spread_maristredfoxes_28.5",
@@ -219,7 +423,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-20T19:26:13.445618+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 62,
+   "finalAway": 33
   },
   {
    "id": "e1450486d9646a2b4b62038869b4655c_spread_southernjaguars_23.5",
@@ -241,7 +447,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-20T19:26:13.445618+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 101,
+   "finalAway": 57
   },
   {
    "id": "8c58e17cbba724fcb509fdea42736870_spread_jacksonsttigers_29.5",
@@ -263,7 +471,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-20T19:26:13.445618+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 79,
+   "finalAway": 63
   },
   {
    "id": "6b53741c34c951fa201ca55032aa1afe_spread_niagarapurpleeagles_16.5",
@@ -285,7 +495,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-20T17:45:53.411252+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 76,
+   "finalAway": 79
   },
   {
    "id": "817a583abd074a8eaf2cc85d54539bed_spread_minnesotagoldengophers_-36.5",
@@ -307,7 +519,9 @@
    "best": false,
    "model": "disagrees",
    "firstSeenAt": "2026-12-20T17:45:53.411252+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 113,
+   "finalAway": 59
   },
   {
    "id": "1d7b74fd6cf4da14972de5be8b1be3c5_spread_dartmouthbiggreen_-3.5",
@@ -329,7 +543,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-20T17:45:53.411252+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 89,
+   "finalAway": 63
   },
   {
    "id": "47756232234ebaa20f75b8594e18a3a5_spread_floridastseminoles_12.5",
@@ -351,7 +567,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-20T17:45:53.411252+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 70,
+   "finalAway": 81
   },
   {
    "id": "1361e6368dd031f64992a6d73986af66_spread_washingtonhuskies_7.5",
@@ -373,7 +591,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-19T23:59:17.639115+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 70,
+   "finalAway": 79
   },
   {
    "id": "1361e6368dd031f64992a6d73986af66_total_under_148.5",
@@ -395,7 +615,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-19T23:59:17.639115+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 70,
+   "finalAway": 79
   },
   {
    "id": "b942d607b9ca489a11174df88b40d56a_spread_clemsontigers_7.5",
@@ -417,7 +639,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-19T19:12:50.170760+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 50,
+   "finalAway": 63
   },
   {
    "id": "b942d607b9ca489a11174df88b40d56a_total_under_139.5",
@@ -439,7 +663,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-19T23:59:17.639115+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 50,
+   "finalAway": 63
   },
   {
    "id": "39fe4c8836cc7668408387bf7569f3e0_total_over_154.5",
@@ -461,7 +687,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-19T19:12:50.170760+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 69,
+   "finalAway": 80
   },
   {
    "id": "8d2b8a4f6fafa458986e1322c0e36b36_spread_depaulbluedemons_11.5",
@@ -483,7 +711,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-19T23:59:17.639115+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 72,
+   "finalAway": 61
   },
   {
    "id": "39fe4c8836cc7668408387bf7569f3e0_spread_utahstaggies_-11.5",
@@ -505,7 +735,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-19T23:59:17.639115+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 69,
+   "finalAway": 80
   },
   {
    "id": "8d2b8a4f6fafa458986e1322c0e36b36_total_under_146.5",
@@ -527,7 +759,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-19T23:59:17.639115+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 72,
+   "finalAway": 61
   },
   {
    "id": "e6ed928130252638407b7dde781839b5_total_under_148.5",
@@ -549,7 +783,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-19T17:38:05.214008+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 86,
+   "finalAway": 77
   },
   {
    "id": "e6ed928130252638407b7dde781839b5_spread_villanovawildcats_5.5",
@@ -571,7 +807,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-19T23:59:17.639115+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 86,
+   "finalAway": 77
   },
   {
    "id": "a88feb1fb8e4fc39980da10d59015011_total_over_150.5",
@@ -593,7 +831,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-19T23:59:17.639115+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 59,
+   "finalAway": 63
   },
   {
    "id": "9b9141165bbce18afa92e74ec2892f33_spread_centralarkansasbears_-2.5",
@@ -615,7 +855,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-19T23:59:17.639115+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 93,
+   "finalAway": 96
   },
   {
    "id": "2f07b7208d77f22614baef264f513077_total_under_141.5",

@@ -1,19 +1,40 @@
 {
- "updatedAt": "2026-12-20T19:25:42.419862+00:00",
+ "updatedAt": "2026-12-21T00:40:44.136708+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 166,
-  "graded": 139,
-  "wins": 52,
-  "losses": 87,
-  "profitUnits": -19.95,
-  "roiPct": -14.4,
-  "avgEntryEdgePct": 2.47,
+  "flagged": 167,
+  "graded": 142,
+  "wins": 53,
+  "losses": 89,
+  "profitUnits": -20.77,
+  "roiPct": -14.6,
+  "avgEntryEdgePct": 2.46,
   "avgEdgeVsClosePct": 2.3,
   "beatClosePct": 98.2,
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
  "bets": [
+  {
+   "id": "e3a5bae98bdfc4ed9424ce67044f515e_moneyline_lindenwoodlions_ml",
+   "gameId": "e3a5bae98bdfc4ed9424ce67044f515e",
+   "homeTeam": "Kansas St Wildcats",
+   "awayTeam": "Lindenwood Lions",
+   "startTime": "2026-12-22T01:00:00Z",
+   "type": "moneyline",
+   "side": "Lindenwood Lions",
+   "line": null,
+   "label": "Lindenwood Lions to win",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-jac-kanst-2026-12-21",
+   "firstSeenAt": "2026-12-21T00:40:44.136708+00:00",
+   "entryPrice": 0.05,
+   "entryFair": 0.071,
+   "entryEdge": 0.021,
+   "books": 3,
+   "closeFair": 0.071,
+   "closePrice": 0.05,
+   "closeAt": "2026-12-21T00:40:44.136708+00:00",
+   "result": null
+  },
   {
    "id": "24552395aea48129184bccf0620fdb28_spread_illinoisfightingillini_-20.5",
    "gameId": "24552395aea48129184bccf0620fdb28",
@@ -54,7 +75,10 @@
    "closeFair": 0.489,
    "closePrice": 0.46,
    "closeAt": "2026-12-20T17:44:45.916356+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 113,
+   "finalAway": 59,
+   "gradedAt": "2026-12-21T00:40:44.136708+00:00"
   },
   {
    "id": "39fe4c8836cc7668408387bf7569f3e0_total_over_154.5",
@@ -75,7 +99,10 @@
    "closeFair": 0.504,
    "closePrice": 0.51,
    "closeAt": "2026-12-19T23:58:42.369479+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 69,
+   "finalAway": 80,
+   "gradedAt": "2026-12-21T00:40:44.136708+00:00"
   },
   {
    "id": "a88feb1fb8e4fc39980da10d59015011_moneyline_portlandpilots_ml",
@@ -96,7 +123,10 @@
    "closeFair": 0.198,
    "closePrice": 0.19,
    "closeAt": "2026-12-19T23:58:42.369479+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 59,
+   "finalAway": 63,
+   "gradedAt": "2026-12-21T00:40:44.136708+00:00"
   },
   {
    "id": "2f07b7208d77f22614baef264f513077_total_under_141.5",
