@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T02:51:49.642342+00:00",
+ "updatedAt": "2026-12-22T19:58:09.431553+00:00",
  "bets": [
   {
    "id": "ad86639d30d4de4dbb500e720fda5926_spread_westernmichiganbroncos_22.5",
@@ -46,6 +46,28 @@
    "result": null
   },
   {
+   "id": "5e97c2a99c43f6b1ffcd1da2781f2ecd_total_under_145.5",
+   "gameId": "5e97c2a99c43f6b1ffcd1da2781f2ecd",
+   "homeTeam": "Sacramento St Hornets",
+   "awayTeam": "Pacific Tigers",
+   "startTime": "2026-12-23T03:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 145.5,
+   "label": "Under 145.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.493,
+   "edge": 0.013,
+   "books": 7,
+   "score": 63,
+   "scoreLabel": "Good",
+   "rank": 5,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-22T19:58:09.431553+00:00",
+   "result": null
+  },
+  {
    "id": "81457ce6d90f292269a6556767eef4e3_spread_lasalleexplorers_27.5",
    "gameId": "81457ce6d90f292269a6556767eef4e3",
    "homeTeam": "BYU Cougars",
@@ -87,6 +109,28 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-22T02:51:49.642342+00:00",
+   "result": null
+  },
+  {
+   "id": "81457ce6d90f292269a6556767eef4e3_total_under_160.5",
+   "gameId": "81457ce6d90f292269a6556767eef4e3",
+   "homeTeam": "BYU Cougars",
+   "awayTeam": "La Salle Explorers",
+   "startTime": "2026-12-23T02:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 160.5,
+   "label": "Under 160.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.497,
+   "edge": 0.017,
+   "books": 7,
+   "score": 66,
+   "scoreLabel": "Good",
+   "rank": 2,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-22T19:58:09.431553+00:00",
    "result": null
   },
   {
@@ -156,6 +200,28 @@
    "result": null
   },
   {
+   "id": "461d43721f356331d88f41379277f80d_total_under_144.5",
+   "gameId": "461d43721f356331d88f41379277f80d",
+   "homeTeam": "Fresno St Bulldogs",
+   "awayTeam": "UC Santa Barbara Gauchos",
+   "startTime": "2026-12-23T00:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 144.5,
+   "label": "Under 144.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.498,
+   "edge": 0.018,
+   "books": 9,
+   "score": 61,
+   "scoreLabel": "Good",
+   "rank": 9,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-12-22T19:58:09.431553+00:00",
+   "result": null
+  },
+  {
    "id": "01aaf9c1763e38615d4507fca1bc6207_spread_westerncarolinacatamounts_-1.5",
    "gameId": "01aaf9c1763e38615d4507fca1bc6207",
    "homeTeam": "Wofford Terriers",
@@ -178,6 +244,94 @@
    "result": null
   },
   {
+   "id": "8d88c5b6314b0b693207034e0864682b_spread_northcarolinaataggies_14.5",
+   "gameId": "8d88c5b6314b0b693207034e0864682b",
+   "homeTeam": "Charlotte 49ers",
+   "awayTeam": "North Carolina A&T Aggies",
+   "startTime": "2026-12-22T23:00:00Z",
+   "type": "spread",
+   "side": "North Carolina A&T Aggies",
+   "line": 14.5,
+   "label": "North Carolina A&T Aggies +14.5",
+   "entryPrice": 0.47,
+   "entryWorth": 0.489,
+   "edge": 0.019,
+   "books": 7,
+   "score": 67,
+   "scoreLabel": "Good",
+   "rank": 1,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-22T19:58:09.431553+00:00",
+   "result": null
+  },
+  {
+   "id": "b8b9a211606a570c56a0fb43e95d9ed7_total_over_157.5",
+   "gameId": "b8b9a211606a570c56a0fb43e95d9ed7",
+   "homeTeam": "Florida St Seminoles",
+   "awayTeam": "Bethune-Cookman Wildcats",
+   "startTime": "2026-12-22T23:00:00Z",
+   "type": "total",
+   "side": "over",
+   "line": 157.5,
+   "label": "Over 157.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.503,
+   "edge": 0.023,
+   "books": 4,
+   "score": 64,
+   "scoreLabel": "Good",
+   "rank": 3,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-12-22T19:58:09.431553+00:00",
+   "result": null
+  },
+  {
+   "id": "8f737a82e2d8ae728675798fc66d635f_total_under_143.5",
+   "gameId": "8f737a82e2d8ae728675798fc66d635f",
+   "homeTeam": "Rhode Island Rams",
+   "awayTeam": "Buffalo Bulls",
+   "startTime": "2026-12-22T23:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 143.5,
+   "label": "Under 143.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.503,
+   "edge": 0.023,
+   "books": 5,
+   "score": 64,
+   "scoreLabel": "Good",
+   "rank": 4,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-12-22T19:58:09.431553+00:00",
+   "result": null
+  },
+  {
+   "id": "bec47ba53b1bf8df1f9a2693849ba095_spread_drexeldragons_-7.5",
+   "gameId": "bec47ba53b1bf8df1f9a2693849ba095",
+   "homeTeam": "Drexel Dragons",
+   "awayTeam": "Norfolk St Spartans",
+   "startTime": "2026-12-22T23:00:00Z",
+   "type": "spread",
+   "side": "Drexel Dragons",
+   "line": -7.5,
+   "label": "Drexel Dragons -7.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.492,
+   "edge": 0.012,
+   "books": 4,
+   "score": 63,
+   "scoreLabel": "Good",
+   "rank": 6,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-22T19:58:09.431553+00:00",
+   "result": null
+  },
+  {
    "id": "c71c5451744ee4e963aee6c8b506cc23_total_over_155.5",
    "gameId": "c71c5451744ee4e963aee6c8b506cc23",
    "homeTeam": "UCLA Bruins",
@@ -197,6 +351,28 @@
    "best": false,
    "model": "disagrees",
    "firstSeenAt": "2026-12-22T02:51:49.642342+00:00",
+   "result": null
+  },
+  {
+   "id": "a40e83916b1db16ff4ab3e5d19113ea0_spread_southernmissgoldeneagles_27.5",
+   "gameId": "a40e83916b1db16ff4ab3e5d19113ea0",
+   "homeTeam": "Ole Miss Rebels",
+   "awayTeam": "Southern Miss Golden Eagles",
+   "startTime": "2026-12-22T21:00:00Z",
+   "type": "spread",
+   "side": "Southern Miss Golden Eagles",
+   "line": 27.5,
+   "label": "Southern Miss Golden Eagles +27.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.491,
+   "edge": 0.011,
+   "books": 4,
+   "score": 62,
+   "scoreLabel": "Good",
+   "rank": 7,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-22T19:58:09.431553+00:00",
    "result": null
   },
   {
@@ -307,7 +483,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-21T00:45:58.455473+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 68,
+   "finalAway": 72
   },
   {
    "id": "f19ec0de03432a43792dce9340cf33cf_spread_pittsburghpanthers_-25.5",
@@ -329,7 +507,9 @@
    "best": false,
    "model": "disagrees",
    "firstSeenAt": "2026-12-21T00:45:58.455473+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 92,
+   "finalAway": 49
   },
   {
    "id": "f19ec0de03432a43792dce9340cf33cf_total_under_148.5",
@@ -351,7 +531,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-21T21:40:20.622818+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 92,
+   "finalAway": 49
   },
   {
    "id": "139d27e962f46f1bc909d00e4a4649f1_total_under_147.5",
@@ -373,7 +555,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-21T21:40:20.622818+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 76,
+   "finalAway": 83
   },
   {
    "id": "9b885e3935cc0c95c3bef4e948526e90_spread_iowahawkeyes_1.5",
@@ -395,7 +579,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-21T21:40:20.622818+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 76,
+   "finalAway": 69
   },
   {
    "id": "8386cb3e16e16e4eb02d7538f7b4f499_spread_wichitastshockers_-15.5",
@@ -417,7 +603,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-21T21:40:20.622818+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 79,
+   "finalAway": 80
   },
   {
    "id": "9be3f0375e82b40c252b9d02fe3b275f_spread_southcarolinastbulldogs_34.5",
@@ -439,7 +627,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-21T21:40:20.622818+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 89,
+   "finalAway": 64
   },
   {
    "id": "6d98a0b108d056f2c16f8dff09a61030_spread_vmikeydets_27.5",
