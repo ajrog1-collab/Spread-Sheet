@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-22T19:54:50.037795+00:00",
+ "updatedAt": "2026-12-23T01:42:37.124565+00:00",
  "minEdge": 0.02,
  "summary": {
   "flagged": 181,
-  "graded": 144,
-  "wins": 53,
-  "losses": 91,
-  "profitUnits": -22.77,
-  "roiPct": -15.8,
+  "graded": 151,
+  "wins": 54,
+  "losses": 97,
+  "profitUnits": -27.64,
+  "roiPct": -18.3,
   "avgEntryEdgePct": 2.46,
   "avgEdgeVsClosePct": 2.32,
   "beatClosePct": 98.3,
@@ -30,9 +30,9 @@
    "entryFair": 0.05,
    "entryEdge": 0.021,
    "books": 5,
-   "closeFair": 0.05,
-   "closePrice": 0.029,
-   "closeAt": "2026-12-22T19:54:50.037795+00:00",
+   "closeFair": 0.049,
+   "closePrice": 0.028,
+   "closeAt": "2026-12-23T01:42:37.124565+00:00",
    "result": null
   },
   {
@@ -180,7 +180,10 @@
    "closeFair": 0.501,
    "closePrice": 0.48,
    "closeAt": "2026-12-22T02:51:12.735194+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 82,
+   "finalAway": 50,
+   "gradedAt": "2026-12-23T01:42:37.124565+00:00"
   },
   {
    "id": "c71c5451744ee4e963aee6c8b506cc23_total_over_153.5",
@@ -201,7 +204,10 @@
    "closeFair": 0.496,
    "closePrice": 0.46,
    "closeAt": "2026-12-22T19:54:50.037795+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 82,
+   "finalAway": 50,
+   "gradedAt": "2026-12-23T01:42:37.124565+00:00"
   },
   {
    "id": "5ecc19f68f8a4c792b1c7f18d5228aaa_moneyline_northdakotafightinghawks_ml",
@@ -222,7 +228,10 @@
    "closeFair": 0.061,
    "closePrice": 0.047,
    "closeAt": "2026-12-22T19:54:50.037795+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 106,
+   "finalAway": 58,
+   "gradedAt": "2026-12-23T01:42:37.124565+00:00"
   },
   {
    "id": "5ecc19f68f8a4c792b1c7f18d5228aaa_spread_northdakotafightinghawks_19.5",
@@ -243,7 +252,10 @@
    "closeFair": 0.491,
    "closePrice": 0.47,
    "closeAt": "2026-12-22T02:51:12.735194+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 106,
+   "finalAway": 58,
+   "gradedAt": "2026-12-23T01:42:37.124565+00:00"
   },
   {
    "id": "470738df00bae475a5a1d8025306ba94_moneyline_coppinsteagles_ml",
@@ -264,7 +276,10 @@
    "closeFair": 0.06,
    "closePrice": 0.036,
    "closeAt": "2026-12-22T19:54:50.037795+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 70,
+   "finalAway": 57,
+   "gradedAt": "2026-12-23T01:42:37.124565+00:00"
   },
   {
    "id": "f190d4047c9ca5dc5733ea8e8817b723_spread_louisianatechbulldogs_-12.5",
@@ -285,7 +300,10 @@
    "closeFair": 0.49,
    "closePrice": 0.47,
    "closeAt": "2026-12-22T19:54:50.037795+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 65,
+   "finalAway": 52,
+   "gradedAt": "2026-12-23T01:42:37.124565+00:00"
   },
   {
    "id": "e3a5bae98bdfc4ed9424ce67044f515e_moneyline_lindenwoodlions_ml",
@@ -306,7 +324,10 @@
    "closeFair": 0.075,
    "closePrice": 0.06,
    "closeAt": "2026-12-21T21:39:35.868657+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 89,
+   "finalAway": 62,
+   "gradedAt": "2026-12-23T01:42:37.124565+00:00"
   },
   {
    "id": "139d27e962f46f1bc909d00e4a4649f1_total_under_147.5",
