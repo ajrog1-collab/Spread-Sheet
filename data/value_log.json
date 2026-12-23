@@ -1,19 +1,61 @@
 {
- "updatedAt": "2026-12-23T01:42:37.124565+00:00",
+ "updatedAt": "2026-12-23T19:35:18.239384+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 181,
-  "graded": 151,
-  "wins": 54,
-  "losses": 97,
-  "profitUnits": -27.64,
-  "roiPct": -18.3,
+  "flagged": 183,
+  "graded": 157,
+  "wins": 57,
+  "losses": 100,
+  "profitUnits": -27.11,
+  "roiPct": -17.3,
   "avgEntryEdgePct": 2.46,
   "avgEdgeVsClosePct": 2.32,
-  "beatClosePct": 98.3,
+  "beatClosePct": 98.4,
   "note": "Judge after 100+ graded bets. Beating the close on average is the earliest sign of a real edge."
  },
  "bets": [
+  {
+   "id": "3eb19fa8502a3b23ef67e3c16973e0d2_moneyline_idahovandals_ml",
+   "gameId": "3eb19fa8502a3b23ef67e3c16973e0d2",
+   "homeTeam": "Arizona St Sun Devils",
+   "awayTeam": "Idaho Vandals",
+   "startTime": "2026-12-24T01:00:00Z",
+   "type": "moneyline",
+   "side": "Idaho Vandals",
+   "line": null,
+   "label": "Idaho Vandals to win",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-idaho-arzst-2026-12-23",
+   "firstSeenAt": "2026-12-23T19:35:18.239384+00:00",
+   "entryPrice": 0.026,
+   "entryFair": 0.049,
+   "entryEdge": 0.023,
+   "books": 5,
+   "closeFair": 0.049,
+   "closePrice": 0.026,
+   "closeAt": "2026-12-23T19:35:18.239384+00:00",
+   "result": null
+  },
+  {
+   "id": "d04896219d57dc57b3b2e237fcec9223_spread_santaclarabroncos_2.5",
+   "gameId": "d04896219d57dc57b3b2e237fcec9223",
+   "homeTeam": "Oregon St Beavers",
+   "awayTeam": "Santa Clara Broncos",
+   "startTime": "2026-12-23T23:00:00Z",
+   "type": "spread",
+   "side": "Santa Clara Broncos",
+   "line": 2.5,
+   "label": "Santa Clara Broncos +2.5",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-sanclr-oregst-2026-12-23",
+   "firstSeenAt": "2026-12-23T19:35:18.239384+00:00",
+   "entryPrice": 0.47,
+   "entryFair": 0.493,
+   "entryEdge": 0.023,
+   "books": 7,
+   "closeFair": 0.493,
+   "closePrice": 0.47,
+   "closeAt": "2026-12-23T19:35:18.239384+00:00",
+   "result": null
+  },
   {
    "id": "ad86639d30d4de4dbb500e720fda5926_moneyline_westernmichiganbroncos_ml",
    "gameId": "ad86639d30d4de4dbb500e720fda5926",
@@ -54,7 +96,10 @@
    "closeFair": 0.502,
    "closePrice": 0.47,
    "closeAt": "2026-12-22T02:51:12.735194+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 74,
+   "finalAway": 78,
+   "gradedAt": "2026-12-23T19:35:18.239384+00:00"
   },
   {
    "id": "22c2031aa9f0baeab4d708bd0198429f_spread_miamiohredhawks_-4.5",
@@ -75,7 +120,10 @@
    "closeFair": 0.491,
    "closePrice": 0.46,
    "closeAt": "2026-12-22T02:51:12.735194+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 70,
+   "finalAway": 61,
+   "gradedAt": "2026-12-23T19:35:18.239384+00:00"
   },
   {
    "id": "936fa9618cbaadcda7bd3a7db7ce6ae0_moneyline_bryantbulldogs_ml",
@@ -96,7 +144,10 @@
    "closeFair": 0.07,
    "closePrice": 0.046,
    "closeAt": "2026-12-22T19:54:50.037795+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 77,
+   "finalAway": 63,
+   "gradedAt": "2026-12-23T19:35:18.239384+00:00"
   },
   {
    "id": "01aaf9c1763e38615d4507fca1bc6207_spread_westerncarolinacatamounts_-1.5",
@@ -117,7 +168,10 @@
    "closeFair": 0.476,
    "closePrice": 0.48,
    "closeAt": "2026-12-22T19:54:50.037795+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 72,
+   "finalAway": 84,
+   "gradedAt": "2026-12-23T19:35:18.239384+00:00"
   },
   {
    "id": "b8b9a211606a570c56a0fb43e95d9ed7_total_over_157.5",
@@ -138,7 +192,10 @@
    "closeFair": 0.503,
    "closePrice": 0.48,
    "closeAt": "2026-12-22T19:54:50.037795+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 76,
+   "finalAway": 73,
+   "gradedAt": "2026-12-23T19:35:18.239384+00:00"
   },
   {
    "id": "8f737a82e2d8ae728675798fc66d635f_total_under_143.5",
@@ -159,7 +216,10 @@
    "closeFair": 0.503,
    "closePrice": 0.48,
    "closeAt": "2026-12-22T19:54:50.037795+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 67,
+   "finalAway": 59,
+   "gradedAt": "2026-12-23T19:35:18.239384+00:00"
   },
   {
    "id": "c71c5451744ee4e963aee6c8b506cc23_total_over_155.5",

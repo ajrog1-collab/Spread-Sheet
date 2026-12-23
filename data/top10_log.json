@@ -1,6 +1,94 @@
 {
- "updatedAt": "2026-12-23T01:43:25.616880+00:00",
+ "updatedAt": "2026-12-23T19:35:57.671509+00:00",
  "bets": [
+  {
+   "id": "3eb19fa8502a3b23ef67e3c16973e0d2_total_over_145.5",
+   "gameId": "3eb19fa8502a3b23ef67e3c16973e0d2",
+   "homeTeam": "Arizona St Sun Devils",
+   "awayTeam": "Idaho Vandals",
+   "startTime": "2026-12-24T01:00:00Z",
+   "type": "total",
+   "side": "over",
+   "line": 145.5,
+   "label": "Over 145.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.497,
+   "edge": -0.003,
+   "books": 5,
+   "score": 53,
+   "scoreLabel": "Thin",
+   "rank": 5,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-23T19:35:57.671509+00:00",
+   "result": null
+  },
+  {
+   "id": "4d1d26810af86a4006a39dbc32458ed2_spread_setonhallpirates_7.5",
+   "gameId": "4d1d26810af86a4006a39dbc32458ed2",
+   "homeTeam": "Seton Hall Pirates",
+   "awayTeam": "St. John's Red Storm",
+   "startTime": "2026-12-24T01:00:00Z",
+   "type": "spread",
+   "side": "Seton Hall Pirates",
+   "line": 7.5,
+   "label": "Seton Hall Pirates +7.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.496,
+   "edge": -0.004,
+   "books": 4,
+   "score": 53,
+   "scoreLabel": "Thin",
+   "rank": 6,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-23T19:35:57.671509+00:00",
+   "result": null
+  },
+  {
+   "id": "4d1d26810af86a4006a39dbc32458ed2_total_under_140.5",
+   "gameId": "4d1d26810af86a4006a39dbc32458ed2",
+   "homeTeam": "Seton Hall Pirates",
+   "awayTeam": "St. John's Red Storm",
+   "startTime": "2026-12-24T01:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 140.5,
+   "label": "Under 140.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.493,
+   "edge": -0.007,
+   "books": 6,
+   "score": 46,
+   "scoreLabel": "No value",
+   "rank": 9,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-12-23T19:35:57.671509+00:00",
+   "result": null
+  },
+  {
+   "id": "3eb19fa8502a3b23ef67e3c16973e0d2_spread_idahovandals_21.5",
+   "gameId": "3eb19fa8502a3b23ef67e3c16973e0d2",
+   "homeTeam": "Arizona St Sun Devils",
+   "awayTeam": "Idaho Vandals",
+   "startTime": "2026-12-24T01:00:00Z",
+   "type": "spread",
+   "side": "Idaho Vandals",
+   "line": 21.5,
+   "label": "Idaho Vandals +21.5",
+   "entryPrice": 0.52,
+   "entryWorth": 0.502,
+   "edge": -0.018,
+   "books": 8,
+   "score": 45,
+   "scoreLabel": "No value",
+   "rank": 10,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-23T19:35:57.671509+00:00",
+   "result": null
+  },
   {
    "id": "29f48346f66ef6cd9d2bb37e496a54ce_spread_butlerbulldogs_7.5",
    "gameId": "29f48346f66ef6cd9d2bb37e496a54ce",
@@ -46,6 +134,50 @@
    "result": null
   },
   {
+   "id": "d04896219d57dc57b3b2e237fcec9223_total_under_167.5",
+   "gameId": "d04896219d57dc57b3b2e237fcec9223",
+   "homeTeam": "Oregon St Beavers",
+   "awayTeam": "Santa Clara Broncos",
+   "startTime": "2026-12-23T23:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 167.5,
+   "label": "Under 167.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.501,
+   "edge": 0.001,
+   "books": 9,
+   "score": 56,
+   "scoreLabel": "Thin",
+   "rank": 4,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-23T19:35:57.671509+00:00",
+   "result": null
+  },
+  {
+   "id": "29f48346f66ef6cd9d2bb37e496a54ce_total_over_146.5",
+   "gameId": "29f48346f66ef6cd9d2bb37e496a54ce",
+   "homeTeam": "Butler Bulldogs",
+   "awayTeam": "Marquette Golden Eagles",
+   "startTime": "2026-12-23T23:00:00Z",
+   "type": "total",
+   "side": "over",
+   "line": 146.5,
+   "label": "Over 146.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.498,
+   "edge": -0.002,
+   "books": 7,
+   "score": 49,
+   "scoreLabel": "No value",
+   "rank": 7,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-12-23T19:35:57.671509+00:00",
+   "result": null
+  },
+  {
    "id": "f90ab791968432700ab792d579fad387_moneyline_boisestbroncos_ml",
    "gameId": "f90ab791968432700ab792d579fad387",
    "homeTeam": "New Mexico Lobos",
@@ -65,6 +197,28 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-23T01:43:25.616880+00:00",
+   "result": null
+  },
+  {
+   "id": "f90ab791968432700ab792d579fad387_total_under_162.5",
+   "gameId": "f90ab791968432700ab792d579fad387",
+   "homeTeam": "New Mexico Lobos",
+   "awayTeam": "Boise State Broncos",
+   "startTime": "2026-12-23T20:30:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 162.5,
+   "label": "Under 162.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.506,
+   "edge": 0.006,
+   "books": 7,
+   "score": 59,
+   "scoreLabel": "Thin",
+   "rank": 2,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-23T19:35:57.671509+00:00",
    "result": null
   },
   {
@@ -329,7 +483,9 @@
    "best": true,
    "model": "none",
    "firstSeenAt": "2026-12-22T02:51:49.642342+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 74,
+   "finalAway": 78
   },
   {
    "id": "22c2031aa9f0baeab4d708bd0198429f_spread_miamiohredhawks_-4.5",
@@ -351,7 +507,9 @@
    "best": false,
    "model": "disagrees",
    "firstSeenAt": "2026-12-22T02:51:49.642342+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 70,
+   "finalAway": 61
   },
   {
    "id": "461d43721f356331d88f41379277f80d_total_under_144.5",
@@ -373,7 +531,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-22T19:58:09.431553+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 68,
+   "finalAway": 56
   },
   {
    "id": "01aaf9c1763e38615d4507fca1bc6207_spread_westerncarolinacatamounts_-1.5",
@@ -395,7 +555,9 @@
    "best": true,
    "model": "none",
    "firstSeenAt": "2026-12-22T02:51:49.642342+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 72,
+   "finalAway": 84
   },
   {
    "id": "8d88c5b6314b0b693207034e0864682b_spread_northcarolinaataggies_14.5",
@@ -417,7 +579,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-22T19:58:09.431553+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 89,
+   "finalAway": 70
   },
   {
    "id": "b8b9a211606a570c56a0fb43e95d9ed7_total_over_157.5",
@@ -439,7 +603,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-22T19:58:09.431553+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 76,
+   "finalAway": 73
   },
   {
    "id": "8f737a82e2d8ae728675798fc66d635f_total_under_143.5",
@@ -461,7 +627,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-22T19:58:09.431553+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 67,
+   "finalAway": 59
   },
   {
    "id": "bec47ba53b1bf8df1f9a2693849ba095_spread_drexeldragons_-7.5",
@@ -483,7 +651,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-22T19:58:09.431553+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 77,
+   "finalAway": 73
   },
   {
    "id": "c71c5451744ee4e963aee6c8b506cc23_total_over_155.5",
