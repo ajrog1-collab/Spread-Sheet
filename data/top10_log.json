@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T19:35:57.671509+00:00",
+ "updatedAt": "2026-12-24T01:49:21.431416+00:00",
  "bets": [
   {
    "id": "3eb19fa8502a3b23ef67e3c16973e0d2_total_over_145.5",
@@ -197,7 +197,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-23T01:43:25.616880+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 73,
+   "finalAway": 61
   },
   {
    "id": "f90ab791968432700ab792d579fad387_total_under_162.5",
@@ -219,7 +221,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-23T19:35:57.671509+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 73,
+   "finalAway": 61
   },
   {
    "id": "cd2bcb6ae9f9859c55a181aef0ea047d_total_under_147.5",
@@ -241,7 +245,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-23T01:43:25.616880+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 74,
+   "finalAway": 92
   },
   {
    "id": "40da404cb0d842f4dd29a81537571748_total_under_135.5",
@@ -263,7 +269,9 @@
    "best": false,
    "model": "disagrees",
    "firstSeenAt": "2026-12-23T01:43:25.616880+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 79,
+   "finalAway": 67
   },
   {
    "id": "ad86639d30d4de4dbb500e720fda5926_spread_westernmichiganbroncos_22.5",
@@ -329,7 +337,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-22T19:58:09.431553+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 75,
+   "finalAway": 83
   },
   {
    "id": "5e97c2a99c43f6b1ffcd1da2781f2ecd_moneyline_sacramentosthornets_ml",
@@ -351,7 +361,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-23T01:43:25.616880+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 75,
+   "finalAway": 83
   },
   {
    "id": "81457ce6d90f292269a6556767eef4e3_spread_lasalleexplorers_27.5",
@@ -395,7 +407,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-22T02:51:49.642342+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 68,
+   "finalAway": 58
   },
   {
    "id": "81457ce6d90f292269a6556767eef4e3_total_under_160.5",
@@ -439,7 +453,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-23T01:43:25.616880+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 82,
+   "finalAway": 75
   },
   {
    "id": "29a785e6d94e6d8aade9cc50a15a7f86_total_under_159.5",
@@ -461,7 +477,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-22T02:51:49.642342+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 71,
+   "finalAway": 65
   },
   {
    "id": "54240e03bbca6c4f0995fecdb18b7f25_total_under_150.5",
