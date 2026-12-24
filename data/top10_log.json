@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T01:49:21.431416+00:00",
+ "updatedAt": "2026-12-24T19:30:53.060427+00:00",
  "bets": [
   {
    "id": "3eb19fa8502a3b23ef67e3c16973e0d2_total_over_145.5",
@@ -109,7 +109,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-23T01:43:25.616880+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 77,
+   "finalAway": 80
   },
   {
    "id": "d04896219d57dc57b3b2e237fcec9223_moneyline_oregonstbeavers_ml",
@@ -131,7 +133,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-23T01:43:25.616880+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 85,
+   "finalAway": 100
   },
   {
    "id": "d04896219d57dc57b3b2e237fcec9223_total_under_167.5",
@@ -153,7 +157,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-23T19:35:57.671509+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 85,
+   "finalAway": 100
   },
   {
    "id": "29f48346f66ef6cd9d2bb37e496a54ce_total_over_146.5",
@@ -175,7 +181,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-23T19:35:57.671509+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 77,
+   "finalAway": 80
   },
   {
    "id": "f90ab791968432700ab792d579fad387_moneyline_boisestbroncos_ml",

@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-24T01:48:56.131003+00:00",
+ "updatedAt": "2026-12-24T19:30:21.055247+00:00",
  "minEdge": 0.02,
  "summary": {
   "flagged": 183,
-  "graded": 157,
-  "wins": 57,
+  "graded": 158,
+  "wins": 58,
   "losses": 100,
-  "profitUnits": -27.11,
-  "roiPct": -17.3,
+  "profitUnits": -25.99,
+  "roiPct": -16.4,
   "avgEntryEdgePct": 2.46,
   "avgEdgeVsClosePct": 2.32,
   "beatClosePct": 98.4,
@@ -54,7 +54,10 @@
    "closeFair": 0.493,
    "closePrice": 0.47,
    "closeAt": "2026-12-23T19:35:18.239384+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 85,
+   "finalAway": 100,
+   "gradedAt": "2026-12-24T19:30:21.055247+00:00"
   },
   {
    "id": "ad86639d30d4de4dbb500e720fda5926_moneyline_westernmichiganbroncos_ml",
