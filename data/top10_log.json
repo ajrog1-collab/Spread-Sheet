@@ -1,6 +1,28 @@
 {
- "updatedAt": "2026-12-24T19:30:53.060427+00:00",
+ "updatedAt": "2026-12-25T01:43:32.879523+00:00",
  "bets": [
+  {
+   "id": "32b9775f096e2a7e0f7c41d7e35d20de_moneyline_syracuseorange_ml",
+   "gameId": "32b9775f096e2a7e0f7c41d7e35d20de",
+   "homeTeam": "Florida St Seminoles",
+   "awayTeam": "Syracuse Orange",
+   "startTime": "2026-12-29T23:00:00Z",
+   "type": "moneyline",
+   "side": "Syracuse Orange",
+   "line": null,
+   "label": "Syracuse Orange to win",
+   "entryPrice": 0.53,
+   "entryWorth": 0.487,
+   "edge": -0.043,
+   "books": 2,
+   "score": 33,
+   "scoreLabel": "No value",
+   "rank": 1,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-12-25T01:43:32.879523+00:00",
+   "result": null
+  },
   {
    "id": "3eb19fa8502a3b23ef67e3c16973e0d2_total_over_145.5",
    "gameId": "3eb19fa8502a3b23ef67e3c16973e0d2",
@@ -21,7 +43,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-23T19:35:57.671509+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 72,
+   "finalAway": 60
   },
   {
    "id": "4d1d26810af86a4006a39dbc32458ed2_spread_setonhallpirates_7.5",
@@ -43,7 +67,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-23T19:35:57.671509+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 68,
+   "finalAway": 75
   },
   {
    "id": "4d1d26810af86a4006a39dbc32458ed2_total_under_140.5",
@@ -65,7 +91,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-23T19:35:57.671509+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 68,
+   "finalAway": 75
   },
   {
    "id": "3eb19fa8502a3b23ef67e3c16973e0d2_spread_idahovandals_21.5",
@@ -87,7 +115,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-23T19:35:57.671509+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 72,
+   "finalAway": 60
   },
   {
    "id": "29f48346f66ef6cd9d2bb37e496a54ce_spread_butlerbulldogs_7.5",
