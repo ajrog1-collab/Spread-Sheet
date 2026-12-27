@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T18:29:05.073735+00:00",
+ "updatedAt": "2026-12-27T19:55:15.873347+00:00",
  "bets": [
   {
    "id": "acfeda6cc1ee0242b2126833f73262d5_moneyline_uclabruins_ml",
@@ -131,6 +131,28 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-27T18:29:05.073735+00:00",
+   "result": null
+  },
+  {
+   "id": "d98dd78f86ea6c6296b9191a1f193391_spread_incarnatewordcardinals_36.5",
+   "gameId": "d98dd78f86ea6c6296b9191a1f193391",
+   "homeTeam": "Arizona Wildcats",
+   "awayTeam": "Incarnate Word Cardinals",
+   "startTime": "2026-12-29T02:00:00Z",
+   "type": "spread",
+   "side": "Incarnate Word Cardinals",
+   "line": 36.5,
+   "label": "Incarnate Word Cardinals +36.5",
+   "entryPrice": 0.53,
+   "entryWorth": 0.504,
+   "edge": -0.026,
+   "books": 5,
+   "score": 40,
+   "scoreLabel": "No value",
+   "rank": 10,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-27T19:55:15.873347+00:00",
    "result": null
   },
   {
