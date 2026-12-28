@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T19:55:15.873347+00:00",
+ "updatedAt": "2026-12-28T01:38:37.613452+00:00",
  "bets": [
   {
    "id": "acfeda6cc1ee0242b2126833f73262d5_moneyline_uclabruins_ml",
@@ -285,6 +285,28 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-27T18:29:05.073735+00:00",
+   "result": null
+  },
+  {
+   "id": "1c01d567fb86e496895ccc9337c1f16f_spread_jacksonsttigers_34.5",
+   "gameId": "1c01d567fb86e496895ccc9337c1f16f",
+   "homeTeam": "Ole Miss Rebels",
+   "awayTeam": "Jackson St Tigers",
+   "startTime": "2026-12-29T00:00:00Z",
+   "type": "spread",
+   "side": "Jackson St Tigers",
+   "line": 34.5,
+   "label": "Jackson St Tigers +34.5",
+   "entryPrice": 0.51,
+   "entryWorth": 0.5,
+   "edge": -0.01,
+   "books": 7,
+   "score": 49,
+   "scoreLabel": "No value",
+   "rank": 4,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-28T01:38:37.613452+00:00",
    "result": null
   },
   {
