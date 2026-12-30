@@ -1,6 +1,138 @@
 {
- "updatedAt": "2026-12-29T20:47:16.306025+00:00",
+ "updatedAt": "2026-12-30T02:10:21.481116+00:00",
  "bets": [
+  {
+   "id": "7597e7ce31ae87b2bdb91812e87cfaf6_total_under_158.5",
+   "gameId": "7597e7ce31ae87b2bdb91812e87cfaf6",
+   "homeTeam": "Georgetown Hoyas",
+   "awayTeam": "Xavier Musketeers",
+   "startTime": "2026-12-31T01:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 158.5,
+   "label": "Under 158.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.5,
+   "edge": 0.01,
+   "books": 6,
+   "score": 61,
+   "scoreLabel": "Good",
+   "rank": 4,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-30T02:10:21.481116+00:00",
+   "result": null
+  },
+  {
+   "id": "b03bb31a8f8c5b7a9caa90957425dc63_spread_georgiatechyellowjackets_19.5",
+   "gameId": "b03bb31a8f8c5b7a9caa90957425dc63",
+   "homeTeam": "Georgia Tech Yellow Jackets",
+   "awayTeam": "Duke Blue Devils",
+   "startTime": "2026-12-31T00:30:00Z",
+   "type": "spread",
+   "side": "Georgia Tech Yellow Jackets",
+   "line": 19.5,
+   "label": "Georgia Tech Yellow Jackets +19.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.501,
+   "edge": 0.011,
+   "books": 2,
+   "score": 60,
+   "scoreLabel": "Good",
+   "rank": 6,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-30T02:10:21.481116+00:00",
+   "result": null
+  },
+  {
+   "id": "3e00f8daf5646955b7505f170fcb7e1a_moneyline_bucknellbison_ml",
+   "gameId": "3e00f8daf5646955b7505f170fcb7e1a",
+   "homeTeam": "Bucknell Bison",
+   "awayTeam": "Colgate Raiders",
+   "startTime": "2026-12-31T00:00:00Z",
+   "type": "moneyline",
+   "side": "Bucknell Bison",
+   "line": null,
+   "label": "Bucknell Bison to win",
+   "entryPrice": 0.41,
+   "entryWorth": 0.422,
+   "edge": 0.012,
+   "books": 3,
+   "score": 57,
+   "scoreLabel": "Thin",
+   "rank": 8,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2026-12-30T02:10:21.481116+00:00",
+   "result": null
+  },
+  {
+   "id": "deccfbce2c7a184ec3803890ef7b91da_spread_vmikeydets_6.5",
+   "gameId": "deccfbce2c7a184ec3803890ef7b91da",
+   "homeTeam": "VMI Keydets",
+   "awayTeam": "Furman Paladins",
+   "startTime": "2026-12-30T23:00:00Z",
+   "type": "spread",
+   "side": "VMI Keydets",
+   "line": 6.5,
+   "label": "VMI Keydets +6.5",
+   "entryPrice": 0.47,
+   "entryWorth": 0.489,
+   "edge": 0.019,
+   "books": 6,
+   "score": 67,
+   "scoreLabel": "Good",
+   "rank": 1,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-30T02:10:21.481116+00:00",
+   "result": null
+  },
+  {
+   "id": "91c1c3f8692bfac9d560925201843624_total_under_153.5",
+   "gameId": "91c1c3f8692bfac9d560925201843624",
+   "homeTeam": "Mercer Bears",
+   "awayTeam": "East Tennessee St Buccaneers",
+   "startTime": "2026-12-30T23:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 153.5,
+   "label": "Under 153.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.503,
+   "edge": 0.023,
+   "books": 2,
+   "score": 65,
+   "scoreLabel": "Good",
+   "rank": 2,
+   "best": true,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-30T02:10:21.481116+00:00",
+   "result": null
+  },
+  {
+   "id": "780d50eeefb940e559a74ad29d46f04c_spread_usctrojans_2.5",
+   "gameId": "780d50eeefb940e559a74ad29d46f04c",
+   "homeTeam": "Purdue Boilermakers",
+   "awayTeam": "USC Trojans",
+   "startTime": "2026-12-30T23:00:00Z",
+   "type": "spread",
+   "side": "USC Trojans",
+   "line": 2.5,
+   "label": "USC Trojans +2.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.501,
+   "edge": 0.011,
+   "books": 3,
+   "score": 61,
+   "scoreLabel": "Good",
+   "rank": 3,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-30T02:10:21.481116+00:00",
+   "result": null
+  },
   {
    "id": "acfeda6cc1ee0242b2126833f73262d5_moneyline_uclabruins_ml",
    "gameId": "acfeda6cc1ee0242b2126833f73262d5",
@@ -65,6 +197,72 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-28T23:22:27.877883+00:00",
+   "result": null
+  },
+  {
+   "id": "46773eaac67bf0807379e790a989ad85_total_under_162.5",
+   "gameId": "46773eaac67bf0807379e790a989ad85",
+   "homeTeam": "Utah Utes",
+   "awayTeam": "Air Force Falcons",
+   "startTime": "2026-12-30T03:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 162.5,
+   "label": "Under 162.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.501,
+   "edge": 0.011,
+   "books": 2,
+   "score": 60,
+   "scoreLabel": "Good",
+   "rank": 5,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-30T02:10:21.481116+00:00",
+   "result": null
+  },
+  {
+   "id": "46773eaac67bf0807379e790a989ad85_spread_airforcefalcons_11.5",
+   "gameId": "46773eaac67bf0807379e790a989ad85",
+   "homeTeam": "Utah Utes",
+   "awayTeam": "Air Force Falcons",
+   "startTime": "2026-12-30T03:00:00Z",
+   "type": "spread",
+   "side": "Air Force Falcons",
+   "line": 11.5,
+   "label": "Air Force Falcons +11.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.5,
+   "edge": 0,
+   "books": 5,
+   "score": 55,
+   "scoreLabel": "Thin",
+   "rank": 9,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-30T02:10:21.481116+00:00",
+   "result": null
+  },
+  {
+   "id": "979c941765eac08f41ddf5573ad69daf_total_under_167.5",
+   "gameId": "979c941765eac08f41ddf5573ad69daf",
+   "homeTeam": "Alabama Crimson Tide",
+   "awayTeam": "Samford Bulldogs",
+   "startTime": "2026-12-30T03:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 167.5,
+   "label": "Under 167.5",
+   "entryPrice": 0.5,
+   "entryWorth": 0.498,
+   "edge": -0.002,
+   "books": 5,
+   "score": 54,
+   "scoreLabel": "Thin",
+   "rank": 10,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2026-12-30T02:10:21.481116+00:00",
    "result": null
   },
   {
@@ -395,7 +593,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-25T01:43:32.879523+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 67,
+   "finalAway": 53
   },
   {
    "id": "32b9775f096e2a7e0f7c41d7e35d20de_total_under_160.5",
@@ -417,7 +617,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-27T01:01:21.656407+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 67,
+   "finalAway": 53
   },
   {
    "id": "6dd0539bcb9f818dbb4662981615c3c5_spread_floridagators_-41.5",
@@ -461,7 +663,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-29T03:58:05.918248+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 51,
+   "finalAway": 75
   },
   {
    "id": "3a3b379e031c1e28f7d952f6aa9daaae_total_over_157.5",
@@ -483,7 +687,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-29T03:58:05.918248+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 87,
+   "finalAway": 52
   },
   {
    "id": "a510424cdc0771e98b35466d95527fb2_spread_clemsontigers_10.5",
@@ -505,7 +711,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-27T18:29:05.073735+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 65,
+   "finalAway": 74
   },
   {
    "id": "a510424cdc0771e98b35466d95527fb2_total_under_138.5",
@@ -527,7 +735,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-28T23:22:27.877883+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 65,
+   "finalAway": 74
   },
   {
    "id": "05df94b23600bcb58539bac252393ba0_spread_cornellbigred_13.5",
@@ -549,7 +759,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-27T01:01:21.656407+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 85,
+   "finalAway": 64
   },
   {
    "id": "05df94b23600bcb58539bac252393ba0_total_under_161.5",
@@ -571,7 +783,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-28T23:22:27.877883+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 85,
+   "finalAway": 64
   },
   {
    "id": "d98dd78f86ea6c6296b9191a1f193391_total_under_150.5",
@@ -593,7 +807,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-27T18:29:05.073735+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 91,
+   "finalAway": 61
   },
   {
    "id": "d98dd78f86ea6c6296b9191a1f193391_spread_incarnatewordcardinals_36.5",
@@ -615,7 +831,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-27T19:55:15.873347+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 91,
+   "finalAway": 61
   },
   {
    "id": "5842eba937740ae02ed257b67881dc26_spread_washingtonstcougars_20.5",
@@ -681,7 +899,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-27T01:01:21.656407+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 77,
+   "finalAway": 70
   },
   {
    "id": "6e25088f50cd8557f2fbf145a870ad55_total_over_153.5",
@@ -703,7 +923,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-27T01:01:21.656407+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 89,
+   "finalAway": 67
   },
   {
    "id": "6e25088f50cd8557f2fbf145a870ad55_spread_campbellfightingcamels_16.5",
@@ -725,7 +947,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-27T01:01:21.656407+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 89,
+   "finalAway": 67
   },
   {
    "id": "a356d27c94681d440ff9b7d7b815acdf_spread_stetsonhatters_13.5",
@@ -747,7 +971,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-27T18:29:05.073735+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 79,
+   "finalAway": 77
   },
   {
    "id": "1c01d567fb86e496895ccc9337c1f16f_spread_jacksonsttigers_34.5",
