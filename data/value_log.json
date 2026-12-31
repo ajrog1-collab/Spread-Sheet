@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-31T01:54:20.573476+00:00",
+ "updatedAt": "2026-12-31T20:31:23.622051+00:00",
  "minEdge": 0.02,
  "summary": {
-  "flagged": 215,
-  "graded": 171,
-  "wins": 61,
-  "losses": 110,
-  "profitUnits": -31.16,
-  "roiPct": -18.2,
+  "flagged": 217,
+  "graded": 176,
+  "wins": 62,
+  "losses": 114,
+  "profitUnits": -33.46,
+  "roiPct": -19.0,
   "avgEntryEdgePct": 2.47,
   "avgEdgeVsClosePct": 2.24,
   "beatClosePct": 96.3,
@@ -36,6 +36,27 @@
    "result": null
   },
   {
+   "id": "61e03c85bd6c12fea4fb57774c1bdfcd_spread_creightonbluejays_-2.5",
+   "gameId": "61e03c85bd6c12fea4fb57774c1bdfcd",
+   "homeTeam": "Creighton Bluejays",
+   "awayTeam": "Marquette Golden Eagles",
+   "startTime": "2026-12-31T22:00:00Z",
+   "type": "spread",
+   "side": "Creighton Bluejays",
+   "line": -2.5,
+   "label": "Creighton Bluejays -2.5",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-marq-creigh-2026-12-31",
+   "firstSeenAt": "2026-12-31T20:31:23.622051+00:00",
+   "entryPrice": 0.47,
+   "entryFair": 0.496,
+   "entryEdge": 0.026,
+   "books": 2,
+   "closeFair": 0.496,
+   "closePrice": 0.47,
+   "closeAt": "2026-12-31T20:31:23.622051+00:00",
+   "result": null
+  },
+  {
    "id": "dc83a8422cf53c31693c45e12069ad76_total_under_163.5",
    "gameId": "dc83a8422cf53c31693c45e12069ad76",
    "homeTeam": "Charleston Cougars",
@@ -51,9 +72,9 @@
    "entryFair": 0.509,
    "entryEdge": 0.029,
    "books": 2,
-   "closeFair": 0.509,
-   "closePrice": 0.57,
-   "closeAt": "2026-12-31T01:54:20.573476+00:00",
+   "closeFair": 0.493,
+   "closePrice": 0.49,
+   "closeAt": "2026-12-31T20:31:23.622051+00:00",
    "result": null
   },
   {
@@ -75,6 +96,27 @@
    "closeFair": 0.491,
    "closePrice": 0.49,
    "closeAt": "2026-12-31T01:54:20.573476+00:00",
+   "result": null
+  },
+  {
+   "id": "ee9a6d3217908963b69bd3bb6c35f3f8_total_under_151.5",
+   "gameId": "ee9a6d3217908963b69bd3bb6c35f3f8",
+   "homeTeam": "Montana St Bobcats",
+   "awayTeam": "Portland St Vikings",
+   "startTime": "2026-12-31T21:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 151.5,
+   "label": "Under 151.5",
+   "tradeUrl": "https://polymarket.us/sports/cbb/cbb-portst-monst-2026-12-31",
+   "firstSeenAt": "2026-12-31T20:31:23.622051+00:00",
+   "entryPrice": 0.47,
+   "entryFair": 0.495,
+   "entryEdge": 0.025,
+   "books": 2,
+   "closeFair": 0.495,
+   "closePrice": 0.47,
+   "closeAt": "2026-12-31T20:31:23.622051+00:00",
    "result": null
   },
   {
@@ -285,7 +327,10 @@
    "closeFair": 0.147,
    "closePrice": 0.14,
    "closeAt": "2026-12-30T23:21:09.908972+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 66,
+   "finalAway": 100,
+   "gradedAt": "2026-12-31T20:31:23.622051+00:00"
   },
   {
    "id": "84b6cccc3ed513496d9f898f63022dbd_moneyline_richmondspiders_ml",
@@ -306,7 +351,10 @@
    "closeFair": 0.219,
    "closePrice": 0.22,
    "closeAt": "2026-12-30T23:21:09.908972+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 87,
+   "finalAway": 74,
+   "gradedAt": "2026-12-31T20:31:23.622051+00:00"
   },
   {
    "id": "84b6cccc3ed513496d9f898f63022dbd_total_under_144.5",
@@ -327,7 +375,10 @@
    "closeFair": 0.497,
    "closePrice": 0.46,
    "closeAt": "2026-12-30T23:21:09.908972+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 87,
+   "finalAway": 74,
+   "gradedAt": "2026-12-31T20:31:23.622051+00:00"
   },
   {
    "id": "2764240820c0c005cef65215754e7a2a_moneyline_providencefriars_ml",
@@ -348,7 +399,10 @@
    "closeFair": 0.391,
    "closePrice": 0.38,
    "closeAt": "2026-12-30T02:09:52.571312+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 79,
+   "finalAway": 58,
+   "gradedAt": "2026-12-31T20:31:23.622051+00:00"
   },
   {
    "id": "91c1c3f8692bfac9d560925201843624_total_under_153.5",
@@ -369,7 +423,10 @@
    "closeFair": 0.503,
    "closePrice": 0.48,
    "closeAt": "2026-12-30T02:09:52.571312+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 80,
+   "finalAway": 82,
+   "gradedAt": "2026-12-31T20:31:23.622051+00:00"
   },
   {
    "id": "d5be4532593d97d4bb1e307b59eaea16_moneyline_pacifictigers_ml",
