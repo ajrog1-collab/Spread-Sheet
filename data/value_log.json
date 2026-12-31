@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-30T23:21:09.908972+00:00",
+ "updatedAt": "2026-12-31T01:54:20.573476+00:00",
  "minEdge": 0.02,
  "summary": {
   "flagged": 215,
-  "graded": 163,
-  "wins": 59,
-  "losses": 104,
-  "profitUnits": -28.86,
-  "roiPct": -17.7,
+  "graded": 171,
+  "wins": 61,
+  "losses": 110,
+  "profitUnits": -31.16,
+  "roiPct": -18.2,
   "avgEntryEdgePct": 2.47,
   "avgEdgeVsClosePct": 2.24,
   "beatClosePct": 96.3,
@@ -30,9 +30,9 @@
    "entryFair": 0.497,
    "entryEdge": 0.027,
    "books": 4,
-   "closeFair": 0.497,
-   "closePrice": 0.47,
-   "closeAt": "2026-12-30T23:21:09.908972+00:00",
+   "closeFair": 0.498,
+   "closePrice": 0.52,
+   "closeAt": "2026-12-31T01:54:20.573476+00:00",
    "result": null
   },
   {
@@ -52,8 +52,8 @@
    "entryEdge": 0.029,
    "books": 2,
    "closeFair": 0.509,
-   "closePrice": 0.48,
-   "closeAt": "2026-12-30T23:21:09.908972+00:00",
+   "closePrice": 0.57,
+   "closeAt": "2026-12-31T01:54:20.573476+00:00",
    "result": null
   },
   {
@@ -73,8 +73,8 @@
    "entryEdge": 0.021,
    "books": 5,
    "closeFair": 0.491,
-   "closePrice": 0.47,
-   "closeAt": "2026-12-30T23:21:09.908972+00:00",
+   "closePrice": 0.49,
+   "closeAt": "2026-12-31T01:54:20.573476+00:00",
    "result": null
   },
   {
@@ -94,8 +94,8 @@
    "entryEdge": 0.028,
    "books": 4,
    "closeFair": 0.498,
-   "closePrice": 0.47,
-   "closeAt": "2026-12-30T23:21:09.908972+00:00",
+   "closePrice": 0.52,
+   "closeAt": "2026-12-31T01:54:20.573476+00:00",
    "result": null
   },
   {
@@ -114,9 +114,9 @@
    "entryFair": 0.497,
    "entryEdge": 0.027,
    "books": 5,
-   "closeFair": 0.497,
-   "closePrice": 0.47,
-   "closeAt": "2026-12-30T23:21:09.908972+00:00",
+   "closeFair": 0.498,
+   "closePrice": 0.49,
+   "closeAt": "2026-12-31T01:54:20.573476+00:00",
    "result": null
   },
   {
@@ -136,8 +136,8 @@
    "entryEdge": 0.02,
    "books": 5,
    "closeFair": 0.5,
-   "closePrice": 0.48,
-   "closeAt": "2026-12-30T23:21:09.908972+00:00",
+   "closePrice": 0.5,
+   "closeAt": "2026-12-31T01:54:20.573476+00:00",
    "result": null
   },
   {
@@ -156,9 +156,9 @@
    "entryFair": 0.07,
    "entryEdge": 0.021,
    "books": 3,
-   "closeFair": 0.081,
-   "closePrice": 0.069,
-   "closeAt": "2026-12-30T23:21:09.908972+00:00",
+   "closeFair": 0.082,
+   "closePrice": 0.066,
+   "closeAt": "2026-12-31T01:54:20.573476+00:00",
    "result": null
   },
   {
@@ -178,8 +178,8 @@
    "entryEdge": 0.022,
    "books": 3,
    "closeFair": 0.492,
-   "closePrice": 0.47,
-   "closeAt": "2026-12-30T23:21:09.908972+00:00",
+   "closePrice": 0.48,
+   "closeAt": "2026-12-31T01:54:20.573476+00:00",
    "result": null
   },
   {
@@ -390,7 +390,10 @@
    "closeFair": 0.051,
    "closePrice": 0.028,
    "closeAt": "2026-12-29T20:46:32.681106+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 81,
+   "finalAway": 53,
+   "gradedAt": "2026-12-31T01:54:20.573476+00:00"
   },
   {
    "id": "b6d7ce44215aa8fdd9415f3187699695_moneyline_southernillinoissalukis_ml",
@@ -411,7 +414,10 @@
    "closeFair": 0.074,
    "closePrice": 0.05,
    "closeAt": "2026-12-29T20:46:32.681106+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 92,
+   "finalAway": 71,
+   "gradedAt": "2026-12-31T01:54:20.573476+00:00"
   },
   {
    "id": "f12b83cd3cfcf3896bc121d2f1996b2e_moneyline_lamarcardinals_ml",
@@ -432,7 +438,10 @@
    "closeFair": 0.071,
    "closePrice": 0.05,
    "closeAt": "2026-12-29T20:46:32.681106+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 118,
+   "finalAway": 106,
+   "gradedAt": "2026-12-31T01:54:20.573476+00:00"
   },
   {
    "id": "f12b83cd3cfcf3896bc121d2f1996b2e_spread_lamarcardinals_18.5",
@@ -453,7 +462,10 @@
    "closeFair": 0.491,
    "closePrice": 0.47,
    "closeAt": "2026-12-29T20:46:32.681106+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 118,
+   "finalAway": 106,
+   "gradedAt": "2026-12-31T01:54:20.573476+00:00"
   },
   {
    "id": "8fc1bdc813ed8b3167d367761f0f7037_moneyline_southdakotacoyotes_ml",
@@ -474,7 +486,10 @@
    "closeFair": 0.048,
    "closePrice": 0.025,
    "closeAt": "2026-12-29T20:46:32.681106+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 72,
+   "finalAway": 45,
+   "gradedAt": "2026-12-31T01:54:20.573476+00:00"
   },
   {
    "id": "86ad8bae0bf3dfb728a52198c5255303_moneyline_utsaroadrunners_ml",
@@ -495,7 +510,10 @@
    "closeFair": 0.05,
    "closePrice": 0.026,
    "closeAt": "2026-12-29T20:46:32.681106+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 91,
+   "finalAway": 56,
+   "gradedAt": "2026-12-31T01:54:20.573476+00:00"
   },
   {
    "id": "a6ce7034f83b9b72c2b06ff9f9d9ab76_total_over_156.5",
@@ -516,7 +534,10 @@
    "closeFair": 0.489,
    "closePrice": 0.46,
    "closeAt": "2026-12-29T20:46:32.681106+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 93,
+   "finalAway": 58,
+   "gradedAt": "2026-12-31T01:54:20.573476+00:00"
   },
   {
    "id": "6998c04998d58c1929b3cff6a1dbad12_moneyline_northwesternstdemons_ml",
@@ -537,7 +558,10 @@
    "closeFair": 0.241,
    "closePrice": 0.22,
    "closeAt": "2026-12-29T20:46:32.681106+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 73,
+   "finalAway": 74,
+   "gradedAt": "2026-12-31T01:54:20.573476+00:00"
   },
   {
    "id": "59ef96d3af11c50b6dfdba375bd716e2_total_under_145.5",
