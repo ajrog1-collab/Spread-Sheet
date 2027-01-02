@@ -1,6 +1,28 @@
 {
- "updatedAt": "2027-01-01T20:51:47.567825+00:00",
+ "updatedAt": "2027-01-02T02:11:17.474847+00:00",
  "bets": [
+  {
+   "id": "67651421024ad0cffcddfb6d4aed3084_spread_portlandpilots_4.5",
+   "gameId": "67651421024ad0cffcddfb6d4aed3084",
+   "homeTeam": "Portland Pilots",
+   "awayTeam": "Pepperdine Waves",
+   "startTime": "2027-01-03T01:00:00Z",
+   "type": "spread",
+   "side": "Portland Pilots",
+   "line": 4.5,
+   "label": "Portland Pilots +4.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.494,
+   "edge": 0.014,
+   "books": 6,
+   "score": 64,
+   "scoreLabel": "Good",
+   "rank": 4,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2027-01-02T02:11:17.474847+00:00",
+   "result": null
+  },
   {
    "id": "f5c7e1f73ed8fccc4d8db8bc92a8c0e3_total_under_164.5",
    "gameId": "f5c7e1f73ed8fccc4d8db8bc92a8c0e3",
@@ -21,6 +43,72 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2027-01-01T20:51:47.567825+00:00",
+   "result": null
+  },
+  {
+   "id": "aac5de0752db9e44754b1d923ec2ac6f_spread_stanfordcardinal_11.5",
+   "gameId": "aac5de0752db9e44754b1d923ec2ac6f",
+   "homeTeam": "Louisville Cardinals",
+   "awayTeam": "Stanford Cardinal",
+   "startTime": "2027-01-02T23:00:00Z",
+   "type": "spread",
+   "side": "Stanford Cardinal",
+   "line": 11.5,
+   "label": "Stanford Cardinal +11.5",
+   "entryPrice": 0.47,
+   "entryWorth": 0.49,
+   "edge": 0.02,
+   "books": 2,
+   "score": 64,
+   "scoreLabel": "Good",
+   "rank": 3,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2027-01-02T02:11:17.474847+00:00",
+   "result": null
+  },
+  {
+   "id": "5877031b6e3f752d4d5208a6561a66cc_total_under_161.5",
+   "gameId": "5877031b6e3f752d4d5208a6561a66cc",
+   "homeTeam": "Eastern Washington Eagles",
+   "awayTeam": "Utah Tech Trailblazers",
+   "startTime": "2027-01-02T22:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 161.5,
+   "label": "Under 161.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.5,
+   "edge": 0.01,
+   "books": 6,
+   "score": 61,
+   "scoreLabel": "Good",
+   "rank": 6,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2027-01-02T02:11:17.474847+00:00",
+   "result": null
+  },
+  {
+   "id": "d5ade82e60437376af72703131eb51cd_total_over_144.5",
+   "gameId": "d5ade82e60437376af72703131eb51cd",
+   "homeTeam": "Illinois St Redbirds",
+   "awayTeam": "Indiana St Sycamores",
+   "startTime": "2027-01-02T22:00:00Z",
+   "type": "total",
+   "side": "over",
+   "line": 144.5,
+   "label": "Over 144.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.499,
+   "edge": 0.009,
+   "books": 4,
+   "score": 61,
+   "scoreLabel": "Good",
+   "rank": 8,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2027-01-02T02:11:17.474847+00:00",
    "result": null
   },
   {
@@ -46,6 +134,28 @@
    "result": null
   },
   {
+   "id": "1fe7d025f68b899e68bafe98caa4b716_moneyline_bostoncollegeeagles_ml",
+   "gameId": "1fe7d025f68b899e68bafe98caa4b716",
+   "homeTeam": "Boston College Eagles",
+   "awayTeam": "North Carolina Tar Heels",
+   "startTime": "2027-01-02T21:00:00Z",
+   "type": "moneyline",
+   "side": "Boston College Eagles",
+   "line": null,
+   "label": "Boston College Eagles to win",
+   "entryPrice": 0.5,
+   "entryWorth": 0.508,
+   "edge": 0.008,
+   "books": 5,
+   "score": 60,
+   "scoreLabel": "Good",
+   "rank": 9,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2027-01-02T02:11:17.474847+00:00",
+   "result": null
+  },
+  {
    "id": "87d77c9f6714e930e3b453e245a6a4a1_moneyline_virginiatechhokies_ml",
    "gameId": "87d77c9f6714e930e3b453e245a6a4a1",
    "homeTeam": "Wake Forest Demon Deacons",
@@ -65,6 +175,72 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2027-01-01T20:51:47.567825+00:00",
+   "result": null
+  },
+  {
+   "id": "7997e9c222b145c841ff19c2c23b3e7b_spread_californiagoldenbears_16.5",
+   "gameId": "7997e9c222b145c841ff19c2c23b3e7b",
+   "homeTeam": "Duke Blue Devils",
+   "awayTeam": "California Golden Bears",
+   "startTime": "2027-01-02T19:15:00Z",
+   "type": "spread",
+   "side": "California Golden Bears",
+   "line": 16.5,
+   "label": "California Golden Bears +16.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.499,
+   "edge": 0.009,
+   "books": 8,
+   "score": 61,
+   "scoreLabel": "Good",
+   "rank": 7,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2027-01-02T02:11:17.474847+00:00",
+   "result": null
+  },
+  {
+   "id": "9230f2d2af656a9d9bfac4dd44ff3030_total_under_148.5",
+   "gameId": "9230f2d2af656a9d9bfac4dd44ff3030",
+   "homeTeam": "Northern Iowa Panthers",
+   "awayTeam": "Evansville Purple Aces",
+   "startTime": "2027-01-02T19:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 148.5,
+   "label": "Under 148.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.501,
+   "edge": 0.021,
+   "books": 6,
+   "score": 68,
+   "scoreLabel": "Good",
+   "rank": 1,
+   "best": true,
+   "model": "agrees",
+   "firstSeenAt": "2027-01-02T02:11:17.474847+00:00",
+   "result": null
+  },
+  {
+   "id": "40691a8b116eff5b082934bd7a5dbe18_spread_washingtonhuskies_11.5",
+   "gameId": "40691a8b116eff5b082934bd7a5dbe18",
+   "homeTeam": "Michigan Wolverines",
+   "awayTeam": "Washington Huskies",
+   "startTime": "2027-01-02T19:00:00Z",
+   "type": "spread",
+   "side": "Washington Huskies",
+   "line": 11.5,
+   "label": "Washington Huskies +11.5",
+   "entryPrice": 0.49,
+   "entryWorth": 0.5,
+   "edge": 0.01,
+   "books": 8,
+   "score": 61,
+   "scoreLabel": "Good",
+   "rank": 5,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2027-01-02T02:11:17.474847+00:00",
    "result": null
   },
   {
@@ -109,6 +285,50 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2027-01-01T20:51:47.567825+00:00",
+   "result": null
+  },
+  {
+   "id": "09ef376782057816e748d9eeb6a8bf58_spread_setonhallpirates_7.5",
+   "gameId": "09ef376782057816e748d9eeb6a8bf58",
+   "homeTeam": "Xavier Musketeers",
+   "awayTeam": "Seton Hall Pirates",
+   "startTime": "2027-01-02T17:00:00Z",
+   "type": "spread",
+   "side": "Seton Hall Pirates",
+   "line": 7.5,
+   "label": "Seton Hall Pirates +7.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.497,
+   "edge": 0.017,
+   "books": 5,
+   "score": 66,
+   "scoreLabel": "Good",
+   "rank": 2,
+   "best": false,
+   "model": "agrees",
+   "firstSeenAt": "2027-01-02T02:11:17.474847+00:00",
+   "result": null
+  },
+  {
+   "id": "18a16e48c24998ab3ca114cfaf4a1c2f_total_under_137.5",
+   "gameId": "18a16e48c24998ab3ca114cfaf4a1c2f",
+   "homeTeam": "Cincinnati Bearcats",
+   "awayTeam": "Texas Tech Red Raiders",
+   "startTime": "2027-01-02T17:00:00Z",
+   "type": "total",
+   "side": "under",
+   "line": 137.5,
+   "label": "Under 137.5",
+   "entryPrice": 0.48,
+   "entryWorth": 0.5,
+   "edge": 0.02,
+   "books": 2,
+   "score": 59,
+   "scoreLabel": "Thin",
+   "rank": 10,
+   "best": false,
+   "model": "none",
+   "firstSeenAt": "2027-01-02T02:11:17.474847+00:00",
    "result": null
   },
   {
@@ -197,7 +417,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2027-01-01T20:51:47.567825+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 71,
+   "finalAway": 75
   },
   {
    "id": "9eb85c17dc63339be5ac93ef340d328c_spread_murraystracers_-16.5",
@@ -219,7 +441,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2027-01-01T02:05:47.466025+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 88,
+   "finalAway": 67
   },
   {
    "id": "9eb85c17dc63339be5ac93ef340d328c_total_under_153.5",
@@ -241,7 +465,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2027-01-01T02:05:47.466025+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 88,
+   "finalAway": 67
   },
   {
    "id": "706ddd597f8bd6c7e362ef0d510b126f_total_under_162.5",
@@ -263,7 +489,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2027-01-01T02:05:47.466025+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 84,
+   "finalAway": 71
   },
   {
    "id": "8ac5a8398bd1a495f71ebd50357ecf93_total_under_154.5",
@@ -285,7 +513,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2027-01-01T02:05:47.466025+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 89,
+   "finalAway": 72
   },
   {
    "id": "f46cf046471187472bcfddb6cfd70b0b_moneyline_saintpeterspeacocks_ml",
@@ -307,7 +537,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2027-01-01T02:05:47.466025+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 61,
+   "finalAway": 60
   },
   {
    "id": "8c4029dc5c2b1627434fddf5d274ec73_spread_maristredfoxes_-11.5",
@@ -329,7 +561,9 @@
    "best": false,
    "model": "disagrees",
    "firstSeenAt": "2027-01-01T02:05:47.466025+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 82,
+   "finalAway": 54
   },
   {
    "id": "f46cf046471187472bcfddb6cfd70b0b_total_over_131.5",
@@ -351,7 +585,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2027-01-01T02:05:47.466025+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 61,
+   "finalAway": 60
   },
   {
    "id": "8ac5a8398bd1a495f71ebd50357ecf93_spread_niagarapurpleeagles_4.5",
@@ -373,7 +609,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2027-01-01T02:05:47.466025+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 89,
+   "finalAway": 72
   },
   {
    "id": "7113db38254fa87ca75fab4587d0f8f7_spread_idahovandals_-6.5",
@@ -395,7 +633,9 @@
    "best": false,
    "model": "none",
    "firstSeenAt": "2026-12-31T01:54:56.808570+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 94,
+   "finalAway": 76
   },
   {
    "id": "448bbe87d3363f80886f5af7939d1f73_spread_gonzagabulldogs_-32.5",
@@ -417,7 +657,9 @@
    "best": false,
    "model": "disagrees",
    "firstSeenAt": "2026-12-31T01:54:56.808570+00:00",
-   "result": null
+   "result": "win",
+   "finalHome": 112,
+   "finalAway": 66
   },
   {
    "id": "ccec9831ddb47a460a1ec449ee2a0703_total_under_145.5",
@@ -439,7 +681,9 @@
    "best": false,
    "model": "agrees",
    "firstSeenAt": "2026-12-31T20:32:02.732695+00:00",
-   "result": null
+   "result": "loss",
+   "finalHome": 80,
+   "finalAway": 78
   },
   {
    "id": "3de253ddbb2553556bde3adc7a86c49f_spread_charlotte49ers_-2.5",
